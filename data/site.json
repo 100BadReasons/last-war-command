@@ -134,23 +134,23 @@
      "title": "Speedups: all in on HQ 31",
      "cost": "About 22 speedup days a week",
      "status": "todo",
-     "detail": "Left on the path: about 45-50 research days with buffs (Oil Output III 7-10, then Base Expansion), then the 47-day HQ build. That's about 95 days of work in the 45 days to Dec 31, so about 50 speedup days are needed; clearing every store gives about 140. Last week it was 95-125 needed, so you're well ahead.",
+     "detail": "On hand: 34d 21h construction, 4d 7h universal, 2d 10h research. The build is 47d 1h, so construction speedups already cover most of it. Research left is about 45-50 days (Oil Output III 7-10, then Base Expansion). If universals go to research until Base Expansion is done, HQ 31 can land in the first half of December, weeks before Dec 31.",
      "id": "hq-build-speed",
      "subs": [
       {
        "id": "hq-speed-research-first",
        "title": "Research speedups and universals go on Oil Output III and Base Expansion, on Alliance Duel research day when you can. Only queue 2 is on the path; that's fine, because it's one node at a time",
-       "cost": "Until Base Expansion is done"
+       "cost": "2d 10h research + 4d 7h universal on hand"
       },
       {
        "id": "hq-speed-bank-construction",
-       "title": "Bank construction speedups for the HQ 31 build (47d 1h with buffs)",
-       "cost": "2d 2h a week; inventory not recorded this week"
+       "title": "Bank construction speedups for the HQ 31 build (47d 1h with buffs): 34d 21h banked",
+       "cost": "34d 21h on hand, 2d 2h a week"
       },
       {
        "id": "hq-speed-wall",
        "title": "Wall and Hospital finish on their own: no speedups, HQ 31 doesn't need them",
-       "cost": "Wall about 22d left, Hospital about 17d left (from the 11/8 timers)"
+       "cost": "Wall 11d 4h left, Hospital 7d 15h left"
       },
       {
        "id": "hq-speed-troops",
@@ -372,9 +372,24 @@
      "title": "Decorations that add hero stats",
      "cost": "Decor components",
      "status": "todo",
-     "detail": "Decor wasn't recorded this week. Hero Power's decor & building row rose 15.49M → 16.14M; every hero now gets +296,990 HP and +10,593 attack from buildings and decor.",
+     "detail": "Decor power 8.48M → 8.71M with a new UR, Lovely Bears (28/39 UR). Every hero gets +235,990 HP and +9,065 attack from decor (was +223,676 / +9,004).",
      "id": "p3-decor-hero-stats",
      "subs": [
+      {
+       "id": "decor-lovely-bears-2",
+       "title": "Lovely Bears 1 → 2: HP +10,000 → +20,000. One copy short (1/2), so it's the first chest pick",
+       "cost": "1 copy"
+      },
+      {
+       "id": "decor-ferris-wheel-4",
+       "title": "Ferris Wheel 3 → 4: 16/18 copies",
+       "cost": "2 copies"
+      },
+      {
+       "id": "decor-pyramid-3",
+       "title": "Eternal Pyramid 2 → 3: construction speed 10% → 15%, shortens the HQ 31 build",
+       "cost": "6 copies"
+      },
       {
        "id": "decor-phonograph-2",
        "title": "Fabulous Phonograph 1 → 2: attack +300 → +600. Only 2 copies, the cheapest attack per copy",
@@ -397,7 +412,7 @@
       },
       {
        "id": "decor-gold-tank",
-       "title": "Gold Tank level 4 → 5 and Golden Missile Vehicle 3 → 4 (10/18)",
+       "title": "Gold Tank level 4 → 5 (1/54) and Golden Missile Vehicle 3 → 4 (11/18)",
        "cost": "Copies"
       },
       {
@@ -740,11 +755,11 @@
   {
    "date": "2026-11-16",
    "title": "Squad 1 31.48M, Age of Oil 43%",
-   "sources": "Heroes video (all 31), Squad 1 stat breakdowns / squads / power details video, research / Age of Oil / Wall of Honor video, Drill Ground / Overlord / drone video, site checklist",
+   "sources": "Heroes video (all 31), Squad 1 stat breakdowns / squads / power details video, research / Age of Oil / Wall of Honor video, Drill Ground / Overlord / drone video, site checklist, decoration gallery / inventory / research trees / defense lineup video",
    "highlights": [
     {
      "icon": "hero",
-     "text": "Squad 1 31.01M → 31.48M (+0.47M). The five tanks rose 458K: Marshall +200K, Williams +99K, Murphy +70K, Stetmann +52K, Kimberly +38K. Troop share 9.34M. Squad 2 is 20.39M, Squad 3 22.26M, Squad 4 21.22M."
+     "text": "Squad 1 31.01M → 31,485,820 (+0.48M). The five tanks rose 458K: Marshall +200K, Williams +99K, Murphy +70K, Stetmann +52K, Kimberly +38K. Troop share 9.35M. Squad 2 is 20,393,019, Squad 3 22,260,672, Squad 4 21,228,274."
     },
     {
      "icon": "research",
@@ -752,7 +767,7 @@
     },
     {
      "icon": "build",
-     "text": "HQ 31 check: about 45-50 research days left, then the 47-day build. That needs about 50 speedup days by Dec 31, against about 140 from stores. Well ahead of last week's 95-125."
+     "text": "HQ 31 check: about 45-50 research days left, then the 47-day build, and you already have 34d 21h of construction speedups (plus 4d 7h universal, 2d 10h research). With universals on research, HQ 31 can land in the first half of December."
     },
     {
      "icon": "weapon",
@@ -761,6 +776,10 @@
     {
      "icon": "gear",
      "text": "Gear stars: Marshall has stars on all four pieces now (radar 2★), Williams' radar 1 → 2★, Stetmann's chip 0 → 1★. Gear power +196K."
+    },
+    {
+     "icon": "decor",
+     "text": "Decor power 8.48M → 8.71M: new UR Lovely Bears (28/39). Lovely Bears is 1 copy from level 2 and Ferris Wheel 2 copies from level 4."
     },
     {
      "icon": "honor",
@@ -787,7 +806,7 @@
      "text": "Open question: Hero Level power rose about 390K with no level-ups (about 12.7K per hero), like last week. The drone and the Overlord's HP training are the only growing sources without a row of their own, so test with one Overlord level."
     }
    ],
-   "next": "Get Mason to 100 on the Wall (23 more purple), take Marshall's weapon to 5, keep queue 2 on Oil Output III, and move queue 1 to the hero-tree tank nodes when Tank Synergy finishes.",
+   "next": "Get Mason to 100 on the Wall (23 more purple), take Marshall's weapon to 5, put the next decor copy on Lovely Bears, keep universals on Oil Output III, and move queue 1 to the hero-tree tank nodes when Tank Synergy finishes.",
    "stats": [
     {
      "label": "Total power",

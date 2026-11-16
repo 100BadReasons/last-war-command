@@ -4,7 +4,8 @@
   "ScreenRecording_11-16-2026 00-17-55_1.MP4 (all 31 heroes: attributes, gear, skills, tiers, Exclusive Weapons)",
   "ScreenRecording_11-16-2026 00-30-02_1.MP4 (Squad 1 hero stat breakdowns, squads 1-4, power details incl. unit/tech/survivor/Overlord rows)",
   "ScreenRecording_11-16-2026 00-32-16_1.MP4 (research overview, Tank Mastery, Age of Oil, Tank Center, Wall of Honor)",
-  "ScreenRecording_11-16-2026 00-33-27_1.MP4 (Drill Ground, Overlord, drone, components, skill chips)"
+  "ScreenRecording_11-16-2026 00-33-27_1.MP4 (Drill Ground, Overlord, drone, components, skill chips)",
+  "ScreenRecording_11-16-2026 01-09-26_1.MP4 (decoration gallery, inventory speedup totals, research trees, defense lineup with exact squad powers, Wall and Hospital timers)"
  ],
  "account": {
   "hq_level": 30,
@@ -16,7 +17,7 @@
   "drone_power": 6871441,
   "tech_power": 5528377,
   "overlord_power": 706472,
-  "decor_power": "not recorded (8,481,104 on 11/8)",
+  "decor_power": 8705947,
   "drone_level": 135,
   "hero_exp_available": "not recorded",
   "skill_medals_available": 54621,
@@ -77,7 +78,7 @@
    "other_hud": "9.1M and 4.2M (unlabeled HUD items)"
   },
   "power_details_screenshot_total": 175803680,
-  "research_speedups": "not recorded",
+  "research_speedups": "2d 10h 20m",
   "power_details_note": "Power Details rows add up exactly to 175,803,680 (Hero Skill reads 4,070,740)."
  },
  "hero_columns": [
@@ -1210,9 +1211,9 @@
   "queue_2": "Oil Output III 6 -> 7, 5d 16h 46m left",
   "age_of_oil_path": "Training Cost I 2/10 and Healing Cost II 1/10 done, Parts Workshop MAX, Oil Output III 6/10 (level 7 in queue 2, 5d 16h 46m left) -> Oil Output III 8-10 -> Base Expansion 0/1 (18d 2h buffed on 11/8). Fast Builder V 6/10, Research Enhancement V 8/10, Rapid Field Dressing V 3/10",
   "queue_3": "Focused Training V 6 -> 7, 1d 17h left",
-  "hero_tree": "Tier I tank/aircraft mastery maxed; Tank Mastery II 4/5 (8%), Cannon Enhancement II 4/5 (8%), Armor Hardening II 2/5, Track Fortification II 2/5; missile/aircraft II nodes 1/5; Firepower Boost 1/5; Weapons Upgrade, Armor Enhancement, Endurance Upgrade 0/5 (10/25 reading; not re-recorded 11/1)",
+  "hero_tree": "Tier I tank/aircraft/missile mastery maxed; Tank Mastery II 4/5, Cannon Enhancement II 4/5, Armor Hardening II 2/5, Track Fortification II 2/5; missile and aircraft II nodes 3/5; next missile/aircraft nodes 1/5; Firepower Boost 1/5; Weapons Upgrade, Armor Enhancement, Endurance Upgrade 0/5 (11/16 reading, tank nodes unchanged since 10/25)",
   "tank_mastery_tree": "Synergy HP I 4/10, Attack I 5/10, Defense I 3/10 (4th level researching), Damage I 1/5, March Size I 1/5; Tank HP I 2/10, Attack I 2/10, Defense I 1/10 (11/16 reading)",
-  "siege_to_seize_tree": "Power Boost I 3/10, Barracks Expansion I 7/10, Focused Training I 9/10, Final Stand II 3/10, Fierce Assault II 4/10, Vigilant Formation II 3/10 (10/25 reading; not re-recorded 11/1)"
+  "siege_to_seize_tree": "Power Boost I 3/10, Barracks Expansion I 7/10, Focused Training I 9/10, Final Stand II 3/10, Fierce Assault II 4/10, Vigilant Formation II 3/10, rest 0/10 (11/16 reading, unchanged since 10/25)"
  },
  "wall_of_honor": [
   [
@@ -1258,24 +1259,14 @@
  ],
  "missing": [
   [
-   "Decor",
-   "Decoration gallery not recorded this week (decor power 8.48M on 11/8)",
-   "Low"
-  ],
-  [
    "Inventory",
-   "Speedups, oil inventory and hero EXP not recorded",
-   "Medium"
+   "Oil inventory and unused hero EXP not recorded",
+   "Low"
   ],
   [
    "Research",
-   "Hero and Siege to Seize trees not recorded since 10/25",
+   "Per-level time for Oil Output III levels 8-10 (only level 7's 5d 16h left was shown)",
    "Medium"
-  ],
-  [
-   "Buildings",
-   "Hospital and Wall timers not re-recorded",
-   "Low"
   ]
  ],
  "tank_details_columns": [
@@ -1355,7 +1346,7 @@
    "Williams",
    68611,
    3646254,
-   null,
+   15152,
    "68.00%",
    null,
    null,
@@ -1411,17 +1402,17 @@
    24
   ],
   "hospitals": [
-   "29 (upgrading; 25d 3h left on 11/8)",
+   "29 (upgrading, 7d 14h 32m left)",
    24,
    23,
    23
   ],
-  "wall": "29 (upgrading; 30d 3h left on 11/8)",
+  "wall": "29 (upgrading, 11d 4h 10m left); durability 10,000/10,000",
   "oil_well": "30 (1 well, 1,800 oil/hr)",
   "alliance_center": "not in list; Alliance Support Hub 23",
   "builders": "3 (2 busy)",
-  "construction_speedups": "4d 14h 43m total",
-  "research_speedups": "16h 55m total",
+  "construction_speedups": "34d 21h 17m total",
+  "research_speedups": "2d 10h 20m total (1h x40, 5m x204, ...)",
   "oil": "1.2M + 3.0M inventory = 4.3M",
   "food": "63.1M + 553.2M inventory = 616.3M",
   "iron": "61.8M + 1.6G inventory = 1.7G",
@@ -1432,7 +1423,10 @@
   "squad_2": 20,
   "squad_3": 22,
   "squad_4": 16,
-  "note": "Buildings not re-recorded on 11/16 except Drill Ground 30 and Tank Center 30."
+  "note": "Buildings not re-recorded on 11/16 except Drill Ground 30, Tank Center 30, Hospital and Wall timers.",
+  "universal_speedups": "4d 7h 12m total",
+  "training_speedups": "1d 20h 12m total",
+  "healing_speedups": "11d 2h 39m total"
  },
  "hq31_in_game": {
   "requires": [
@@ -1465,7 +1459,7 @@
   "per_hero": "Wall gives every hero 66.9K HP (Honor Bonus in hero details: 66,950; was 60,750)",
   "shards": "Universal shards for the wall 48 (per level: Murphy 9, Williams 10, Kimberly 8, Stetmann 7). Purple 27 (was 91; Mason 88 -> 95 at 10 per level). EW universal shards are a separate pool: 21."
  },
- "power_change_note": "Total power 174.58M -> 175.80M (+1.22M). Hero power 80.59M -> 82.17M (+1.58M): decor & building stats +650K, hero level +514K, gear +196K, Wall of Honor +96K, skills +48K, EW +39K, tier +36K. Non-tank heroes rose 36,993 each. Squad 1 31.01M -> 31.48M (+470K): the five tanks rose +458K (Marshall +200K, Williams +99K, Murphy +70K, Stetmann +52K, Kimberly +38K); troop share 9.34M. Unit power 70.58M -> 69.96M (-619K, Lv10 troops replaced by Lv8/9). Tech +114K, drone +59K, Overlord +48K, survivor +20K.",
+ "power_change_note": "Total power 174.58M -> 175.80M (+1.22M). Hero power 80.59M -> 82.17M (+1.58M): decor & building stats +650K, hero level +514K, gear +196K, Wall of Honor +96K, skills +48K, EW +39K, tier +36K. Non-tank heroes rose 36,993 each. Squad 1 31.01M -> 31.48M (+470K): the five tanks rose +458K (Marshall +200K, Williams +99K, Murphy +70K, Stetmann +52K, Kimberly +38K); troop share 9.34M. Unit power 70.58M -> 69.96M (-619K, Lv10 troops replaced by Lv8/9). Tech +114K, drone +59K, Overlord +48K, survivor +20K. Decor power 8.48M -> 8.71M (+225K): new UR Lovely Bears, decor HP per hero 223,676 -> 235,990.",
  "troop_notes": "Counts from the 11/16 Drill Ground screen: in base Lv10 38.6K, Lv9 828, Lv8 1,540; outside Lv10 2,139. Lv10 fell about 1,700 since 11/8 (42.4K) and Lv8/Lv9 rose by the same amount; unit power -619K. Per-unit stats are the 10/25 readings.",
  "drone": {
   "level": 135,
@@ -1605,5 +1599,88 @@
   }
  },
  "hero_power_note": "31 hero powers sum exactly to Hero Power 82,173,545. Venom was Lv 100 / 2,024,652 in the hero video and Lv 103 on the Squad 4 screen 12 minutes later; the +12,111 matches the HUD total going from 175,791,569 to 175,803,680, so Venom is recorded as Lv 103 / 2,036,763. Venom's stats and march size are the Lv 100 readings.",
- "decor_note": "Not recorded 11/16. Hero Power's 'Decorations & Building Stats' row rose 15,489,297 -> 16,139,087."
+ "squads_exact": {
+  "1": 31485820,
+  "2": 20393019,
+  "3": 22260672,
+  "4": 21228274,
+  "note": "Defense lineup screen at 01:09. Squad 1 troop share = 31,485,820 - 22,138,460 = 9,347,360. In-base unit count 42,859."
+ },
+ "later_total_power": "175,284,875 at 01:09 (-518,805 since the 00:30 power details); squad powers unchanged, so the drop is outside Squad 1.",
+ "decor": {
+  "total_power": 8705947,
+  "ur_collected": "28/39",
+  "ssr_collected": "9/19",
+  "sr_collected": "4/4",
+  "bonus": {
+   "atk": 9065,
+   "def": 1112,
+   "hp": 235990,
+   "march_size": 4,
+   "construction_speed": "10%",
+   "monster_damage": "1.5%",
+   "secret_mobile_squad_dispatch": 3,
+   "mystery_supply_boxes": 7
+  },
+  "ur_levels": {
+   "Gold Tank": 4,
+   "Golden Missile Vehicle": 3,
+   "Gold Bomber": 3,
+   "Bell Tower": 3,
+   "Eiffelle Tower": 3,
+   "Ferris Wheel": 3,
+   "Neon Sign": 3,
+   "Pumpkin Panic": 1,
+   "Christmas Tree": 1,
+   "Win in 2024": 2,
+   "Year of the Dragon": 1,
+   "Torch Relay": 2,
+   "Joyful Bunny": 2,
+   "Golden Mobile Squad": 4,
+   "Warrior's Monument": 3,
+   "Turkey Swashbuckler": 2,
+   "Rock the End": 2,
+   "Cheese Manor": 2,
+   "Rosy Cabriolet": 1,
+   "Jack-o-Carriage": 1,
+   "Military Monument": 4,
+   "Eternal Pyramid": 2,
+   "Golden Marshal Statue": 1,
+   "Tower of Victory": 2,
+   "God of Judgment": 2,
+   "Throne of Blood": 2,
+   "Fabulous Phonograph": 1,
+   "Lovely Bears": 1
+  },
+  "not_owned_ur": [
+   "Libertas",
+   "Happy Turkey",
+   "Cornucopia",
+   "Win in 2026",
+   "Easter Egg-sassin"
+  ],
+  "next_levels": {
+   "Lovely Bears": "1 -> 2: HP +10,000 -> +20,000, 1/2 copies (one short)",
+   "Ferris Wheel": "3 -> 4: 16/18 copies, ATK +745, DEF +74 now",
+   "Fabulous Phonograph": "1 -> 2: ATK +300 -> +600, 0/2 copies",
+   "Eternal Pyramid": "2 -> 3: construction speed +10% -> +15% (Season Boost), 0/6 copies",
+   "Golden Missile Vehicle": "3 -> 4: 11/18, ATK +937 now",
+   "Bell Tower": "3 -> 4: 12/18, HP +21,187, ATK +503 now",
+   "Gold Tank": "4 -> 5: 1/54, HP +52,833 now",
+   "Cheese Manor": "2 -> 3: HP +20,000 -> +33,000, crit damage 1.5%, 0/6",
+   "Turkey Swashbuckler": "2 -> 3: ATK +600 -> +1,000, skill damage 1%, 0/6",
+   "Tower of Victory": "2 -> 3: ATK +600 -> +1,000, crit damage 1.5%, 0/6",
+   "Throne of Blood": "2 -> 3: HP +10,000 -> +20,000, ATK +238 -> +376, DEF +47 -> +95, 0/6",
+   "It's Legend (SSR)": "5 -> 6: 36/162, HP +17,066 now",
+   "Silver Rocket (SSR)": "5 -> 6: 34/162",
+   "Silver Jet (SSR)": "5 -> 6: 16/162"
+  },
+  "chests_used": "New UR Lovely Bears (HP +10,000) since 11/8; Golden Missile Vehicle 10 -> 11/18, It's Legend 30 -> 36/162, Silver Rocket 28 -> 34/162",
+  "not_owned_ur_seen_11_16": [
+   "Libertas",
+   "Happy Turkey",
+   "Win in 2025",
+   "Melody of Love"
+  ]
+ }
 }
