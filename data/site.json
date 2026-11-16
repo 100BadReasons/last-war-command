@@ -40,21 +40,30 @@
    "steps": [
     {
      "type": "weapon",
-     "title": "Exclusive Weapon 17 → 20",
+     "title": "Exclusive Weapon 18 → 20",
      "hero": "Murphy",
-     "cost": "99 universal shards for the next level (43 on hand)",
+     "cost": "95 universal weapon shards for the next level (21 on hand)",
      "status": "todo",
-     "detail": "Murphy went 16 → 17 this week (+33K HP, +238 attack). Keep saving for the next level.",
+     "detail": "Murphy went 17 → 18 this week (HP +416K → +449K, attack +3,006 → +3,244). Level 19 gives HP +482,256.",
      "id": "p1-murphy-ew-15-20"
     },
     {
      "type": "weapon",
-     "title": "Exclusive Weapon 2 → 3",
+     "title": "Exclusive Weapon 4 → 5",
      "hero": "Marshall",
-     "cost": "20 shards (43 on hand)",
+     "cost": "20 shards (21 on hand)",
      "status": "todo",
-     "detail": "Still ready and still not done: Murphy needs 99 for his next level, so 20 here costs him nothing this week. +6,884 HP, +152 attack, +55 defense.",
-     "id": "p1-marshall-ew-2-3"
+     "detail": "Ready again: Marshall went 2 → 4 this week and his skill cap is now 31. Level 5: HP +55,075 → +61,959, attack +1,212 → +1,364, resistance 2.0% → 2.5%. Murphy needs 95 per level, so this costs him about a week of shards.",
+     "id": "p1-marshall-ew-4-5"
+    },
+    {
+     "type": "honor",
+     "title": "Wall of Honor 95 → 100",
+     "hero": "Mason",
+     "cost": "10 purple shards per level, 50 total (27 on hand)",
+     "status": "todo",
+     "detail": "Five levels from the 100 milestone: +0.5% tank attack. Purple shards are shared with Scarlett's next tier (113), so Mason goes first.",
+     "id": "p1-mason-woh-100"
     }
    ]
   },
@@ -67,9 +76,9 @@
     {
      "type": "research",
      "title": "Age of Oil: down to Base Expansion",
-     "cost": "About 100-130 research days with buffs",
+     "cost": "About 45-50 research days with buffs",
      "status": "todo",
-     "detail": "Age of Oil 28% → 35%. Oil Output II maxed, the Oil Well and More Oil Wells are unlocked, and Emergency Capacity + Infirmary Expansion are done. Training Cost I (queue 1) and Healing Cost II (queue 2) are both researching now.",
+     "detail": "Age of Oil 35% → 43%. Training Cost I, Healing Cost II and Parts Workshop are done, and Oil Output III is already 6/10 with level 7 in queue 2 (5d 16h left).",
      "id": "p2-age-of-oil-hq-expansion",
      "subs": [
       {
@@ -98,18 +107,20 @@
       },
       {
        "id": "aoo-training-healing-cost",
-       "title": "Training Cost I + Healing Cost II, Lv1 (researching now)",
-       "cost": "2d 12h and 4d 12h left"
+       "title": "Training Cost I + Healing Cost II, Lv1",
+       "cost": "Done",
+       "status": "done"
       },
       {
        "id": "aoo-parts-workshop",
        "title": "Parts Workshop, Lv1",
-       "cost": "7d 6h · 28.7M gold"
+       "cost": "Done",
+       "status": "done"
       },
       {
        "id": "aoo-oil-output-iii",
-       "title": "Oil Output III to 10/10: one node, so this is the long part",
-       "cost": "7d 6h for level 1 · 28.7M gold"
+       "title": "Oil Output III to 10/10: 6/10 now, level 7 researching (one node, so one level at a time)",
+       "cost": "5d 16h left on level 7, then 3 more levels"
       },
       {
        "id": "aoo-base-expansion",
@@ -123,28 +134,28 @@
      "title": "Speedups: all in on HQ 31",
      "cost": "About 22 speedup days a week",
      "status": "todo",
-     "detail": "Left on the path: about 100-130 research days with buffs, then the 47-day HQ build. That needs about 95-125 speedup days by Dec 31; clearing every store gives about 165. It fits if most of them go here.",
+     "detail": "Left on the path: about 45-50 research days with buffs (Oil Output III 7-10, then Base Expansion), then the 47-day HQ build. That's about 95 days of work in the 45 days to Dec 31, so about 50 speedup days are needed; clearing every store gives about 140. Last week it was 95-125 needed, so you're well ahead.",
      "id": "hq-build-speed",
      "subs": [
       {
        "id": "hq-speed-research-first",
-       "title": "Research speedups and universals go on required Age of Oil nodes, on Alliance Duel research day when you can. Queue 3 (Focused Training V) isn't on the path; that's fine while both path nodes are already in queues 1 and 2",
+       "title": "Research speedups and universals go on Oil Output III and Base Expansion, on Alliance Duel research day when you can. Only queue 2 is on the path; that's fine, because it's one node at a time",
        "cost": "Until Base Expansion is done"
       },
       {
        "id": "hq-speed-bank-construction",
        "title": "Bank construction speedups for the HQ 31 build (47d 1h with buffs)",
-       "cost": "4d 14h on hand, 2d 2h a week"
+       "cost": "2d 2h a week; inventory not recorded this week"
       },
       {
        "id": "hq-speed-wall",
        "title": "Wall and Hospital finish on their own: no speedups, HQ 31 doesn't need them",
-       "cost": "Wall 30d 3h left, Hospital 25d 3h left"
+       "cost": "Wall about 22d left, Hospital about 17d left (from the 11/8 timers)"
       },
       {
        "id": "hq-speed-troops",
-       "title": "Universals on troops only after a big loss",
-       "cost": "Troops 42,919 of 43,118"
+       "title": "Universals on troops only after a big loss. About 1,700 Lv10 were replaced by Lv8/Lv9 this week: promote those, no universals",
+       "cost": "Troops 43,174 of 43,174"
       },
       {
        "id": "hq-speed-fast-builder",
@@ -162,7 +173,7 @@
     {
      "type": "build",
      "title": "HQ 31",
-     "detail": "Base Expansion is the only missing requirement. Also 1.3G iron and 1.3G food. Gives hero level cap 155 and 210M hero EXP.",
+     "detail": "Base Expansion is the only missing requirement. Also 1.4G iron, 1.4G food and 1.2M oil: 928K oil on hand now (3.0M was in inventory on 11/8). Gives hero level cap 155 and 210M hero EXP.",
      "cost": "1.44M oil total",
      "status": "todo",
      "id": "hq-31",
@@ -207,11 +218,11 @@
    "steps": [
     {
      "type": "research",
-     "title": "Next free queue: finish the tank nodes",
+     "title": "Queue 1 next: finish the hero-tree tank nodes",
      "cost": "Research",
      "status": "todo",
      "id": "p3-hero-tree-tank-finish",
-     "detail": "No queue is on tank boosts right now. Levels are from 10/25; check them before you start.",
+     "detail": "Queue 1 is on Tank Synergy – Defense I 3 → 4 (Tank Mastery tree, 1d 16h left). When it finishes, put the hero-tree nodes next: they give +2% each.",
      "subs": [
       {
        "id": "p3-tank-mastery-ii-5",
@@ -229,25 +240,26 @@
      "type": "gear",
      "title": "Gear stars: Marshall → Williams → Stetmann",
      "cost": "Blueprints",
-     "status": "later",
+     "status": "todo",
      "id": "p2-gear-stars-marshall-williams-stetmann",
-     "detail": "Kimberly and Murphy have 4-5 star pieces; Marshall has 1 star, Williams 2, Stetmann 2",
+     "detail": "Marshall now has stars on all four pieces (cannon, armor, chip 1★, radar 2★). Williams' radar 1 → 2★ and Stetmann's chip 0 → 1★. Gear power +196K this week; Marshall's gear HP 310K → 403K.",
      "subs": [
       {
        "id": "p2-gear-stars-marshall",
-       "title": "Gear stars",
+       "title": "Gear stars (all four pieces starred)",
        "hero": "Marshall",
-       "cost": "Blueprints"
+       "cost": "Blueprints",
+       "status": "done"
       },
       {
        "id": "p2-gear-stars-williams",
-       "title": "Gear stars: armor and radar first (lowest resistance)",
+       "title": "Gear stars: cannon and chip are still at 0★ (armor 1★, radar 2★)",
        "hero": "Williams",
        "cost": "Blueprints"
       },
       {
        "id": "p2-gear-stars-stetmann",
-       "title": "Gear stars",
+       "title": "Gear stars: armor and radar are still at 0★ (cannon 2★, chip 1★)",
        "hero": "Stetmann",
        "cost": "Blueprints"
       }
@@ -256,9 +268,9 @@
     {
      "type": "honor",
      "title": "Wall of Honor: aim shards at the 50-level milestones",
-     "cost": "Universal tank shards + hero shards",
+     "cost": "Wall shards (48 on hand) + purple shards (27)",
      "status": "todo",
-     "detail": "Murphy reached 50: tanks now have +1.00% attack and +0.50% HP from the wall. Marshall jumped 25 → 37. Universal tank shards: 43 on hand. Purple shards jumped 28 → 91.",
+     "detail": "Marshall 37 → 53 passed 50: tanks now get +0.50% defense, +0.50% HP and +1.00% attack from the wall. Williams 17 → 24, Mason 88 → 95, Murphy 51.",
      "id": "p3-woh-milestones",
      "subs": [
       {
@@ -277,20 +289,26 @@
       },
       {
        "id": "woh-marshall-50",
-       "title": "Marshall 37 → 50: +0.5% tank defense (13 levels)",
+       "title": "Marshall 37 → 50: +0.5% tank defense (now 53)",
        "hero": "Marshall",
-       "cost": "8 per level, about 104"
+       "cost": "8 per level, about 104",
+       "status": "done"
       },
       {
        "id": "woh-mason-100",
-       "title": "Mason 88 → 100: +0.5% tank attack. Same purple pool as Scarlett (91 on hand)",
-       "cost": "20 purple per level, 240 total"
+       "title": "Mason 95 → 100: +0.5% tank attack (see Ready now)",
+       "cost": "10 purple per level, 50 total"
       },
       {
        "id": "woh-scarlett-5-stars",
-       "title": "Scarlett's next tier: 91 of 134 purple shards. Purple goes to whichever you pick first; Scarlett's tier is closer",
+       "title": "Scarlett's next tier: 27 of 113 purple shards, after Mason reaches 100",
        "hero": "Scarlett",
-       "cost": "43 more purple"
+       "cost": "86 more purple"
+      },
+      {
+       "id": "woh-next-50",
+       "title": "Next tank milestone: Stetmann 19 → 50 (+0.5% tank defense, 7 per level) or Williams 24 → 50 (+0.5% tank HP, 10 per level)",
+       "cost": "About 220-260 wall shards"
       }
      ]
     },
@@ -299,7 +317,7 @@
      "title": "Skills that boost the whole squad",
      "cost": "Skill medals",
      "status": "todo",
-     "detail": "This week: Murphy Cannon Fire II 22 → 26, Marshall skill 1 25 → 26. 36,652 medals on hand.",
+     "detail": "This week: Murphy Cannon Fire II 26 → 30 and Ironclad Barrier II 34 → 35, Marshall Focus Fire 26 → 28. Marshall's weapon raised his cap to 31. 54,621 medals on hand.",
      "id": "p2-skill-1-marshall-stetmann-williams",
      "subs": [
       {
@@ -318,9 +336,10 @@
       },
       {
        "id": "p2-skill-murphy-ironclad-35",
-       "title": "Ironclad Barrier II 34 → 35: Murphy's weapon raised the cap",
+       "title": "Ironclad Barrier II 34 → 35",
        "hero": "Murphy",
-       "cost": "34,000 medals"
+       "cost": "34,000 medals",
+       "status": "done"
       },
       {
        "id": "p2-skill-marshall-command-strategy",
@@ -330,9 +349,21 @@
        "status": "done"
       },
       {
+       "id": "p2-skill-marshall-command-31",
+       "title": "Command Strategy 30 → 31 (squad attack): Marshall's weapon raised the cap",
+       "hero": "Marshall",
+       "cost": "26,000 medals"
+      },
+      {
+       "id": "p2-skill-murphy-ironclad-36",
+       "title": "Ironclad Barrier II 35 → 36 (squad damage taken)",
+       "hero": "Murphy",
+       "cost": "36,000 medals"
+      },
+      {
        "id": "p2-skill-1-catch-up",
-       "title": "Then skill 1: Murphy (26 of 35), Marshall (26 of 30), Williams (26)",
-       "cost": "18,000 medals each"
+       "title": "Then skill 1: Murphy (30 of 36), Marshall (28 of 31), Williams (26 of 30)",
+       "cost": "22,000-26,000 medals each"
       }
      ]
     },
@@ -341,7 +372,7 @@
      "title": "Decorations that add hero stats",
      "cost": "Decor components",
      "status": "todo",
-     "detail": "Decor gives every hero +223,676 HP and +9,004 attack (was +218,174 / +8,656) · UR collected 27/39 · decor power 8.48M",
+     "detail": "Decor wasn't recorded this week. Hero Power's decor & building row rose 15.49M → 16.14M; every hero now gets +296,990 HP and +10,593 attack from buildings and decor.",
      "id": "p3-decor-hero-stats",
      "subs": [
       {
@@ -381,7 +412,8 @@
       },
       {
        "id": "decor-skip",
-       "title": "Leave Warrior's and Military Monument alone: components can't upgrade them"
+       "title": "Leave Warrior's and Military Monument alone: components can't upgrade them",
+       "status": "done"
       }
      ]
     },
@@ -435,11 +467,11 @@
        "id": "p3-kimberly-ew-20-30",
        "title": "Exclusive Weapon 20 → 30",
        "hero": "Kimberly",
-       "cost": "150 shards per level (101 on hand)"
+       "cost": "150 per level (21 universal, 0 own on hand)"
       },
       {
        "id": "p3-marshall-ew-to-20",
-       "title": "Exclusive Weapon 3 → 20 after Murphy reaches 20",
+       "title": "Exclusive Weapon 5 → 20 after Murphy reaches 20",
        "hero": "Marshall",
        "cost": "Marshall shards"
       }
@@ -463,10 +495,10 @@
     {
      "type": "drone",
      "title": "Overlord: Bond Rating \"Rookie Partner I\"",
-     "cost": "28 training levels × 50 items (27 on hand)",
+     "cost": "7 training levels × 50 items (40 on hand)",
      "status": "later",
      "id": "p4-overlord-rookie-partner",
-     "detail": "Answer to your note: the Overlord adds 0 to Squad 1 power. It gives every hero +4,674 attack and +188,358 HP, but the game doesn't count those in Hero Power, so they help fights only. Promotion needs Attack 94, Defense 89 and HP 89 all at 100 and unlocks its skills.",
+     "detail": "HP training reached 100 and Defense went 89 → 99. Promotion needs Attack and Defense at 100 too, then unlocks its skills. Overlord power 659K → 706K. Open question: Hero Level power rose about 390K this week with no level-ups; the Overlord's HP training (+22K HP per hero) and the drone (+16K) are the only growing sources without a row of their own.",
      "subs": [
       {
        "id": "overlord-attack-100",
@@ -475,13 +507,19 @@
       },
       {
        "id": "overlord-defense-100",
-       "title": "Defense Support 89 → 100",
-       "cost": "11 levels"
+       "title": "Defense Support 99 → 100",
+       "cost": "1 level"
       },
       {
        "id": "overlord-hp-100",
-       "title": "Survival Training 89 → 100 (biggest: +6,379 HP to every hero per level)",
-       "cost": "11 levels"
+       "title": "Survival Training 89 → 100",
+       "cost": "11 levels",
+       "status": "done"
+      },
+      {
+       "id": "overlord-power-test",
+       "title": "Test: note Hero Power, do one Overlord training level, check Hero Power again",
+       "cost": "1 level"
       }
      ]
     }
@@ -659,7 +697,7 @@
   },
   {
    "icon": "power",
-   "text": "Squad 1 power = the five tanks' hero power + troops. Drone and Overlord add big hero stats for fights (+1.14M and +188K HP per hero), but the game leaves both out of Hero Power, so not this number."
+   "text": "Squad 1 power = the five tanks' hero power + troops. Drone and Overlord add big hero stats for fights (+1.15M and +211K HP per hero) and Hero Power has no row for either; Hero Level's unexplained growth is being tested."
   },
   {
    "icon": "weapon",
@@ -699,6 +737,76 @@
   }
  ],
  "recaps": [
+  {
+   "date": "2026-11-16",
+   "title": "Squad 1 31.48M, Age of Oil 43%",
+   "sources": "Heroes video (all 31), Squad 1 stat breakdowns / squads / power details video, research / Age of Oil / Wall of Honor video, Drill Ground / Overlord / drone video, site checklist",
+   "highlights": [
+    {
+     "icon": "hero",
+     "text": "Squad 1 31.01M → 31.48M (+0.47M). The five tanks rose 458K: Marshall +200K, Williams +99K, Murphy +70K, Stetmann +52K, Kimberly +38K. Troop share 9.34M. Squad 2 is 20.39M, Squad 3 22.26M, Squad 4 21.22M."
+    },
+    {
+     "icon": "research",
+     "text": "Age of Oil 35% → 43%: Training Cost I, Healing Cost II and Parts Workshop done, and Oil Output III is already 6/10 with level 7 in queue 2 (5d 16h left)."
+    },
+    {
+     "icon": "build",
+     "text": "HQ 31 check: about 45-50 research days left, then the 47-day build. That needs about 50 speedup days by Dec 31, against about 140 from stores. Well ahead of last week's 95-125."
+    },
+    {
+     "icon": "weapon",
+     "text": "Marshall's Exclusive Weapon 2 → 4 (skill cap 31), Murphy's 17 → 18. Marshall's next level is ready again (21 of 20 shards); Murphy's needs 95."
+    },
+    {
+     "icon": "gear",
+     "text": "Gear stars: Marshall has stars on all four pieces now (radar 2★), Williams' radar 1 → 2★, Stetmann's chip 0 → 1★. Gear power +196K."
+    },
+    {
+     "icon": "honor",
+     "text": "Marshall 37 → 53 on the Wall: tanks now get +0.50% defense too. Williams 17 → 24, Mason 88 → 95, Murphy 51. Wall HP for every hero 60.8K → 67.0K."
+    },
+    {
+     "icon": "skill",
+     "text": "Murphy Cannon Fire II 26 → 30 and Ironclad Barrier II 34 → 35, Marshall Focus Fire 26 → 28. 54,621 medals left."
+    },
+    {
+     "icon": "drone",
+     "text": "Overlord 659K → 706K: HP training hit 100 and Defense 89 → 99; Attack 94 is the last one short. Drone critical upgrade stage 3 → 4."
+    },
+    {
+     "icon": "power",
+     "text": "Total power 174.6M → 175.8M. Hero power +1.58M (every hero +37K). Unit power −619K: about 1,700 Lv10 troops were replaced by Lv8 and Lv9 (1,540 and 828 now). Tech +114K."
+    },
+    {
+     "icon": "hero",
+     "text": "Venom 79 → 103 and 4 stars. Carlie, Sarah and Loki each moved up a tier."
+    },
+    {
+     "icon": "trend",
+     "text": "Open question: Hero Level power rose about 390K with no level-ups (about 12.7K per hero), like last week. The drone and the Overlord's HP training are the only growing sources without a row of their own, so test with one Overlord level."
+    }
+   ],
+   "next": "Get Mason to 100 on the Wall (23 more purple), take Marshall's weapon to 5, keep queue 2 on Oil Output III, and move queue 1 to the hero-tree tank nodes when Tank Synergy finishes.",
+   "stats": [
+    {
+     "label": "Total power",
+     "value": "175.8M"
+    },
+    {
+     "label": "Squad 1",
+     "value": "31.48M"
+    },
+    {
+     "label": "Tank heroes",
+     "value": "22.14M"
+    },
+    {
+     "label": "Hero power",
+     "value": "82.2M"
+    }
+   ]
+  },
   {
    "date": "2026-11-08",
    "title": "Milestone 1: Squad 1 31.01M",
@@ -1008,6 +1116,22 @@
  ],
  "sync_url": "https://script.google.com/macros/s/AKfycbzrvFoEtvCS2hRavL6MjntacrMdNjW6YYp__8qPOZCyVsQj1UzOyfqhYp_tD0t4P3dL/exec",
  "archive": [
+  {
+   "date": "2026-11-16",
+   "steps": [
+    {
+     "type": "weapon",
+     "title": "Exclusive Weapon 2 → 3",
+     "hero": "Marshall",
+     "cost": "20 shards (43 on hand)",
+     "status": "done",
+     "detail": "Still ready and still not done: Murphy needs 99 for his next level, so 20 here costs him nothing this week. +6,884 HP, +152 attack, +55 defense.",
+     "id": "p1-marshall-ew-2-3",
+     "phase": 1,
+     "phase_name": "Ready now"
+    }
+   ]
+  },
   {
    "date": "2026-11-08",
    "steps": [
