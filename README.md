@@ -10,3 +10,10 @@ Recaps, goal progress and the game plan for my Last War account, built from scre
 ```bash
 python3 build_site.py
 ```
+
+## Weekly review from the phone
+
+1. In Photos, save the recordings to Files › iCloud Drive › Documents › Last War › Video Upload › `<Mon D> Video`.
+2. In the Claude app, start a Code session on the Mac in this folder and say "weekly review".
+
+The session follows `.claude/skills/weekly-review/SKILL.md`. The Mac must be awake with the Claude app open.
