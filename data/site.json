@@ -39,6 +39,42 @@
    "estimate": "+0.05M to +0.1M",
    "steps": [
     {
+     "type": "drone",
+     "title": "Overlord: Rookie Partner I, then into Squad 1's march",
+     "cost": "150 certificates (160 on hand) + 9,800 guidebooks + Bond Badges (19 on hand)",
+     "status": "todo",
+     "id": "p4-overlord-rookie-partner",
+     "detail": "Training Certificates are only needed every 5th level, so you have enough. Promotion unlocks march deployment, skills and promotion levels, and +20% resistance to all damage for the squad it joins. Overlord power is 708,875 (11/18).",
+     "subs": [
+      {
+       "id": "overlord-hp-100",
+       "title": "Survival Training 89 → 100",
+       "cost": "Done",
+       "status": "done"
+      },
+      {
+       "id": "overlord-attack-100",
+       "title": "Joint Attack 94 → 100",
+       "cost": "100 certificates (levels 95 and 100) + 8,400 guidebooks"
+      },
+      {
+       "id": "overlord-defense-100",
+       "title": "Defense Support 99 → 100",
+       "cost": "50 certificates + 1,400 guidebooks"
+      },
+      {
+       "id": "overlord-promote-rp1",
+       "title": "Promote to Rookie Partner I with Bond Badges",
+       "cost": "Check the badge cost on the Promote screen (19 on hand)"
+      },
+      {
+       "id": "overlord-squad1-measure",
+       "title": "Assign the Overlord to Squad 1: note Squad 1 power before and after",
+       "cost": "Free"
+      }
+     ]
+    },
+    {
      "type": "weapon",
      "title": "Exclusive Weapon 18 → 20",
      "hero": "Murphy",
@@ -76,9 +112,9 @@
     {
      "type": "research",
      "title": "Age of Oil: down to Base Expansion",
-     "cost": "About 45-50 research days with buffs",
+     "cost": "Base Expansion: 10d 6h left on 11/18",
      "status": "todo",
-     "detail": "Age of Oil 35% → 43%. Training Cost I, Healing Cost II and Parts Workshop are done, and Oil Output III is already 6/10 with level 7 in queue 2 (5d 16h left).",
+     "detail": "Age of Oil 47% (11/18): Oil Output III is maxed and Base Expansion is researching.",
      "id": "p2-age-of-oil-hq-expansion",
      "subs": [
       {
@@ -119,13 +155,14 @@
       },
       {
        "id": "aoo-oil-output-iii",
-       "title": "Oil Output III to 10/10: 6/10 now, level 7 researching (one node, so one level at a time)",
-       "cost": "5d 16h left on level 7, then 3 more levels"
+       "title": "Oil Output III to 10/10",
+       "cost": "Done",
+       "status": "done"
       },
       {
        "id": "aoo-base-expansion",
-       "title": "Base Expansion: HQ cap raised to 35",
-       "cost": "18d 2h · 174.1M gold"
+       "title": "Base Expansion: HQ cap raised to 35 (researching)",
+       "cost": "10d 6h left on 11/18"
       }
      ]
     },
@@ -134,18 +171,18 @@
      "title": "Speedups: all in on HQ 31",
      "cost": "About 22 speedup days a week",
      "status": "todo",
-     "detail": "On hand: 34d 21h construction, 4d 7h universal, 2d 10h research. The build is 47d 1h, so construction speedups already cover most of it. Research left is about 45-50 days (Oil Output III 7-10, then Base Expansion). If universals go to research until Base Expansion is done, HQ 31 can land in the first half of December, weeks before Dec 31.",
+     "detail": "The HQ 31 build is 44d 16h and you have 39d of construction speedups, a 5d 16h gap. Base Expansion had 10d 6h left on 11/18, with 9h 20m of research and universal speedups on hand and 100h universal from the Campaign Store on 11/19. HQ 31 lands between about Nov 21 and Nov 27 depending on how many universals go to it.",
      "id": "hq-build-speed",
      "subs": [
       {
        "id": "hq-speed-research-first",
        "title": "Research speedups and universals go on Oil Output III and Base Expansion, on Alliance Duel research day when you can. Only queue 2 is on the path; that's fine, because it's one node at a time",
-       "cost": "2d 10h research + 4d 7h universal on hand"
+       "cost": "9h 20m on hand on 11/18 + 100h Campaign Store"
       },
       {
        "id": "hq-speed-bank-construction",
-       "title": "Bank construction speedups for the HQ 31 build (47d 1h with buffs): 34d 21h banked",
-       "cost": "34d 21h on hand, 2d 2h a week"
+       "title": "Construction speedups for the HQ 31 build (44d 16h): 39d banked",
+       "cost": "5d 16h gap"
       },
       {
        "id": "hq-speed-wall",
@@ -173,8 +210,8 @@
     {
      "type": "build",
      "title": "HQ 31",
-     "detail": "Base Expansion is the only missing requirement. Also 1.4G iron, 1.4G food and 1.2M oil: 928K oil on hand now (3.0M was in inventory on 11/8). Gives hero level cap 155 and 210M hero EXP.",
-     "cost": "1.44M oil total",
+     "detail": "Base Expansion is the only missing requirement. Also 1.4G iron, 1.4G food, 460M gold and 1.2M oil. Gives hero level cap 155 and 210M hero EXP.",
+     "cost": "1.2M oil · 44d 16h build",
      "status": "todo",
      "id": "hq-31",
      "subs": [
@@ -204,7 +241,7 @@
       {
        "id": "hq31-headquarters",
        "title": "Headquarters to 31",
-       "cost": "1.2M oil · 47d 1h build"
+       "cost": "1.2M oil · 44d 16h build"
       }
      ]
     }
@@ -461,6 +498,36 @@
        "cost": "Decor step"
       }
      ]
+    },
+    {
+     "type": "drone",
+     "title": "Overlord after Rookie Partner I",
+     "cost": "Bond Badges, Training Certificates, Skill Badges",
+     "status": "later",
+     "id": "p3-overlord-loop",
+     "detail": "Bond Rating ranks add attack, defense and HP to your heroes. Each 10-rank tier is gated on all three trainings going up another 50 levels (150, 200, ...).",
+     "subs": [
+      {
+       "id": "overlord-badges-weekly",
+       "title": "Bond Badges every week: VIP Store and Alliance Store (1 each), VS day 5, event shops",
+       "cost": "Badges"
+      },
+      {
+       "id": "overlord-training-order",
+       "title": "Training between gates: Survival (HP) first, Joint Attack second, Defense last; catch Defense up before each 50-level gate",
+       "cost": "Certificates every 5th level"
+      },
+      {
+       "id": "overlord-skill-order",
+       "title": "Skills in order: Brutal Roar, Overlord's Armor, Furious Hunt, Riot Shot",
+       "cost": "Skill Badges"
+      },
+      {
+       "id": "overlord-shards-cap",
+       "title": "Overlord shards only up to promotion level 60 (4,700 total); prefer universal Overlord shards",
+       "cost": "Shards"
+      }
+     ]
     }
    ]
   },
@@ -506,37 +573,6 @@
      "cost": "Skill medals",
      "status": "later",
      "id": "p3-skills-toward-max-drone-levels"
-    },
-    {
-     "type": "drone",
-     "title": "Overlord: Bond Rating \"Rookie Partner I\"",
-     "cost": "7 training levels × 50 items (40 on hand)",
-     "status": "later",
-     "id": "p4-overlord-rookie-partner",
-     "detail": "HP training reached 100 and Defense went 89 → 99. Promotion needs Attack and Defense at 100 too, then unlocks its skills. Overlord power 659K → 706K. Open question: Hero Level power rose about 390K this week with no level-ups; the Overlord's HP training (+22K HP per hero) and the drone (+16K) are the only growing sources without a row of their own.",
-     "subs": [
-      {
-       "id": "overlord-attack-100",
-       "title": "Joint Attack 94 → 100",
-       "cost": "6 levels"
-      },
-      {
-       "id": "overlord-defense-100",
-       "title": "Defense Support 99 → 100",
-       "cost": "1 level"
-      },
-      {
-       "id": "overlord-hp-100",
-       "title": "Survival Training 89 → 100",
-       "cost": "11 levels",
-       "status": "done"
-      },
-      {
-       "id": "overlord-power-test",
-       "title": "Test: note Hero Power, do one Overlord training level, check Hero Power again",
-       "cost": "1 level"
-      }
-     ]
     }
    ]
   },
@@ -712,7 +748,7 @@
   },
   {
    "icon": "power",
-   "text": "Squad 1 power = the five tanks' hero power + troops. Drone and Overlord add big hero stats for fights (+1.15M and +211K HP per hero) and Hero Power has no row for either; Hero Level's unexplained growth is being tested."
+   "text": "Squad 1 power = the five tanks' hero power + troops. The Overlord can join the march after Rookie Partner I; measure Squad 1 before and after. The drone adds hero stats for fights but has no Hero Power row."
   },
   {
    "icon": "weapon",
@@ -741,6 +777,10 @@
   {
    "icon": "troops",
    "text": "Troop slots raise total power, not Squad 1: its troop share held at 9.33M while unit power rose 23M."
+  },
+  {
+   "icon": "spend",
+   "text": "Event shops: Bond Badges first, then Training Certificates. Never spend event currency on Training Guidebooks."
   },
   {
    "icon": "spend",
