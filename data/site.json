@@ -1,9 +1,9 @@
 {
  "title": "Last War Command",
- "commander": "HQ 30 · VIP 12 · Tank main",
+ "commander": "HQ 31 · VIP 12 · Tank main",
  "goal": {
   "name": "Squad 1 to 40M",
-  "rule": "HQ upgrades allowed: HQ 31 before Season 4",
+  "rule": "HQ upgrades allowed: HQ 31 reached Nov 19, HQ 32 next",
   "set": "2026-10-13",
   "baseline": 29560000,
   "target": 40000000,
@@ -27,8 +27,8 @@
   ],
   "rebaselined": "2026-10-18",
   "hq_target": {
-   "level": 31,
-   "by": "Season 4 (about Dec 31)"
+   "level": 32,
+   "by": "no date set (HQ 31 reached 11/19, about 6 weeks before Season 4)"
   }
  },
  "plan": [
@@ -39,209 +39,143 @@
    "estimate": "+0.05M to +0.1M",
    "steps": [
     {
-     "type": "drone",
-     "title": "Overlord: Rookie Partner I, then into Squad 1's march",
-     "cost": "150 certificates (160 on hand) + 9,800 guidebooks + Bond Badges (19 on hand)",
+     "type": "hero",
+     "title": "Level the five tanks 150 → 155",
      "status": "todo",
-     "id": "p4-overlord-rookie-partner",
-     "detail": "Training Certificates are only needed every 5th level, so you have enough. Promotion unlocks march deployment, skills and promotion levels, and +20% resistance to all damage for the squad it joins. Overlord power is 708,875 (11/18).",
+     "id": "p1-tanks-155",
+     "cost": "Hero EXP: 11.0G on hand, 200M for the first level",
+     "detail": "HQ 31 raised the level cap to 155 and nobody has moved yet. Each level adds march size and hero power; Murphy first.",
      "subs": [
       {
-       "id": "overlord-hp-100",
-       "title": "Survival Training 89 → 100",
-       "cost": "Done",
-       "status": "done"
+       "id": "tanks-155-murphy",
+       "title": "Murphy 150 → 155",
+       "hero": "Murphy",
+       "cost": "Hero EXP"
       },
       {
-       "id": "overlord-attack-100",
-       "title": "Joint Attack 94 → 100",
-       "cost": "100 certificates (levels 95 and 100) + 8,400 guidebooks"
+       "id": "tanks-155-kimberly",
+       "title": "Kimberly 150 → 155",
+       "hero": "Kimberly",
+       "cost": "Hero EXP"
       },
       {
-       "id": "overlord-defense-100",
-       "title": "Defense Support 99 → 100",
-       "cost": "50 certificates + 1,400 guidebooks"
+       "id": "tanks-155-marshall",
+       "title": "Marshall 150 → 155",
+       "hero": "Marshall",
+       "cost": "Hero EXP"
       },
       {
-       "id": "overlord-promote-rp1",
-       "title": "Promote to Rookie Partner I with Bond Badges",
-       "cost": "Check the badge cost on the Promote screen (19 on hand)"
+       "id": "tanks-155-williams",
+       "title": "Williams 150 → 155",
+       "hero": "Williams",
+       "cost": "Hero EXP"
       },
       {
-       "id": "overlord-squad1-measure",
-       "title": "Assign the Overlord to Squad 1: note Squad 1 power before and after",
-       "cost": "Free"
+       "id": "tanks-155-stetmann",
+       "title": "Stetmann 150 → 155",
+       "hero": "Stetmann",
+       "cost": "Hero EXP"
       }
      ]
     },
     {
      "type": "weapon",
-     "title": "Exclusive Weapon 18 → 20",
+     "title": "Exclusive Weapon 19 → 20",
      "hero": "Murphy",
-     "cost": "95 universal weapon shards for the next level (21 on hand)",
+     "cost": "98 universal weapon shards for the next level (27 on hand)",
      "status": "todo",
-     "detail": "Murphy went 17 → 18 this week (HP +416K → +449K, attack +3,006 → +3,244). Level 19 gives HP +482,256.",
+     "detail": "Murphy went 18 → 19 this week. Level 20 gives HP +515,287 and 4.0% resistance.",
      "id": "p1-murphy-ew-15-20"
     },
     {
      "type": "weapon",
-     "title": "Exclusive Weapon 4 → 5",
+     "title": "Exclusive Weapon 5 → 6",
      "hero": "Marshall",
-     "cost": "20 shards (21 on hand)",
-     "status": "todo",
-     "detail": "Ready again: Marshall went 2 → 4 this week and his skill cap is now 31. Level 5: HP +55,075 → +61,959, attack +1,212 → +1,364, resistance 2.0% → 2.5%. Murphy needs 95 per level, so this costs him about a week of shards.",
+     "cost": "40 shards (27 on hand)",
+     "status": "later",
+     "detail": "Marshall went 4 → 5 this week. Level 6 costs 40 now and raises his skill cap to 32. Murphy's weapon comes first.",
      "id": "p1-marshall-ew-4-5"
-    },
-    {
-     "type": "honor",
-     "title": "Wall of Honor 95 → 100",
-     "hero": "Mason",
-     "cost": "10 purple shards per level, 50 total (27 on hand)",
-     "status": "todo",
-     "detail": "Five levels from the 100 milestone: +0.5% tank attack. Purple shards are shared with Scarlett's next tier (113), so Mason goes first.",
-     "id": "p1-mason-woh-100"
     }
    ]
   },
   {
    "phase": 2,
-   "name": "Road to HQ 31",
-   "window": "Before Season 4 (about Dec 31)",
-   "estimate": "Hero level cap 150 → 155",
+   "name": "Road to HQ 32",
+   "window": "Next (no date set)",
+   "estimate": "Hero level cap 155 → 160",
    "steps": [
     {
-     "type": "research",
-     "title": "Age of Oil: down to Base Expansion",
-     "cost": "Base Expansion: 10d 6h left on 11/18",
+     "type": "build",
+     "title": "HQ 32",
+     "cost": "About 4.2G food, 5.9G iron, 1.7G gold, 4.1M oil in total",
      "status": "todo",
-     "detail": "Age of Oil 47% (11/18): Oil Output III is maxed and Base Expansion is researching.",
-     "id": "p2-age-of-oil-hq-expansion",
+     "id": "hq-32",
      "subs": [
       {
-       "id": "aoo-focused-rapid",
-       "title": "Focused Training V + Rapid Field Dressing V, Lv1",
-       "cost": "3d 20h each",
-       "status": "done"
+       "id": "hq32-tech-center-31",
+       "title": "Tech Center to 31 (now 30)",
+       "cost": "0.81M oil"
       },
       {
-       "id": "aoo-oil-output-ii",
-       "title": "Oil Output II to 10/10 (7/10, level 8 in queue, 6d 18h left)",
-       "cost": "~7d per level",
-       "status": "done"
+       "id": "hq32-barracks-31",
+       "title": "Barracks to 31 (upgrading, 21d 4h left on 11/22)",
+       "cost": "0.36M oil"
       },
       {
-       "id": "aoo-emergency-infirmary",
-       "title": "Emergency Capacity I + Infirmary Expansion V, Lv1",
-       "cost": "4d 18h each",
-       "status": "done"
+       "id": "hq32-tank-center-31",
+       "title": "Tank Center to 31 (now 30)",
+       "cost": "0.56M oil"
       },
       {
-       "id": "aoo-more-oil-wells",
-       "title": "More Oil Wells",
-       "cost": "Research",
-       "status": "done"
+       "id": "hq32-wall-31",
+       "title": "Wall to 31 (now 30, upgrading, 29d 5h left on 11/22)",
+       "cost": "0.68M oil"
       },
       {
-       "id": "aoo-training-healing-cost",
-       "title": "Training Cost I + Healing Cost II, Lv1",
-       "cost": "Done",
-       "status": "done"
-      },
-      {
-       "id": "aoo-parts-workshop",
-       "title": "Parts Workshop, Lv1",
-       "cost": "Done",
-       "status": "done"
-      },
-      {
-       "id": "aoo-oil-output-iii",
-       "title": "Oil Output III to 10/10",
-       "cost": "Done",
-       "status": "done"
-      },
-      {
-       "id": "aoo-base-expansion",
-       "title": "Base Expansion: HQ cap raised to 35 (researching)",
-       "cost": "10d 6h left on 11/18"
+       "id": "hq32-headquarters",
+       "title": "Headquarters to 32",
+       "cost": "2.30M oil"
       }
-     ]
+     ],
+     "detail": "Barracks and Wall are already upgrading to 31. Tech Center and Tank Center are next, then HQ 32."
     },
     {
      "type": "build",
-     "title": "Speedups: all in on HQ 31",
-     "cost": "About 22 speedup days a week",
+     "title": "Resources for HQ 32",
      "status": "todo",
-     "detail": "The HQ 31 build is 44d 16h and you have 39d of construction speedups, a 5d 16h gap. Base Expansion had 10d 6h left on 11/18, with 9h 20m of research and universal speedups on hand and 100h universal from the Campaign Store on 11/19. HQ 31 lands between about Nov 21 and Nov 27 depending on how many universals go to it.",
-     "id": "hq-build-speed",
+     "id": "p2-rss-hq32",
+     "cost": "On hand: 670M food, 1.2G iron, 396M gold, 793K oil",
+     "detail": "Your note: RSS ran out on HQ 31. HQ 32 needs about 6x the food, 5x the iron and 4x the gold you have now. Cheapest first: raise output, stop RSS leaks, then add income.",
      "subs": [
       {
-       "id": "hq-speed-research-first",
-       "title": "Research speedups and universals go on Oil Output III and Base Expansion, on Alliance Duel research day when you can. Only queue 2 is on the path; that's fine, because it's one node at a time",
-       "cost": "9h 20m on hand on 11/18 + 100h Campaign Store"
+       "id": "rss-production-record",
+       "title": "Record hourly output (farms, iron mines, gold mines, oil wells) so we can time HQ 32",
+       "cost": "Free"
       },
       {
-       "id": "hq-speed-bank-construction",
-       "title": "Construction speedups for the HQ 31 build (44d 16h): 39d banked",
-       "cost": "5d 16h gap"
-      },
-      {
-       "id": "hq-speed-wall",
-       "title": "Wall and Hospital finish on their own: no speedups, HQ 31 doesn't need them",
-       "cost": "Wall 11d 4h left, Hospital 7d 15h left"
-      },
-      {
-       "id": "hq-speed-troops",
-       "title": "Universals on troops only after a big loss. About 1,700 Lv10 were replaced by Lv8/Lv9 this week: promote those, no universals",
-       "cost": "Troops 43,174 of 43,174"
-      },
-      {
-       "id": "hq-speed-fast-builder",
-       "title": "Fast Builder V as high as it goes (6/10, +15%; level 7 is 6d 1h)",
+       "id": "rss-aoo-output",
+       "title": "Age of Oil output research: Iron Output 1 → 2 (1d 20h), Coin Output V 1 → 2 (1d 16h), Food Output V 2 → 3 (2d 9h)",
        "cost": "Research"
       },
       {
-       "id": "hq-speed-oil",
-       "title": "Build oil: 1.5M on hand, one well at 1,800/hr; more wells come from More Oil Wells and HQ levels",
-       "cost": "Oil",
-       "status": "done"
-      }
-     ]
-    },
-    {
-     "type": "build",
-     "title": "HQ 31",
-     "detail": "Base Expansion is the only missing requirement. Also 1.4G iron, 1.4G food, 460M gold and 1.2M oil. Gives hero level cap 155 and 210M hero EXP.",
-     "cost": "1.2M oil · 44d 16h build",
-     "status": "todo",
-     "id": "hq-31",
-     "subs": [
-      {
-       "id": "hq31-base-expansion",
-       "title": "Base Expansion research done",
-       "cost": "See Age of Oil step"
+       "id": "rss-heal-not-retrain",
+       "title": "About 27K Lv10 troops are gone: if they're in the Hospital, heal them (cheaper than retraining); don't retrain Lv10 with RSS meant for HQ 32",
+       "cost": "Healing speedups"
       },
       {
-       "id": "hq31-tech-center-30",
-       "title": "Tech Center to 30 (now 30)",
-       "cost": "No oil",
-       "status": "done"
+       "id": "rss-gather",
+       "title": "Squads 2-4 gather on the highest-level tiles; Monica's Treasure Hunter (15/30) adds resource drops from world enemies",
+       "cost": "Free"
       },
       {
-       "id": "hq31-barracks-30",
-       "title": "Barracks to 30 (now 30)",
-       "cost": "No oil",
-       "status": "done"
+       "id": "rss-chests",
+       "title": "Open resource chests for gold and iron first (gold is the scarcest: about 1.7G needed)",
+       "cost": "Inventory"
       },
       {
-       "id": "hq31-tank-center-30",
-       "title": "Tank Center to 30 (now 30)",
-       "cost": "No oil",
-       "status": "done"
-      },
-      {
-       "id": "hq31-headquarters",
-       "title": "Headquarters to 31",
-       "cost": "1.2M oil · 44d 16h build"
+       "id": "rss-economy-tech",
+       "title": "Economy tech (49%): output and 'more mines' nodes",
+       "cost": "Research"
       }
      ]
     }
@@ -259,7 +193,7 @@
      "cost": "Research",
      "status": "todo",
      "id": "p3-hero-tree-tank-finish",
-     "detail": "Queue 1 is on Tank Synergy – Defense I 3 → 4 (Tank Mastery tree, 1d 16h left). When it finishes, put the hero-tree nodes next: they give +2% each.",
+     "detail": "Queues now: Tank March Size I (3d), Final Stand II (7h), Tank Defense I (1d). Put the hero-tree nodes in the next free queue: +2% each.",
      "subs": [
       {
        "id": "p3-tank-mastery-ii-5",
@@ -305,9 +239,9 @@
     {
      "type": "honor",
      "title": "Wall of Honor: aim shards at the 50-level milestones",
-     "cost": "Wall shards (48 on hand) + purple shards (27)",
+     "cost": "Wall shards (51 on hand) + purple shards (29)",
      "status": "todo",
-     "detail": "Marshall 37 → 53 passed 50: tanks now get +0.50% defense, +0.50% HP and +1.00% attack from the wall. Williams 17 → 24, Mason 88 → 95, Murphy 51.",
+     "detail": "Mason reached 100: tank attack +1.00% from the wall. Williams jumped 24 → 36, Marshall 55, Murphy 52.",
      "id": "p3-woh-milestones",
      "subs": [
       {
@@ -334,18 +268,19 @@
       {
        "id": "woh-mason-100",
        "title": "Mason 95 → 100: +0.5% tank attack (see Ready now)",
-       "cost": "10 purple per level, 50 total"
+       "cost": "10 purple per level, 50 total",
+       "status": "done"
       },
       {
        "id": "woh-scarlett-5-stars",
-       "title": "Scarlett's next tier: 27 of 113 purple shards, after Mason reaches 100",
+       "title": "Scarlett's next tier: 149 of 200 own shards, 29 of 51 purple",
        "hero": "Scarlett",
-       "cost": "86 more purple"
+       "cost": "Purple + own shards"
       },
       {
        "id": "woh-next-50",
-       "title": "Next tank milestone: Stetmann 19 → 50 (+0.5% tank defense, 7 per level) or Williams 24 → 50 (+0.5% tank HP, 10 per level)",
-       "cost": "About 220-260 wall shards"
+       "title": "Williams 36 → 50 next: +0.5% tank HP (14 levels at about 10)",
+       "cost": "About 140 wall shards (51 on hand)"
       }
      ]
     },
@@ -354,7 +289,7 @@
      "title": "Skills that boost the whole squad",
      "cost": "Skill medals",
      "status": "todo",
-     "detail": "This week: Murphy Cannon Fire II 26 → 30 and Ironclad Barrier II 34 → 35, Marshall Focus Fire 26 → 28. Marshall's weapon raised his cap to 31. 54,621 medals on hand.",
+     "detail": "This week: Murphy Cannon Fire II 30 → 32 and Ironclad Barrier II 35 → 36 (maxed), Marshall Command Strategy 30 → 31 (maxed).",
      "id": "p2-skill-1-marshall-stetmann-williams",
      "subs": [
       {
@@ -389,17 +324,19 @@
        "id": "p2-skill-marshall-command-31",
        "title": "Command Strategy 30 → 31 (squad attack): Marshall's weapon raised the cap",
        "hero": "Marshall",
-       "cost": "26,000 medals"
+       "cost": "26,000 medals",
+       "status": "done"
       },
       {
        "id": "p2-skill-murphy-ironclad-36",
        "title": "Ironclad Barrier II 35 → 36 (squad damage taken)",
        "hero": "Murphy",
-       "cost": "36,000 medals"
+       "cost": "36,000 medals",
+       "status": "done"
       },
       {
        "id": "p2-skill-1-catch-up",
-       "title": "Then skill 1: Murphy (30 of 36), Marshall (28 of 31), Williams (26 of 30)",
+       "title": "Skill 1: Murphy (32 of 36), Marshall (28 of 31), Williams (26 of 30)",
        "cost": "22,000-26,000 medals each"
       }
      ]
@@ -409,7 +346,7 @@
      "title": "Decorations that add hero stats",
      "cost": "Decor components",
      "status": "todo",
-     "detail": "Decor power 8.48M → 8.71M with a new UR, Lovely Bears (28/39 UR). Every hero gets +235,990 HP and +9,065 attack from decor (was +223,676 / +9,004).",
+     "detail": "Decor power 8.71M → 8.84M: Ferris Wheel and Gold Bomber reached level 4. Every copy adds a little, not only full levels (Neon Sign's 11th copy: HP +6,437 → +7,312 for every hero).",
      "id": "p3-decor-hero-stats",
      "subs": [
       {
@@ -418,9 +355,15 @@
        "cost": "1 copy"
       },
       {
+       "id": "decor-bell-tower-4",
+       "title": "Bell Tower 3 → 4: 13/18 copies",
+       "cost": "5 copies"
+      },
+      {
        "id": "decor-ferris-wheel-4",
        "title": "Ferris Wheel 3 → 4: 16/18 copies",
-       "cost": "2 copies"
+       "cost": "2 copies",
+       "status": "done"
       },
       {
        "id": "decor-pyramid-3",
@@ -480,11 +423,12 @@
       {
        "id": "p3-march-tank-synergy-damage",
        "title": "Tank Synergy – Damage I to level 2 (unlocks March Size I)",
-       "cost": "Research"
+       "cost": "Research",
+       "status": "done"
       },
       {
        "id": "p3-march-tank-march-size-i",
-       "title": "Tank – March Size I, 1/5 → 5/5 (+2 per level)",
+       "title": "Tank – March Size I, 1/5 → 5/5 (+2 per level; level 2 researching, 3d left)",
        "cost": "Research"
       },
       {
@@ -503,9 +447,9 @@
      "type": "drone",
      "title": "Overlord after Rookie Partner I",
      "cost": "Bond Badges, Training Certificates, Skill Badges",
-     "status": "later",
+     "status": "todo",
      "id": "p3-overlord-loop",
-     "detail": "Bond Rating ranks add attack, defense and HP to your heroes. Each 10-rank tier is gated on all three trainings going up another 50 levels (150, 200, ...).",
+     "detail": "Rookie Partner I done and the Overlord is in Squad 1: Squad 1 rose about 2.4M from it (its 1.35M power plus its march troops). Bond ranks add attack, defense and HP to the heroes; each 10-rank tier needs all three trainings 50 levels higher.",
      "subs": [
       {
        "id": "overlord-badges-weekly",
@@ -578,44 +522,10 @@
   },
   {
    "phase": 5,
-   "name": "HQ 32 to 35",
+   "name": "HQ 33 to 35",
    "window": "After Season 4 starts",
    "estimate": "Hero level cap 155 → 175",
    "steps": [
-    {
-     "type": "build",
-     "title": "HQ 32",
-     "cost": "4.71M oil total",
-     "status": "todo",
-     "id": "hq-32",
-     "subs": [
-      {
-       "id": "hq32-tech-center-31",
-       "title": "Tech Center to 31 (now 30)",
-       "cost": "0.81M oil"
-      },
-      {
-       "id": "hq32-barracks-31",
-       "title": "Barracks to 31 (now 30)",
-       "cost": "0.36M oil"
-      },
-      {
-       "id": "hq32-tank-center-31",
-       "title": "Tank Center to 31 (now 30)",
-       "cost": "0.56M oil"
-      },
-      {
-       "id": "hq32-wall-31",
-       "title": "Wall to 31 (now 29)",
-       "cost": "0.68M oil"
-      },
-      {
-       "id": "hq32-headquarters",
-       "title": "Headquarters to 32",
-       "cost": "2.30M oil"
-      }
-     ]
-    },
     {
      "type": "build",
      "title": "HQ 33",
@@ -740,15 +650,15 @@
  "rules": [
   {
    "icon": "build",
-   "text": "HQ 31 before Season 4 (about Dec 31). Each HQ level raises the hero level cap by 5."
+   "text": "HQ 31 reached Nov 19, six weeks early. Next: HQ 32 (Tech Center, Barracks, Tank Center and Wall to 31). Each HQ level raises the hero level cap by 5."
   },
   {
    "icon": "build",
-   "text": "Speedups go to HQ 31 first: Age of Oil research, then the HQ build. Universals on troops only after a big loss."
+   "text": "Construction speedups go to the HQ 32 buildings: Barracks, Wall, Tech Center, Tank Center, then HQ. Universals on troops only after a big loss."
   },
   {
    "icon": "power",
-   "text": "Squad 1 power = the five tanks' hero power + troops. The Overlord can join the march after Rookie Partner I; measure Squad 1 before and after. The drone adds hero stats for fights but has no Hero Power row."
+   "text": "Squad 1 power = the five tanks' hero power + the Overlord + troops. The Overlord in the march added about 2.4M (its own power plus its troops). The drone adds hero stats for fights but has no Hero Power row."
   },
   {
    "icon": "weapon",
@@ -772,7 +682,7 @@
   },
   {
    "icon": "research",
-   "text": "One queue stays on the Age of Oil until Base Expansion."
+   "text": "Base Expansion is done. The Age of Oil output nodes (food, iron, coin) now feed resources for HQ 32."
   },
   {
    "icon": "troops",
@@ -792,6 +702,76 @@
   }
  ],
  "recaps": [
+  {
+   "date": "2026-11-22",
+   "title": "HQ 31 done; Squad 1 34.34M with the Overlord",
+   "sources": "Heroes video (all 31), resources / Wall of Honor / tank stats / power details / squads / Drill Ground video, survivors and decoration gallery video, research video, site checklist and notes",
+   "highlights": [
+    {
+     "icon": "hero",
+     "text": "Squad 1 31.49M → 34.34M (+2.86M): Milestone 2 (33M) passed; 35M is 0.66M away. The Overlord in the march added about 2.4M, the five tanks +418K."
+    },
+    {
+     "icon": "build",
+     "text": "HQ 31 done on Nov 19, about six weeks before Season 4. Barracks and Wall are already upgrading to 31 for HQ 32 (21d and 29d left)."
+    },
+    {
+     "icon": "troops",
+     "text": "Total power 175.8M → 139.8M: unit power fell 39.3M. About 27K Lv10 troops are gone (Drill Ground 21,083 of 43,254). Check the Hospital: healing is far cheaper than retraining."
+    },
+    {
+     "icon": "resources",
+     "text": "Your note on RSS: HQ 32 needs about 4.2G food, 5.9G iron, 1.7G gold and 4.1M oil; you have 670M, 1.2G, 396M and 793K. Plan step added: output research, heal instead of retrain, gather, chests."
+    },
+    {
+     "icon": "hero",
+     "text": "Hero EXP 11.0G and HQ 31's cap of 155 are both waiting: the five tanks can go 150 → 155 now (200M for the first level)."
+    },
+    {
+     "icon": "power",
+     "text": "Hero power 82.2M → 84.2M: decor & building stats +1.49M, every non-tank hero +62.8K. Overlord 706K → 1.35M. Tech +174K."
+    },
+    {
+     "icon": "weapon",
+     "text": "Murphy's weapon 18 → 19 (next 98 shards, 27 on hand); Marshall's 4 → 5 (next 40)."
+    },
+    {
+     "icon": "skill",
+     "text": "Murphy Ironclad Barrier II 35 → 36 and Cannon Fire II 30 → 32; Marshall Command Strategy 30 → 31. Both squad skills are maxed at their caps."
+    },
+    {
+     "icon": "honor",
+     "text": "Mason reached 100 on the Wall: tank attack +1.00%. Williams 24 → 36 (next milestone at 50), Marshall 55, Murphy 52, Gump 97."
+    },
+    {
+     "icon": "decor",
+     "text": "Decor 8.71M → 8.84M: Ferris Wheel and Gold Bomber reached level 4, Bell Tower 13/18. Each copy adds a little, not only full levels."
+    },
+    {
+     "icon": "research",
+     "text": "Age of Oil 48% with every HQ node done. Queues: Tank March Size I, Final Stand II, Tank Defense I."
+    }
+   ],
+   "next": "Level the five tanks to 155, check the Hospital before retraining troops, and start the RSS plan: Age of Oil output nodes and gathering with Squads 2-4.",
+   "stats": [
+    {
+     "label": "Total power",
+     "value": "139.8M"
+    },
+    {
+     "label": "Squad 1",
+     "value": "34.34M"
+    },
+    {
+     "label": "Tank heroes",
+     "value": "22.56M"
+    },
+    {
+     "label": "Hero power",
+     "value": "84.2M"
+    }
+   ]
+  },
   {
    "date": "2026-11-16",
    "title": "Squad 1 31.48M, Age of Oil 43%",
@@ -1175,6 +1155,214 @@
  ],
  "sync_url": "https://script.google.com/macros/s/AKfycbzrvFoEtvCS2hRavL6MjntacrMdNjW6YYp__8qPOZCyVsQj1UzOyfqhYp_tD0t4P3dL/exec",
  "archive": [
+  {
+   "date": "2026-11-22",
+   "steps": [
+    {
+     "type": "drone",
+     "title": "Overlord: Rookie Partner I, then into Squad 1's march",
+     "cost": "150 certificates (160 on hand) + 9,800 guidebooks + Bond Badges (19 on hand)",
+     "status": "done",
+     "id": "p4-overlord-rookie-partner",
+     "detail": "Training Certificates are only needed every 5th level, so you have enough. Promotion unlocks march deployment, skills and promotion levels, and +20% resistance to all damage for the squad it joins. Overlord power is 708,875 (11/18).",
+     "subs": [
+      {
+       "id": "overlord-hp-100",
+       "title": "Survival Training 89 → 100",
+       "cost": "Done",
+       "status": "done"
+      },
+      {
+       "id": "overlord-attack-100",
+       "title": "Joint Attack 94 → 100",
+       "cost": "100 certificates (levels 95 and 100) + 8,400 guidebooks",
+       "status": "done"
+      },
+      {
+       "id": "overlord-defense-100",
+       "title": "Defense Support 99 → 100",
+       "cost": "50 certificates + 1,400 guidebooks",
+       "status": "done"
+      },
+      {
+       "id": "overlord-promote-rp1",
+       "title": "Promote to Rookie Partner I with Bond Badges",
+       "cost": "Check the badge cost on the Promote screen (19 on hand)",
+       "status": "done"
+      },
+      {
+       "id": "overlord-squad1-measure",
+       "title": "Assign the Overlord to Squad 1: note Squad 1 power before and after",
+       "cost": "Free",
+       "status": "done"
+      }
+     ],
+     "phase": 1,
+     "phase_name": "Ready now"
+    },
+    {
+     "type": "honor",
+     "title": "Wall of Honor 95 → 100",
+     "hero": "Mason",
+     "cost": "10 purple shards per level, 50 total (27 on hand)",
+     "status": "done",
+     "detail": "Five levels from the 100 milestone: +0.5% tank attack. Purple shards are shared with Scarlett's next tier (113), so Mason goes first.",
+     "id": "p1-mason-woh-100",
+     "phase": 1,
+     "phase_name": "Ready now"
+    },
+    {
+     "type": "research",
+     "title": "Age of Oil: down to Base Expansion",
+     "cost": "Base Expansion: 10d 6h left on 11/18",
+     "status": "done",
+     "detail": "Age of Oil 47% (11/18): Oil Output III is maxed and Base Expansion is researching.",
+     "id": "p2-age-of-oil-hq-expansion",
+     "subs": [
+      {
+       "id": "aoo-focused-rapid",
+       "title": "Focused Training V + Rapid Field Dressing V, Lv1",
+       "cost": "3d 20h each",
+       "status": "done"
+      },
+      {
+       "id": "aoo-oil-output-ii",
+       "title": "Oil Output II to 10/10 (7/10, level 8 in queue, 6d 18h left)",
+       "cost": "~7d per level",
+       "status": "done"
+      },
+      {
+       "id": "aoo-emergency-infirmary",
+       "title": "Emergency Capacity I + Infirmary Expansion V, Lv1",
+       "cost": "4d 18h each",
+       "status": "done"
+      },
+      {
+       "id": "aoo-more-oil-wells",
+       "title": "More Oil Wells",
+       "cost": "Research",
+       "status": "done"
+      },
+      {
+       "id": "aoo-training-healing-cost",
+       "title": "Training Cost I + Healing Cost II, Lv1",
+       "cost": "Done",
+       "status": "done"
+      },
+      {
+       "id": "aoo-parts-workshop",
+       "title": "Parts Workshop, Lv1",
+       "cost": "Done",
+       "status": "done"
+      },
+      {
+       "id": "aoo-oil-output-iii",
+       "title": "Oil Output III to 10/10",
+       "cost": "Done",
+       "status": "done"
+      },
+      {
+       "id": "aoo-base-expansion",
+       "title": "Base Expansion: HQ cap raised to 35 (researching)",
+       "cost": "10d 6h left on 11/18",
+       "status": "done"
+      }
+     ],
+     "phase": 2,
+     "phase_name": "Road to HQ 31"
+    },
+    {
+     "type": "build",
+     "title": "Speedups: all in on HQ 31",
+     "cost": "About 22 speedup days a week",
+     "status": "done",
+     "detail": "The HQ 31 build is 44d 16h and you have 39d of construction speedups, a 5d 16h gap. Base Expansion had 10d 6h left on 11/18, with 9h 20m of research and universal speedups on hand and 100h universal from the Campaign Store on 11/19. HQ 31 lands between about Nov 21 and Nov 27 depending on how many universals go to it.",
+     "id": "hq-build-speed",
+     "subs": [
+      {
+       "id": "hq-speed-research-first",
+       "title": "Research speedups and universals go on Oil Output III and Base Expansion, on Alliance Duel research day when you can. Only queue 2 is on the path; that's fine, because it's one node at a time",
+       "cost": "9h 20m on hand on 11/18 + 100h Campaign Store",
+       "status": "done"
+      },
+      {
+       "id": "hq-speed-bank-construction",
+       "title": "Construction speedups for the HQ 31 build (44d 16h): 39d banked",
+       "cost": "5d 16h gap",
+       "status": "done"
+      },
+      {
+       "id": "hq-speed-wall",
+       "title": "Wall and Hospital finish on their own: no speedups, HQ 31 doesn't need them",
+       "cost": "Wall 11d 4h left, Hospital 7d 15h left",
+       "status": "done"
+      },
+      {
+       "id": "hq-speed-troops",
+       "title": "Universals on troops only after a big loss. About 1,700 Lv10 were replaced by Lv8/Lv9 this week: promote those, no universals",
+       "cost": "Troops 43,174 of 43,174",
+       "status": "done"
+      },
+      {
+       "id": "hq-speed-fast-builder",
+       "title": "Fast Builder V as high as it goes (6/10, +15%; level 7 is 6d 1h)",
+       "cost": "Research",
+       "status": "done"
+      },
+      {
+       "id": "hq-speed-oil",
+       "title": "Build oil: 1.5M on hand, one well at 1,800/hr; more wells come from More Oil Wells and HQ levels",
+       "cost": "Oil",
+       "status": "done"
+      }
+     ],
+     "phase": 2,
+     "phase_name": "Road to HQ 31"
+    },
+    {
+     "type": "build",
+     "title": "HQ 31",
+     "detail": "Base Expansion is the only missing requirement. Also 1.4G iron, 1.4G food, 460M gold and 1.2M oil. Gives hero level cap 155 and 210M hero EXP.",
+     "cost": "1.2M oil · 44d 16h build",
+     "status": "done",
+     "id": "hq-31",
+     "subs": [
+      {
+       "id": "hq31-base-expansion",
+       "title": "Base Expansion research done",
+       "cost": "See Age of Oil step",
+       "status": "done"
+      },
+      {
+       "id": "hq31-tech-center-30",
+       "title": "Tech Center to 30 (now 30)",
+       "cost": "No oil",
+       "status": "done"
+      },
+      {
+       "id": "hq31-barracks-30",
+       "title": "Barracks to 30 (now 30)",
+       "cost": "No oil",
+       "status": "done"
+      },
+      {
+       "id": "hq31-tank-center-30",
+       "title": "Tank Center to 30 (now 30)",
+       "cost": "No oil",
+       "status": "done"
+      },
+      {
+       "id": "hq31-headquarters",
+       "title": "Headquarters to 31",
+       "cost": "1.2M oil · 44d 16h build",
+       "status": "done"
+      }
+     ],
+     "phase": 2,
+     "phase_name": "Road to HQ 31"
+    }
+   ]
+  },
   {
    "date": "2026-11-16",
    "steps": [
