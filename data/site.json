@@ -79,6 +79,22 @@
      ]
     },
     {
+     "type": "drone",
+     "title": "Drone critical upgrade, stage 4 → 5",
+     "status": "todo",
+     "id": "p1-drone-critical-5",
+     "cost": "48.0K parts (9.19M on hand) + 600 of 610",
+     "detail": "Both costs are covered now. You said the drone counts for Squad 1, so this is a free gain."
+    },
+    {
+     "type": "drone",
+     "title": "Overlord: next Bond rank",
+     "status": "todo",
+     "id": "p1-overlord-bond-next",
+     "cost": "4 Bond Badges (12 on hand)",
+     "detail": "Ready now. Raises the Overlord's march 308 → 312 and its hero bonuses. Trainings are 104/104/104; level 105 needs 60 certificates (76 on hand)."
+    },
+    {
      "type": "weapon",
      "title": "Exclusive Weapon 19 → 20",
      "hero": "Murphy",
@@ -107,14 +123,14 @@
     {
      "type": "build",
      "title": "HQ 32",
-     "cost": "About 4.2G food, 5.9G iron, 1.7G gold, 4.1M oil in total",
+     "cost": "Still to pay: about 2.9G food, 3.5G iron, 1.1G gold, 3.2M oil",
      "status": "todo",
      "id": "hq-32",
      "subs": [
       {
        "id": "hq32-tech-center-31",
        "title": "Tech Center to 31 (now 30)",
-       "cost": "0.81M oil"
+       "cost": "About 1.15G food, 1.15G iron, 0.38G gold, 0.7M oil"
       },
       {
        "id": "hq32-barracks-31",
@@ -123,8 +139,8 @@
       },
       {
        "id": "hq32-tank-center-31",
-       "title": "Tank Center to 31 (now 30)",
-       "cost": "0.56M oil"
+       "title": "Tank, Missile or Aircraft Center to 31 (Tank Center now 30)",
+       "cost": "About 0.33G food, 1.0G iron, 0.22G gold, 0.5M oil"
       },
       {
        "id": "hq32-wall-31",
@@ -134,23 +150,24 @@
       {
        "id": "hq32-headquarters",
        "title": "Headquarters to 32",
-       "cost": "2.30M oil"
+       "cost": "1.4G food, 1.4G iron, 487M gold, 2.0M oil · 49d 4h build"
       }
      ],
-     "detail": "Barracks and Wall are already upgrading to 31. Tech Center and Tank Center are next, then HQ 32."
+     "detail": "The in-game HQ 32 screen lists Tech Center, Barracks, any Tank/Missile/Aircraft Center and Wall at 31. Barracks and Wall are upgrading. HQ 32 gives hero level cap 160."
     },
     {
      "type": "build",
      "title": "Resources for HQ 32",
      "status": "todo",
      "id": "p2-rss-hq32",
-     "cost": "On hand: 670M food, 1.2G iron, 396M gold, 793K oil",
-     "detail": "Your note: RSS ran out on HQ 31. HQ 32 needs about 6x the food, 5x the iron and 4x the gold you have now. Cheapest first: raise output, stop RSS leaks, then add income.",
+     "cost": "Have: 800M food, 1.3G iron, 448M gold, 876K oil (incl. inventory)",
+     "detail": "Short by about 2.1G food, 2.2G iron, 0.6G gold and 2.3M oil. Each Lv21 building makes about 2.4M food, 2.6M iron or 1.35M gold a day, so buildings alone are slow: gathering and event chests have to carry most of it.",
      "subs": [
       {
        "id": "rss-production-record",
-       "title": "Record hourly output (farms, iron mines, gold mines, oil wells) so we can time HQ 32",
-       "cost": "Free"
+       "title": "Hourly output recorded: farm 99.9K, iron mine 108.6K, gold mine 56.2K per building; oil well base 1,560",
+       "cost": "Done",
+       "status": "done"
       },
       {
        "id": "rss-aoo-output",
@@ -159,8 +176,8 @@
       },
       {
        "id": "rss-heal-not-retrain",
-       "title": "About 27K Lv10 troops are gone: if they're in the Hospital, heal them (cheaper than retraining); don't retrain Lv10 with RSS meant for HQ 32",
-       "cost": "Healing speedups"
+       "title": "The Hospital is empty, so the ~27K lost Lv10 troops died. Retraining them costs RSS that HQ 32 needs: decide how many you want back",
+       "cost": "Your call"
       },
       {
        "id": "rss-gather",
@@ -650,7 +667,7 @@
  "rules": [
   {
    "icon": "build",
-   "text": "HQ 31 reached Nov 19, six weeks early. Next: HQ 32 (Tech Center, Barracks, Tank Center and Wall to 31). Each HQ level raises the hero level cap by 5."
+   "text": "HQ 31 reached Nov 19, six weeks early. Next: HQ 32 (Tech Center, Barracks, a Tank/Missile/Aircraft Center and Wall to 31). Each HQ level raises the hero level cap by 5."
   },
   {
    "icon": "build",
@@ -658,7 +675,7 @@
   },
   {
    "icon": "power",
-   "text": "Squad 1 power = the five tanks' hero power + the Overlord + troops. The Overlord in the march added about 2.4M (its own power plus its troops). The drone adds hero stats for fights but has no Hero Power row."
+   "text": "Squad 1 power = the five tanks' hero power + the Overlord + troops. The Overlord in the march added about 2.4M. The drone counts for Squad 1 too (Kendall, 11/22)."
   },
   {
    "icon": "weapon",
@@ -705,23 +722,27 @@
   {
    "date": "2026-11-22",
    "title": "HQ 31 done; Squad 1 34.34M with the Overlord",
-   "sources": "Heroes video (all 31), resources / Wall of Honor / tank stats / power details / squads / Drill Ground video, survivors and decoration gallery video, research video, site checklist and notes",
+   "sources": "Heroes video (all 31), resources / Wall of Honor / tank stats / power details / squads / Drill Ground video, survivors and decoration gallery video, research video, site checklist and notes, follow-up video (Hospital, resource buildings, Overlord, defense lineup, inventory, HQ 32 screen, drone)",
    "highlights": [
     {
      "icon": "hero",
-     "text": "Squad 1 31.49M → 34.34M (+2.86M): Milestone 2 (33M) passed; 35M is 0.66M away. The Overlord in the march added about 2.4M, the five tanks +418K."
+     "text": "Squad 1 31.49M → 34,349,827 (+2.86M): Milestone 2 (33M) passed; 35M is 0.65M away. The Overlord in the march added about 2.4M, the five tanks +418K. Squads 2-4: 20,718,293, 22,586,092, 21,591,230."
     },
     {
      "icon": "build",
      "text": "HQ 31 done on Nov 19, about six weeks before Season 4. Barracks and Wall are already upgrading to 31 for HQ 32 (21d and 29d left)."
     },
     {
+     "icon": "drone",
+     "text": "Ready now: the drone's critical upgrade 4 → 5 (all costs covered) and the Overlord's next Bond rank (12 badges, 4 needed)."
+    },
+    {
      "icon": "troops",
-     "text": "Total power 175.8M → 139.8M: unit power fell 39.3M. About 27K Lv10 troops are gone (Drill Ground 21,083 of 43,254). Check the Hospital: healing is far cheaper than retraining."
+     "text": "Total power 175.8M → 139.8M: unit power fell 39.3M. About 27K Lv10 troops died (Hospital empty, 96 in the Emergency Center). Drill Ground 21,083 of 43,254."
     },
     {
      "icon": "resources",
-     "text": "Your note on RSS: HQ 32 needs about 4.2G food, 5.9G iron, 1.7G gold and 4.1M oil; you have 670M, 1.2G, 396M and 793K. Plan step added: output research, heal instead of retrain, gather, chests."
+     "text": "Your note on RSS: HQ 32 itself costs 1.4G food, 1.4G iron, 487M gold, 2.0M oil (49d build); with Tech Center and Tank Center 31 it's about 2.9G, 3.5G, 1.1G and 3.2M. You have 800M, 1.3G, 448M and 876K. Each Lv21 farm/mine makes about 2.4M food, 2.6M iron or 1.35M gold a day."
     },
     {
      "icon": "hero",
@@ -752,7 +773,7 @@
      "text": "Age of Oil 48% with every HQ node done. Queues: Tank March Size I, Final Stand II, Tank Defense I."
     }
    ],
-   "next": "Level the five tanks to 155, check the Hospital before retraining troops, and start the RSS plan: Age of Oil output nodes and gathering with Squads 2-4.",
+   "next": "Do the drone upgrade and the Overlord's Bond rank, level the five tanks to 155, and decide how many troops to retrain before HQ 32 takes the RSS.",
    "stats": [
     {
      "label": "Total power",

@@ -4,7 +4,8 @@
   "ScreenRecording_11-22-2026 10-56-19_1.MP4 (all 31 heroes: attributes, gear, skills, tiers, Exclusive Weapons)",
   "ScreenRecording_11-22-2026 11-50-50_1.MP4 (resource totals, Wall of Honor, Squad 1 hero stat breakdowns, power details, squads 1-4, Drill Ground, Barracks and Wall timers)",
   "ScreenRecording_11-22-2026 11-53-55_1.MP4 (survivor list, decoration gallery)",
-  "ScreenRecording_11-22-2026 11-55-03_1.MP4 (research overview, Tank Mastery tree, Age of Oil nodes, Siege to Seize)"
+  "ScreenRecording_11-22-2026 11-55-03_1.MP4 (research overview, Tank Mastery tree, Age of Oil nodes, Siege to Seize)",
+  "ScreenRecording_11-22-2026 13-55-57_1.MP4 (Hospital, Emergency Center, resource buildings with hourly output, Overlord, defense lineup, inventory resource and speedup totals, Tech Centers, Tank Center, HQ 32 requirements, drone and chips)"
  ],
  "account": {
   "hq_level": 31,
@@ -19,7 +20,7 @@
   "decor_power": 8842843,
   "drone_level": 135,
   "hero_exp_available": "11.0G (next level costs 200.0M)",
-  "skill_medals_available": "not recorded",
+  "skill_medals_available": "43.8K",
   "hero_power_detail": {
    "hero_level": 49503620,
    "decor_building_stats": 17632543,
@@ -43,11 +44,11 @@
    "name": "Diddy",
    "power": 1349038,
    "base_level": 1,
-   "bond_rating": "Rookie Partner I (promoted 11/19); deployed in Squad 1's march",
+   "bond_rating": "Rookie Partner; next rank READY (12 badges on hand, 4 needed); Overlord march 308 -> 312; squad resistance 20%",
    "training": {
-    "attack": 100,
-    "defense": 100,
-    "hp": 100
+    "attack": 104,
+    "defense": 104,
+    "hp": 104
    },
    "hero_bonus_per_hero": {
     "attack": 5927,
@@ -60,15 +61,27 @@
     "stars": 188996,
     "bond_rating": 130830,
     "skill": 85920
+   },
+   "promotion_level": "13 (Private)",
+   "stats": {
+    "attack": "89.5K",
+    "hp": "5.2M",
+    "defense": "17.6K",
+    "march_size": 313
+   },
+   "next_training_gate": "Level 105 needs 60 certificates (76 on hand) + 1,600 guidebooks per level (277,678 on hand)",
+   "skills": {
+    "Brutal Roar": "10/10",
+    "Overlord's Armor": "10/10",
+    "Riot Shot": "11/15"
    }
   },
   "resources": {
-   "food": "669,729,187",
-   "iron": "1,195,856,466",
-   "gold": "396,208,486",
-   "oil": "792.9K on hand",
-   "gems": 9352,
-   "other_hud": "3.4M and 357.2K (unlabeled HUD items)"
+   "food": "799.5M (684.2M on hand + 115.3M in inventory)",
+   "iron": "1.3G (1.2G + 117.0M)",
+   "gold": "447.5M (407.8M + 39.6M)",
+   "oil": "875,878 on hand",
+   "gems": 9757
   },
   "power_details_screenshot_total": 139773866,
   "research_speedups": "not recorded",
@@ -1252,28 +1265,13 @@
  ],
  "missing": [
   [
-   "Squads",
-   "Defense lineup (exact squad powers) not recorded; squad screens are rounded",
-   "Low"
-  ],
-  [
-   "Inventory",
-   "Speedup statistics, skill medals and oil inventory not recorded",
+   "Resources",
+   "How many farmlands, iron mines, gold mines and oil wells (per-building output is recorded)",
    "Medium"
   ],
   [
-   "Troops",
-   "Hospital not recorded: are the ~27K lost Lv10 troops wounded (healable) or dead?",
-   "High"
-  ],
-  [
-   "Resources",
-   "Hourly production (farms, iron mines, gold mines, oil wells) not recorded",
-   "High"
-  ],
-  [
-   "Overlord / drone",
-   "Overlord and drone screens not recorded",
+   "Research",
+   "Tech Center 31 and Tank Center 31 in-game costs (HQ 32 cost is recorded)",
    "Low"
   ]
  ],
@@ -1400,7 +1398,7 @@
  "buildings": {
   "headquarters": 31,
   "tech_center_1": 30,
-  "tech_center_2": "21",
+  "tech_center_2": 21,
   "tank_center": 30,
   "drill_ground": 30,
   "barracks": [
@@ -1409,27 +1407,33 @@
    26,
    24
   ],
-  "hospitals": "not recorded",
+  "hospitals": "30 (0/8,939 wounded: no troops to heal)",
   "wall": "30 (upgrading to 31, 29d 5h left)",
-  "oil_well": "30 (1 well, 1,800 oil/hr)",
+  "oil_well": "26 (base 1,560 oil/hr; Lv 27 is 2d 4h)",
   "alliance_center": "not in list; Alliance Support Hub 23",
   "builders": "3 (2 busy)",
-  "construction_speedups": "not recorded",
-  "research_speedups": "not recorded",
+  "construction_speedups": "10d 13h 12m",
+  "research_speedups": "1d 6h 0m",
   "oil": "1.2M + 3.0M inventory = 4.3M",
   "food": "63.1M + 553.2M inventory = 616.3M",
   "iron": "61.8M + 1.6G inventory = 1.7G",
   "gold": "28.3M + 60.5M inventory = 88.9M",
-  "tech_center_3": "19",
-  "emergency_center": 30,
+  "tech_center_3": 21,
+  "emergency_center": "30 (96/2,295 critically wounded Lv10; heal on cooldown 1d 8h)",
   "squad_1": 29,
   "squad_2": 20,
   "squad_3": 22,
   "squad_4": 16,
-  "note": "11/22: HQ 31 done 11/19. Barracks and Wall upgrading toward the HQ 32 requirements. Tech Center and Tank Center not re-read (30).",
-  "universal_speedups": "not recorded",
-  "training_speedups": "not recorded",
-  "healing_speedups": "not recorded"
+  "note": "11/22: HQ 31. Barracks and Wall upgrading to 31. Output/hr values are per building from Building Details.",
+  "universal_speedups": "14d 3h 35m",
+  "training_speedups": "1d 1h 58m",
+  "healing_speedups": "13d 1h 37m",
+  "farmland": "21 (99,910 food/hr, 4 Farmer survivors)",
+  "iron_mine": "21 (108,583 iron/hr, 4 Miners); Lv 22 costs 3.9M iron + 12.1M food, 10h 19m",
+  "gold_mine": "21 (56,246 gold/hr, 4 Gold Miners)",
+  "smelter": 23,
+  "training_base": 23,
+  "material_workshop": 20
  },
  "hq31_in_game": {
   "requires": [
@@ -1458,16 +1462,15 @@
   "shards": "UR universal 51, purple 29, EW universal 27."
  },
  "power_change_note": "Total power 175.80M -> 139.77M (-36.0M): unit power 69.96M -> 30.69M (-39.3M, about 27K Lv10 troops gone). Hero power 82.17M -> 84.24M (+2.07M): decor & building stats +1.49M, hero level +408K (only Venom levelled), WoH +74K, gear +49K, EW +32K. Every non-tank hero rose about 62.8K. Overlord 706K -> 1.35M (Rookie Partner I). Tech +174K, building +330K. Squad 1 31.49M -> 34.34M: tanks +418K, Overlord in the march about +2.4M.",
- "troop_notes": "11/22 Drill Ground: in base Lv10 13.3K, Lv9 1,753, Lv8 6,027; 21,083 of 43,254. About 27K Lv10 gone since 11/16 (40.8K -> 13.3K); unit power 69.96M -> 30.69M. Hospital not recorded, so wounded vs dead is unknown.",
+ "troop_notes": "11/22 Drill Ground: in base Lv10 13.3K, Lv9 1,753, Lv8 6,027; 21,083 of 43,254. About 27K Lv10 gone since 11/16 (40.8K -> 13.3K); unit power 69.96M -> 30.69M. Hospital not recorded, so wounded vs dead is unknown. Hospital 0/8,939 wounded at 13:55, so the lost troops died; only 96 Lv10 are in the Emergency Center.",
  "drone": {
   "level": 135,
   "power": 6903378,
-  "critical_upgrade": "Stage 4/5 (was 3/5)",
-  "upgrade_cost": "48.0K parts (7.58M on hand) + 600 of a second item (172 on hand)",
+  "critical_upgrade": "Stage 4/5, upgrade READY (parts 9.19M of 48.0K, second item 610 of 600)",
+  "upgrade_cost": "48.0K parts (9.19M on hand) + 600 of a second item (610 on hand)",
   "hero_overlord_bonus": {
-   "hp": 606318,
-   "attack": 11192,
-   "defense": 2779
+   "hp": 618934,
+   "attack": 11312
   },
   "hero_boost_in_hero_details": {
    "attack": 24944,
@@ -1477,45 +1480,45 @@
    [
     "Turbo Engine",
     8,
-    "83%",
+    "88%",
     "Boost Hero HP +8%"
    ],
    [
     "External Armor",
     8,
-    "74%",
+    "78%",
     "Boost Hero Defense +7%"
    ],
    [
     "Airborne Missile",
     8,
-    "29%",
+    "31%",
     "Boost Hero Attack +5.5%, skill damage +5.25%"
    ],
    [
     "Thermal Imager",
     8,
-    "19%",
-    "Crit rate 1%"
+    "21%",
+    "Crit rate 1.15%"
    ],
    [
     "Fuel Cell",
     8,
-    "18%",
-    "Crit damage 3%"
+    "20%",
+    "Crit damage 3.3%"
    ],
    [
     "Radar",
     8,
-    "84%",
-    "Drone HP +950,816, crit taken -1.6%"
+    "87%",
+    "Drone HP +961,891"
    ]
   ],
   "component_level_cost": "4,374 research points per level",
-  "combat_boost": "Stage II Lv 270, 19,100/78,000, breakthrough at 300",
+  "combat_boost": "Stage II Lv 271, 61,100/78,400, breakthrough at 300",
   "skill_chips": "Tank set on Squad 1 (chip screen squad power 31.48M): Lethal Firestorm 124,400 (was 111,900), Memory Ultra Fission 124,400, Absolute Quantum Field 111,900, Gravitational Resonance Armor 74,500",
-  "attributes": "HP +3,037,600 (18% -> 19% next), ATK +71,523, DEF +13,322",
-  "note": "Drone screens not recorded 11/22; only power rows and hero-detail boosts are new."
+  "attributes": "HP +3,050,761 (18% -> 19%), ATK +71,748, DEF +13,367",
+  "note": "Kendall 11/22: the drone does affect Squad 1."
  },
  "tank_stat_sources": {
   "all_heroes": {
@@ -1683,9 +1686,34 @@
   "requires": [
    "Tech Center 31",
    "Barracks 31 (upgrading)",
-   "Tank Center 31",
+   "Tank, Missile or Aircraft Center 31",
    "Wall 31 (upgrading)"
   ],
-  "estimated_cost_total": "about 4.2G food, 5.9G iron, 1.7G gold, 4.1M oil for TC, Barracks, Tank Center, Wall and HQ 32 (reference costs x0.88, the HQ 31 discount)"
+  "estimated_cost_total": "still to pay: HQ 32 1.4G food, 1.4G iron, 487M gold, 2.0M oil (game) + Tech Center 31 and Tank Center 31 about 1.5G food, 2.1G iron, 0.6G gold, 1.2M oil (reference x0.82-0.87) = about 2.9G food, 3.5G iron, 1.1G gold, 3.2M oil"
+ },
+ "squads_exact": {
+  "1": 34349827,
+  "2": 20718293,
+  "3": 22586092,
+  "4": 21591230,
+  "note": "Defense lineup at 13:55. In-base units 22,481. Squad 1 = tanks 22,556,552 + Overlord 1,349,038 + troops 10,444,237."
+ },
+ "later_total_power": "141,188,012 at 13:55 (+1.41M since the 11:50 power details; in-base units 21,083 -> 22,481)",
+ "hq32_in_game": {
+  "requires": [
+   "Lv.31 any Tech Center",
+   "Lv.31 Barracks",
+   "Lv.31 any Tank, Missile Vehicle or Aircraft Center",
+   "Lv.31 Wall",
+   "Lv.1 Base Expansion (done)"
+  ],
+  "cost": {
+   "food": "1.4G",
+   "iron": "1.4G",
+   "gold": "487.2M",
+   "oil": "2.0M"
+  },
+  "time": "122d 22h 36m base, 49d 4h 14m with current buffs",
+  "gives": "Hero level cap 155 -> 160, hero EXP 230M, hero HP +16,000 -> +17,000, attack +761.9 -> +809.5; power 452,000 -> 517,900"
  }
 }
