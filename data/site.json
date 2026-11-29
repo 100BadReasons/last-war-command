@@ -206,7 +206,7 @@
      "title": "Wall of Honor: aim shards at the 50-level milestones",
      "cost": "UR universal shards (40) + purple (57)",
      "status": "todo",
-     "detail": "Williams reached 50: tank HP +1.00% from the wall now. Wall of Honor wasn't recorded this week.",
+     "detail": "Williams 36 → 53 and Kimberly 51 → 58: tanks now get +1.00% HP, +0.50% defense and +1.50% attack from the wall. Stetmann 19 → 26, Marshall 56, Murphy 53.",
      "id": "p3-woh-milestones",
      "subs": [
       {
@@ -250,7 +250,7 @@
       },
       {
        "id": "woh-stetmann-50",
-       "title": "Next: Stetmann 19 → 50 (+0.5% tank defense)",
+       "title": "Next: Stetmann 26 → 50 (+0.5% tank defense)",
        "hero": "Stetmann",
        "cost": "About 7 shards per level"
       }
@@ -686,11 +686,11 @@
   {
    "date": "2026-11-29",
    "title": "Milestone 3: Squad 1 35.97M, heroes at 155",
-   "sources": "Heroes and tank stat breakdowns video, squads / Drill Ground / buildings / HQ 32 / power details / decor video, research / inventory / Overlord / drone video, site checklist and notes",
+   "sources": "Heroes and tank stat breakdowns video, squads / Drill Ground / buildings / HQ 32 / power details / decor video, research / inventory / Overlord / drone video, site checklist and notes, follow-up video (Tesla, Wall of Honor, inventory, defense lineup)",
    "highlights": [
     {
      "icon": "hero",
-     "text": "Squad 1 34.35M → 35.97M (+1.62M): Milestone 3 (35M) passed; 40M is 4.03M away. The five tanks +1.25M, Overlord +119K, march 457 → 469."
+     "text": "Squad 1 34.35M → 35,971,998 (+1.62M): Milestone 3 (35M) passed; 40M is 4.03M away. The five tanks +1.25M, Overlord +119K, march 457 → 469. Squads 2-4: 21,446,720, 23,483,260, 22,355,487."
     },
     {
      "icon": "hero",
@@ -719,6 +719,10 @@
     {
      "icon": "decor",
      "text": "Decor 8.84M → 9.66M: new URs Libertas and Cornucopia (30/39), Lovely Bears 2, Bell Tower 4, Phonograph 2."
+    },
+    {
+     "icon": "honor",
+     "text": "Wall of Honor: Williams 36 → 53 and Kimberly 51 → 58, so tanks get +1.00% HP and +1.50% attack from the wall. Stetmann 19 → 26, Gump reached 100, DVA 5."
     },
     {
      "icon": "drone",

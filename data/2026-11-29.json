@@ -3,7 +3,8 @@
  "source_videos": [
   "ScreenRecording_11-29-2026 17-42-54_1.MP4 (30 heroes: attributes, gear, skills, tiers, Exclusive Weapons; Squad 1 stat breakdowns. Tesla not shown)",
   "ScreenRecording_11-29-2026 17-48-24_1.MP4 (squads 1-4, Drill Ground, Emergency Center, Barracks/Wall/Tank Center/Tech Centers, HQ 32 screen, power details, decoration gallery)",
-  "ScreenRecording_11-29-2026 17-50-50_1.MP4 (Development and Hero research trees, tech overview, inventory resources and speedups, Overlord, Bond Rating, drone)"
+  "ScreenRecording_11-29-2026 17-50-50_1.MP4 (Development and Hero research trees, tech overview, inventory resources and speedups, Overlord, Bond Rating, drone)",
+  "ScreenRecording_11-29-2026 18-36-07_1.MP4 (Tesla, Wall of Honor, inventory hero EXP and items, defense lineup)"
  ],
  "account": {
   "hq_level": 31,
@@ -17,8 +18,8 @@
   "overlord_power": 1468167,
   "decor_power": 9663785,
   "drone_level": 140,
-  "hero_exp_available": "not recorded",
-  "skill_medals_available": "not recorded",
+  "hero_exp_available": "1.4G (946.6M available + 461.0M in inventory)",
+  "skill_medals_available": "40.8K",
   "hero_power_detail": {
    "hero_level": 51564452,
    "decor_building_stats": 19339733,
@@ -172,9 +173,9 @@
    155,
    "5",
    3368987,
-   "81.2K",
-   "2.4M",
-   "12.8K",
+   "85.8K",
+   "2.5M",
+   "13.3K",
    447,
    3
   ],
@@ -1019,12 +1020,12 @@
   ],
   [
    "Tesla",
-   1,
-   27959,
-   888,
-   263,
+   2,
+   33551,
+   1066,
+   316,
    "2.00%",
-   "Lv 1; 21/10 universal, own 10/10, 10/20 (rule: never Tesla)"
+   "Lv 2 (was 1; the plan rule says never Tesla). Next: 45/20 universal (HP +39,143)"
   ],
   [
    "Swift",
@@ -1216,23 +1217,23 @@
  "wall_of_honor": [
   [
    "Murphy",
-   52
+   53
   ],
   [
    "Williams",
-   50
+   53
   ],
   [
    "Marshall",
-   55
+   56
   ],
   [
    "Kimberly",
-   51
+   58
   ],
   [
    "Stetmann",
-   19
+   26
   ],
   [
    "Mason",
@@ -1244,36 +1245,21 @@
   ],
   [
    "Gump",
-   97
+   100
   ],
   [
    "DVA",
-   3
+   5
   ],
   [
    "Tesla",
-   7
+   8
   ]
  ],
  "missing": [
   [
-   "Tesla",
-   "Tesla skipped in the hero video (power derived from Hero Power)",
-   "Low"
-  ],
-  [
-   "Wall of Honor",
-   "Not recorded (Williams 50 from the checklist)",
-   "Medium"
-  ],
-  [
-   "Squads",
-   "Defense lineup (exact squad powers) not recorded",
-   "Low"
-  ],
-  [
    "Inventory",
-   "Hero EXP, skill medals, gems and healing speedups not recorded",
+   "Gems and healing speedups not recorded",
    "Low"
   ],
   [
@@ -1464,7 +1450,7 @@
   "Output nodes open: Food Output V 2/10, Iron Output 1/10, Coin Output V 1/10"
  ],
  "wall_of_honor_notes": {
-  "milestones": "Wall of Honor not recorded 11/29. Williams 50 ticked on the checklist (+0.5% tank HP). Levels below are 11/22 except Williams.",
+  "milestones": "Williams 36 -> 53 (passed 50: +0.5% tank HP), Kimberly 51 -> 58, Stetmann 19 -> 26, Marshall 56, Murphy 53, Gump 89 -> 100. Tank boosts from the wall: HP +1.00%, defense +0.50%, attack +1.50%.",
   "per_hero": "Honor Bonus HP for every hero 78,700 (was 71,750).",
   "shards": "UR universal 40, purple 57, EW universal 45."
  },
@@ -1615,7 +1601,7 @@
    }
   }
  },
- "hero_power_note": "30 hero powers read from the hero video; Tesla wasn't shown, so Tesla = Hero Power 88,556,318 minus the other 30 = 3,368,987 (stats are the 11/22 readings). 17 URs at Lv 155; Monica, Elsa, Morrison still 150.",
+ "hero_power_note": "31 hero powers sum exactly to Hero Power 88,556,318 (Tesla 3,368,987 read from the follow-up video). 17 URs at Lv 155; Monica, Elsa, Morrison still 150.",
  "decor": {
   "total_power": 9663785,
   "ur_collected": "30/39",
@@ -1699,7 +1685,7 @@
    "Melody of Love"
   ]
  },
- "squad_note": "Squad screens (rounded). Squad 1 = tanks 23,810,025 + Overlord 1,468,167 + troops about 10.69M. Defense lineup (exact) not recorded.",
+ "squad_note": "Squad 1 = tanks 23,810,025 + Overlord 1,468,167 + troops 10,693,806 (exact squads in squads_exact).",
  "hq32_in_game": {
   "requires": [
    "Lv.31 any Tech Center",
@@ -1717,5 +1703,12 @@
   "time": "122d 22h 36m base, 49d 4h 14m with current buffs",
   "gives": "Hero level cap 155 -> 160, hero EXP 230M, hero HP +16,000 -> +17,000, attack +761.9 -> +809.5; power 452,000 -> 517,900",
   "status": "11/29: Tech Center 31 and Barracks 31 met. Still needed: Tank Center 31 (18d 9h) and Wall 31 (17d 12h), then 1.4G food (17.5M on hand), 1.4G iron (18.2M), 487.2M gold (24.7M), 2.0M oil (414K)."
+ },
+ "squads_exact": {
+  "1": 35971998,
+  "2": 21446720,
+  "3": 23483260,
+  "4": 22355487,
+  "note": "Defense lineup at 18:36. In-base units 6,863."
  }
 }
