@@ -39,77 +39,20 @@
    "estimate": "+0.05M to +0.1M",
    "steps": [
     {
-     "type": "hero",
-     "title": "Level the five tanks 150 → 155",
+     "type": "troops",
+     "title": "Heal 2,295 Lv10 from the Emergency Center",
      "status": "todo",
-     "id": "p1-tanks-155",
-     "cost": "Hero EXP: 11.0G on hand, 200M for the first level",
-     "detail": "HQ 31 raised the level cap to 155 and nobody has moved yet. Each level adds march size and hero power; Murphy first.",
-     "subs": [
-      {
-       "id": "tanks-155-murphy",
-       "title": "Murphy 150 → 155",
-       "hero": "Murphy",
-       "cost": "Hero EXP"
-      },
-      {
-       "id": "tanks-155-kimberly",
-       "title": "Kimberly 150 → 155",
-       "hero": "Kimberly",
-       "cost": "Hero EXP"
-      },
-      {
-       "id": "tanks-155-marshall",
-       "title": "Marshall 150 → 155",
-       "hero": "Marshall",
-       "cost": "Hero EXP"
-      },
-      {
-       "id": "tanks-155-williams",
-       "title": "Williams 150 → 155",
-       "hero": "Williams",
-       "cost": "Hero EXP"
-      },
-      {
-       "id": "tanks-155-stetmann",
-       "title": "Stetmann 150 → 155",
-       "hero": "Stetmann",
-       "cost": "Hero EXP"
-      }
-     ]
-    },
-    {
-     "type": "drone",
-     "title": "Drone critical upgrade, stage 4 → 5",
-     "status": "todo",
-     "id": "p1-drone-critical-5",
-     "cost": "48.0K parts (9.19M on hand) + 600 of 610",
-     "detail": "Both costs are covered now. You said the drone counts for Squad 1, so this is a free gain."
-    },
-    {
-     "type": "drone",
-     "title": "Overlord: next Bond rank",
-     "status": "todo",
-     "id": "p1-overlord-bond-next",
-     "cost": "4 Bond Badges (12 on hand)",
-     "detail": "Ready now. Raises the Overlord's march 308 → 312 and its hero bonuses. Trainings are 104/104/104; level 105 needs 60 certificates (76 on hand)."
-    },
-    {
-     "type": "weapon",
-     "title": "Exclusive Weapon 19 → 20",
-     "hero": "Murphy",
-     "cost": "98 universal weapon shards for the next level (27 on hand)",
-     "status": "todo",
-     "detail": "Murphy went 18 → 19 this week. Level 20 gives HP +515,287 and 4.0% resistance.",
-     "id": "p1-murphy-ew-15-20"
+     "id": "p1-heal-emergency",
+     "cost": "1.6M iron + 1.6M food (cooldown 14h 17m on 11/29)",
+     "detail": "Troops fell again: 6,863 of 43,613 left. These 2,295 Lv10 come back for 1.6M iron and food, far cheaper than training them."
     },
     {
      "type": "weapon",
      "title": "Exclusive Weapon 5 → 6",
      "hero": "Marshall",
-     "cost": "40 shards (27 on hand)",
-     "status": "later",
-     "detail": "Marshall went 4 → 5 this week. Level 6 costs 40 now and raises his skill cap to 32. Murphy's weapon comes first.",
+     "cost": "40 shards (45 on hand)",
+     "status": "todo",
+     "detail": "Ready again. Murphy's weapon reached 20, so Marshall is the next one to take to 20. Level 6: HP +61,959 → +72,286, skill cap 32.",
      "id": "p1-marshall-ew-4-5"
     }
    ]
@@ -123,29 +66,31 @@
     {
      "type": "build",
      "title": "HQ 32",
-     "cost": "Still to pay: about 2.9G food, 3.5G iron, 1.1G gold, 3.2M oil",
+     "cost": "HQ 32: 1.4G food, 1.4G iron, 487M gold, 2.0M oil · 49d 4h build",
      "status": "todo",
      "id": "hq-32",
      "subs": [
       {
        "id": "hq32-tech-center-31",
-       "title": "Tech Center to 31 (now 30)",
-       "cost": "About 1.15G food, 1.15G iron, 0.38G gold, 0.7M oil"
+       "title": "Tech Center to 31",
+       "cost": "Done",
+       "status": "done"
       },
       {
        "id": "hq32-barracks-31",
-       "title": "Barracks to 31 (upgrading, 21d 4h left on 11/22)",
-       "cost": "0.36M oil"
+       "title": "Barracks to 31",
+       "cost": "Done",
+       "status": "done"
       },
       {
        "id": "hq32-tank-center-31",
-       "title": "Tank, Missile or Aircraft Center to 31 (Tank Center now 30)",
-       "cost": "About 0.33G food, 1.0G iron, 0.22G gold, 0.5M oil"
+       "title": "Tank Center to 31 (upgrading, 18d 9h left on 11/29)",
+       "cost": "Paid"
       },
       {
        "id": "hq32-wall-31",
-       "title": "Wall to 31 (now 30, upgrading, 29d 5h left on 11/22)",
-       "cost": "0.68M oil"
+       "title": "Wall to 31 (upgrading, 17d 12h left on 11/29)",
+       "cost": "Paid"
       },
       {
        "id": "hq32-headquarters",
@@ -153,15 +98,15 @@
        "cost": "1.4G food, 1.4G iron, 487M gold, 2.0M oil · 49d 4h build"
       }
      ],
-     "detail": "The in-game HQ 32 screen lists Tech Center, Barracks, any Tank/Missile/Aircraft Center and Wall at 31. Barracks and Wall are upgrading. HQ 32 gives hero level cap 160."
+     "detail": "Tech Center 31 and Barracks 31 are done. Tank Center (18d 9h) and Wall (17d 12h) finish around Dec 17-18. Then HQ 32 itself; resources are the gate, not time."
     },
     {
      "type": "build",
      "title": "Resources for HQ 32",
      "status": "todo",
      "id": "p2-rss-hq32",
-     "cost": "Have: 800M food, 1.3G iron, 448M gold, 876K oil (incl. inventory)",
-     "detail": "Short by about 2.1G food, 2.2G iron, 0.6G gold and 2.3M oil. Each Lv21 building makes about 2.4M food, 2.6M iron or 1.35M gold a day, so buildings alone are slow: gathering and event chests have to carry most of it.",
+     "cost": "Have: 263M food, 314M iron, 80M gold, 414K oil (incl. inventory)",
+     "detail": "Only HQ 32's own cost is left: short about 1.14G food, 1.09G iron, 408M gold and 1.6M oil. To start the day Tank Center and Wall finish (about 18 days), that's about 63M food, 61M iron, 23M gold and 88K oil a day.",
      "subs": [
       {
        "id": "rss-production-record",
@@ -176,13 +121,15 @@
       },
       {
        "id": "rss-heal-not-retrain",
-       "title": "The Hospital is empty, so the ~27K lost Lv10 troops died. Retraining them costs RSS that HQ 32 needs: decide how many you want back",
-       "cost": "Your call"
+       "title": "Heal from the Emergency Center instead of training new troops (see Ready now)",
+       "cost": "Your call",
+       "status": "done"
       },
       {
        "id": "rss-gather",
-       "title": "Squads 2-4 gather on the highest-level tiles; Monica's Treasure Hunter (15/30) adds resource drops from world enemies",
-       "cost": "Free"
+       "title": "Squads 2-4 gather on the highest-level tiles; Monica's Treasure Hunter (15/30) adds resource drops",
+       "cost": "Free",
+       "status": "done"
       },
       {
        "id": "rss-chests",
@@ -206,20 +153,21 @@
    "steps": [
     {
      "type": "research",
-     "title": "Queue 1 next: finish the hero-tree tank nodes",
+     "title": "Hero-tree tank nodes",
      "cost": "Research",
      "status": "todo",
      "id": "p3-hero-tree-tank-finish",
-     "detail": "Queues now: Tank March Size I (3d), Final Stand II (7h), Tank Defense I (1d). Put the hero-tree nodes in the next free queue: +2% each.",
+     "detail": "Tank Mastery II is maxed (10%). Cannon Enhancement II 4 → 5 is researching (14d 11h left on 11/29).",
      "subs": [
       {
        "id": "p3-tank-mastery-ii-5",
        "title": "Tank Mastery II 4/5 → 5/5 (+2%)",
-       "cost": "Research"
+       "cost": "Research",
+       "status": "done"
       },
       {
        "id": "p3-cannon-enhancement-ii-5",
-       "title": "Cannon Enhancement II 4/5 → 5/5 (+2%)",
+       "title": "Cannon Enhancement II 4/5 → 5/5 (researching, 14d 11h left)",
        "cost": "Research"
       }
      ]
@@ -230,7 +178,7 @@
      "cost": "Blueprints",
      "status": "todo",
      "id": "p2-gear-stars-marshall-williams-stetmann",
-     "detail": "Marshall now has stars on all four pieces (cannon, armor, chip 1★, radar 2★). Williams' radar 1 → 2★ and Stetmann's chip 0 → 1★. Gear power +196K this week; Marshall's gear HP 310K → 403K.",
+     "detail": "Murphy's radar reached 5★ and was promoted to MR (M6-A Aegis): gear power 367K → 418K. Williams' armor 1 → 2★, Stetmann's chip 1 → 2★. 10 MR prints on hand (your note).",
      "subs": [
       {
        "id": "p2-gear-stars-marshall",
@@ -241,13 +189,13 @@
       },
       {
        "id": "p2-gear-stars-williams",
-       "title": "Gear stars: cannon and chip are still at 0★ (armor 1★, radar 2★)",
+       "title": "Gear stars: cannon and chip still 0★ (armor 2★, radar 2★)",
        "hero": "Williams",
        "cost": "Blueprints"
       },
       {
        "id": "p2-gear-stars-stetmann",
-       "title": "Gear stars: armor and radar are still at 0★ (cannon 2★, chip 1★)",
+       "title": "Gear stars: armor and radar still 0★ (cannon 2★, chip 2★)",
        "hero": "Stetmann",
        "cost": "Blueprints"
       }
@@ -256,9 +204,9 @@
     {
      "type": "honor",
      "title": "Wall of Honor: aim shards at the 50-level milestones",
-     "cost": "Wall shards (51 on hand) + purple shards (29)",
+     "cost": "UR universal shards (40) + purple (57)",
      "status": "todo",
-     "detail": "Mason reached 100: tank attack +1.00% from the wall. Williams jumped 24 → 36, Marshall 55, Murphy 52.",
+     "detail": "Williams reached 50: tank HP +1.00% from the wall now. Wall of Honor wasn't recorded this week.",
      "id": "p3-woh-milestones",
      "subs": [
       {
@@ -290,14 +238,21 @@
       },
       {
        "id": "woh-scarlett-5-stars",
-       "title": "Scarlett's next tier: 149 of 200 own shards, 29 of 51 purple",
+       "title": "Scarlett reached Tier 4; next tier 57 of 178 purple",
        "hero": "Scarlett",
-       "cost": "Purple + own shards"
+       "cost": "Purple shards"
       },
       {
        "id": "woh-next-50",
        "title": "Williams 36 → 50 next: +0.5% tank HP (14 levels at about 10)",
-       "cost": "About 140 wall shards (51 on hand)"
+       "cost": "About 140 wall shards (51 on hand)",
+       "status": "done"
+      },
+      {
+       "id": "woh-stetmann-50",
+       "title": "Next: Stetmann 19 → 50 (+0.5% tank defense)",
+       "hero": "Stetmann",
+       "cost": "About 7 shards per level"
       }
      ]
     },
@@ -306,7 +261,7 @@
      "title": "Skills that boost the whole squad",
      "cost": "Skill medals",
      "status": "todo",
-     "detail": "This week: Murphy Cannon Fire II 30 → 32 and Ironclad Barrier II 35 → 36 (maxed), Marshall Command Strategy 30 → 31 (maxed).",
+     "detail": "This week: Murphy Cannon Fire II 32 → 34, Marshall Focus Fire 28 → 29 and Rapid Start 24 → 26.",
      "id": "p2-skill-1-marshall-stetmann-williams",
      "subs": [
       {
@@ -353,7 +308,7 @@
       },
       {
        "id": "p2-skill-1-catch-up",
-       "title": "Skill 1: Murphy (32 of 36), Marshall (28 of 31), Williams (26 of 30)",
+       "title": "Skill 1: Murphy (34 of 36), Marshall (29 of 31), Williams (26 of 30)",
        "cost": "22,000-26,000 medals each"
       }
      ]
@@ -363,18 +318,25 @@
      "title": "Decorations that add hero stats",
      "cost": "Decor components",
      "status": "todo",
-     "detail": "Decor power 8.71M → 8.84M: Ferris Wheel and Gold Bomber reached level 4. Every copy adds a little, not only full levels (Neon Sign's 11th copy: HP +6,437 → +7,312 for every hero).",
+     "detail": "Decor power 8.84M → 9.66M: new URs Libertas and Cornucopia (30/39), Lovely Bears 2, Bell Tower 4, Phonograph 2. Every hero now gets +259,074 HP and +10,345 attack from decor.",
      "id": "p3-decor-hero-stats",
      "subs": [
       {
+       "id": "decor-lovely-bears-3",
+       "title": "Lovely Bears 2 → 3: HP +20,000 → +33,000 and +1% skill damage",
+       "cost": "6 copies"
+      },
+      {
        "id": "decor-lovely-bears-2",
        "title": "Lovely Bears 1 → 2: HP +10,000 → +20,000. One copy short (1/2), so it's the first chest pick",
-       "cost": "1 copy"
+       "cost": "1 copy",
+       "status": "done"
       },
       {
        "id": "decor-bell-tower-4",
        "title": "Bell Tower 3 → 4: 13/18 copies",
-       "cost": "5 copies"
+       "cost": "5 copies",
+       "status": "done"
       },
       {
        "id": "decor-ferris-wheel-4",
@@ -390,7 +352,8 @@
       {
        "id": "decor-phonograph-2",
        "title": "Fabulous Phonograph 1 → 2: attack +300 → +600. Only 2 copies, the cheapest attack per copy",
-       "cost": "2 copies"
+       "cost": "2 copies",
+       "status": "done"
       },
       {
        "id": "decor-turkey-tower-3",
@@ -419,8 +382,9 @@
       },
       {
        "id": "decor-libertas",
-       "title": "Libertas: level 1 is only HP +2,500, ATK +59, DEF +11; skip it for now",
-       "cost": "Event/shop"
+       "title": "Libertas: owned now (level 2, HP +10,000)",
+       "cost": "Event/shop",
+       "status": "done"
       },
       {
        "id": "decor-skip",
@@ -445,7 +409,7 @@
       },
       {
        "id": "p3-march-tank-march-size-i",
-       "title": "Tank – March Size I, 1/5 → 5/5 (+2 per level; level 2 researching, 3d left)",
+       "title": "Tank – March Size I toward 5/5 (+2 per level; tank march 457 → 469 this week with levels)",
        "cost": "Research"
       },
       {
@@ -462,11 +426,11 @@
     },
     {
      "type": "drone",
-     "title": "Overlord after Rookie Partner I",
-     "cost": "Bond Badges, Training Certificates, Skill Badges",
+     "title": "Overlord: trainings to 150 for the next Bond tier",
+     "cost": "Certificates every 5th level (138 on hand, 60 each)",
      "status": "todo",
      "id": "p3-overlord-loop",
-     "detail": "Rookie Partner I done and the Overlord is in Squad 1: Squad 1 rose about 2.4M from it (its 1.35M power plus its march troops). Bond ranks add attack, defense and HP to the heroes; each 10-rank tier needs all three trainings 50 levels higher.",
+     "detail": "Bond Rating is Rookie Partner X, the top of the tier. The next tier needs Joint Attack 114, Defense 109 and Survival 114 all at 150: about 25 certificate gates. Overlord power 1.35M → 1.47M; promotion level 14.",
      "subs": [
       {
        "id": "overlord-badges-weekly",
@@ -719,6 +683,76 @@
   }
  ],
  "recaps": [
+  {
+   "date": "2026-11-29",
+   "title": "Milestone 3: Squad 1 35.97M, heroes at 155",
+   "sources": "Heroes and tank stat breakdowns video, squads / Drill Ground / buildings / HQ 32 / power details / decor video, research / inventory / Overlord / drone video, site checklist and notes",
+   "highlights": [
+    {
+     "icon": "hero",
+     "text": "Squad 1 34.35M → 35.97M (+1.62M): Milestone 3 (35M) passed; 40M is 4.03M away. The five tanks +1.25M, Overlord +119K, march 457 → 469."
+    },
+    {
+     "icon": "hero",
+     "text": "17 URs reached level 155, all five tanks included. Levels alone gave Squad 1 about 0.57M (march +10 per tank and about 65K hero power each), inside the 0.3-0.7M estimate."
+    },
+    {
+     "icon": "weapon",
+     "text": "Murphy's weapon reached 20 and his radar went MR (M6-A Aegis). Marshall's next weapon level is ready again (45 of 40)."
+    },
+    {
+     "icon": "build",
+     "text": "Tech Center 31 and Barracks 31 done. Tank Center and Wall finish around Dec 17-18, then HQ 32 needs 1.4G food, 1.4G iron, 487M gold and 2.0M oil."
+    },
+    {
+     "icon": "resources",
+     "text": "Resources: 263M food, 314M iron, 80M gold, 414K oil. Short about 1.1G food, 1.1G iron, 0.4G gold and 1.6M oil for HQ 32."
+    },
+    {
+     "icon": "troops",
+     "text": "Troops fell again: 22.5K → 6,863 (unit power 30.7M → 10.6M). 2,295 Lv10 sit in the Emergency Center: heal them for 1.6M iron + 1.6M food."
+    },
+    {
+     "icon": "power",
+     "text": "Total power 139.8M → 124.6M from troops; hero power 84.2M → 88.6M (+4.3M), drone level 135 → 140, Overlord 1.35M → 1.47M."
+    },
+    {
+     "icon": "decor",
+     "text": "Decor 8.84M → 9.66M: new URs Libertas and Cornucopia (30/39), Lovely Bears 2, Bell Tower 4, Phonograph 2."
+    },
+    {
+     "icon": "drone",
+     "text": "Overlord Bond Rating is Rookie Partner X; the next tier needs all three trainings at 150 (now 114/109/114)."
+    },
+    {
+     "icon": "skill",
+     "text": "Murphy Cannon Fire II 32 → 34; Marshall Focus Fire 28 → 29, Rapid Start 24 → 26. Scarlett reached Tier 4."
+    },
+    {
+     "icon": "research",
+     "text": "Tank Mastery II maxed; Cannon Enhancement II 4 → 5 researching (14d). Research Enhancement IV in the Development tree."
+    }
+   ],
+   "next": "Heal the Emergency Center troops when the cooldown ends, take Marshall's weapon to 6, and put every resource toward HQ 32 before Tank Center and Wall finish (about Dec 18).",
+   "stats": [
+    {
+     "label": "Total power",
+     "value": "124.6M"
+    },
+    {
+     "label": "Squad 1",
+     "value": "35.97M"
+    },
+    {
+     "label": "Tank heroes",
+     "value": "23.81M"
+    },
+    {
+     "label": "Hero power",
+     "value": "88.6M"
+    }
+   ]
+  },
   {
    "date": "2026-11-22",
    "title": "HQ 31 done; Squad 1 34.34M with the Overlord",
@@ -1176,6 +1210,89 @@
  ],
  "sync_url": "https://script.google.com/macros/s/AKfycbzrvFoEtvCS2hRavL6MjntacrMdNjW6YYp__8qPOZCyVsQj1UzOyfqhYp_tD0t4P3dL/exec",
  "archive": [
+  {
+   "date": "2026-11-29",
+   "steps": [
+    {
+     "type": "hero",
+     "title": "Level the five tanks 150 → 155",
+     "status": "done",
+     "id": "p1-tanks-155",
+     "cost": "Hero EXP: 11.0G on hand, 200M for the first level",
+     "detail": "HQ 31 raised the level cap to 155 and nobody has moved yet. Each level adds march size and hero power; Murphy first.",
+     "subs": [
+      {
+       "id": "tanks-155-murphy",
+       "title": "Murphy 150 → 155",
+       "hero": "Murphy",
+       "cost": "Hero EXP",
+       "status": "done"
+      },
+      {
+       "id": "tanks-155-kimberly",
+       "title": "Kimberly 150 → 155",
+       "hero": "Kimberly",
+       "cost": "Hero EXP",
+       "status": "done"
+      },
+      {
+       "id": "tanks-155-marshall",
+       "title": "Marshall 150 → 155",
+       "hero": "Marshall",
+       "cost": "Hero EXP",
+       "status": "done"
+      },
+      {
+       "id": "tanks-155-williams",
+       "title": "Williams 150 → 155",
+       "hero": "Williams",
+       "cost": "Hero EXP",
+       "status": "done"
+      },
+      {
+       "id": "tanks-155-stetmann",
+       "title": "Stetmann 150 → 155",
+       "hero": "Stetmann",
+       "cost": "Hero EXP",
+       "status": "done"
+      }
+     ],
+     "phase": 1,
+     "phase_name": "Ready now"
+    },
+    {
+     "type": "drone",
+     "title": "Drone critical upgrade, stage 4 → 5",
+     "status": "done",
+     "id": "p1-drone-critical-5",
+     "cost": "48.0K parts (9.19M on hand) + 600 of 610",
+     "detail": "Both costs are covered now. You said the drone counts for Squad 1, so this is a free gain.",
+     "phase": 1,
+     "phase_name": "Ready now"
+    },
+    {
+     "type": "drone",
+     "title": "Overlord: next Bond rank",
+     "status": "done",
+     "id": "p1-overlord-bond-next",
+     "cost": "4 Bond Badges (12 on hand)",
+     "detail": "Ready now. Raises the Overlord's march 308 → 312 and its hero bonuses. Trainings are 104/104/104; level 105 needs 60 certificates (76 on hand).",
+     "phase": 1,
+     "phase_name": "Ready now"
+    },
+    {
+     "type": "weapon",
+     "title": "Exclusive Weapon 19 → 20",
+     "hero": "Murphy",
+     "cost": "98 universal weapon shards for the next level (27 on hand)",
+     "status": "done",
+     "detail": "Murphy went 18 → 19 this week. Level 20 gives HP +515,287 and 4.0% resistance.",
+     "id": "p1-murphy-ew-15-20",
+     "phase": 1,
+     "phase_name": "Ready now"
+    }
+   ]
+  },
   {
    "date": "2026-11-22",
    "steps": [
