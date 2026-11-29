@@ -175,10 +175,10 @@
     {
      "type": "gear",
      "title": "Gear stars: Marshall → Williams → Stetmann",
-     "cost": "Blueprints",
+     "cost": "UR gear prints (3 on hand), then 10 MR (on hand)",
      "status": "todo",
      "id": "p2-gear-stars-marshall-williams-stetmann",
-     "detail": "Murphy's radar reached 5★ and was promoted to MR (M6-A Aegis): gear power 367K → 418K. Williams' armor 1 → 2★, Stetmann's chip 1 → 2★. 10 MR prints on hand (your note).",
+     "detail": "Stars 1-4 take UR prints (5, 10, 15, 20); star 5 takes 10 MR prints and turns the piece MR. Murphy's radar went MR this week. Holding 10 MR prints; 3 UR prints on hand.",
      "subs": [
       {
        "id": "p2-gear-stars-marshall",
@@ -189,9 +189,9 @@
       },
       {
        "id": "p2-gear-stars-williams",
-       "title": "Gear stars: cannon and chip still 0★ (armor 2★, radar 2★)",
+       "title": "Armor 2★ → 4★ (35 UR prints), then 5★ MR with the 10 MR prints you're holding; radar next",
        "hero": "Williams",
-       "cost": "Blueprints"
+       "cost": "35 UR prints, then 10 MR"
       },
       {
        "id": "p2-gear-stars-stetmann",
