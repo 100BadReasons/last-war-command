@@ -39,6 +39,36 @@
    "estimate": "Overlord and fight value; small squad power",
    "steps": [
     {
+     "type": "research",
+     "id": "p1-research-queues",
+     "status": "todo",
+     "title": "Research: refill each queue with tank nodes as it frees up",
+     "cost": "Research speedups (4d 0h on hand, about 2d a week from stores)",
+     "detail": "All three queues are on Output IV this week. Armor Hardening II and Track Fortification II are still 2/5: the hero-tree tank nodes are not done, and they're the cheapest tank research in the game (0.6 and 1.0 days per +1% on 10/13). Don't cancel a running Output IV level; switch each queue as it finishes. Research speedups go here, on Wednesday (Alliance Duel research day). Universals stay on HQ.",
+     "subs": [
+      {
+       "id": "rq-q2-armor-hardening",
+       "title": "Queue 2 (Food Output IV, free about 4:40 AM Dec 7): Armor Hardening II 2 → 5 (tank hero defense +2% a level)",
+       "cost": "About 1.2 days a level"
+      },
+      {
+       "id": "rq-q1-research-enhancement",
+       "title": "Queue 1 (Coin Output IV, free about 11:20 PM Dec 7): Research Enhancement V 8 → 10, so every research after it runs faster",
+       "cost": "Age of Oil"
+      },
+      {
+       "id": "rq-q3-track-fortification",
+       "title": "Queue 3 (Iron Output IV, free about Dec 11): Track Fortification II 2 → 5 (tank hero HP +2% a level)",
+       "cost": "About 2 days a level"
+      },
+      {
+       "id": "rq-then-all-hero",
+       "title": "After those: the all-hero nodes in Phase 3, not more Output levels",
+       "cost": "See Phase 3"
+      }
+     ]
+    },
+    {
      "type": "drone",
      "title": "Overlord: one training 119 → 120",
      "status": "todo",
@@ -90,16 +120,36 @@
      "status": "todo",
      "id": "p2-rss-hq33",
      "cost": "Have: 559M food, 599M iron, 106M gold, 1.0M oil (incl. inventory)",
-     "detail": "After HQ 32: Tech Center, Barracks, Tank Center, Hospital and Drill Ground to 32 (see HQ 33 to 35). Output research keeps running in all three queues.",
+     "detail": "After HQ 32: Tech Center, Barracks, Tank Center, Hospital and Drill Ground to 32 (see HQ 33 to 35). Inventory covers most of it; output research is filler, not a queue priority.",
      "subs": [
       {
        "id": "rss-aoo-output-iv",
-       "title": "Output research in progress: Food Output IV 3/5, Coin Output IV 3/5, Iron Output IV 4/5",
+       "title": "Output research running: Food Output IV 3/5, Coin Output IV 3/5, Iron Output IV 4/5. Let these levels finish, then switch the queues to tank research",
        "cost": "Research"
       },
       {
        "id": "rss-economy-tech",
        "title": "Economy tech (62%): output and 'more mines' nodes",
+       "cost": "Research"
+      }
+     ]
+    },
+    {
+     "type": "research",
+     "id": "p2-fast-builder-v",
+     "status": "todo",
+     "title": "Fast Builder V 6 → 10 before HQ 33 starts",
+     "cost": "Age of Oil research",
+     "detail": "Construction speed +2.5% a level, +10% in all. HQ 32 is 122d base and 49d with buffs, so +10% takes about 2 days off each HQ build from 33 on, plus a little off every building in front of it. It has to finish before the build starts to count. Runs in whichever queue Research Enhancement V frees.",
+     "subs": [
+      {
+       "id": "fb-levels",
+       "title": "Fast Builder V 6/10 → 10/10",
+       "cost": "Research"
+      },
+      {
+       "id": "fb-output-filler",
+       "title": "Output levels (Food/Coin/Iron Output IV and V) only as filler when a queue has nothing better",
        "cost": "Research"
       }
      ]
@@ -345,7 +395,7 @@
      "title": "March size: more troops in every Squad 1 march",
      "cost": "Research",
      "status": "todo",
-     "detail": "Smaller than hoped: about 4,000 power per extra slot per tank",
+     "detail": "The only research that raises Squad 1's power number: about 4,000 power per extra slot per tank (each level is +2 slots on all 5 tanks, about 40K). Keep one level running when a queue frees.",
      "id": "p3-march-size",
      "subs": [
       {
@@ -369,6 +419,66 @@
        "id": "p3-march-god-of-judgment",
        "title": "God of Judgment level 3: march size +4 → +6",
        "cost": "Decor step"
+      }
+     ]
+    },
+    {
+     "type": "research",
+     "id": "p3-all-hero-research",
+     "status": "todo",
+     "title": "Hero tree: the all-hero nodes, then the Tank Mastery tree",
+     "cost": "Research, about 5 days per +1% (10/13 speed)",
+     "detail": "Research boosts are battle percentages. The hero stat breakdown has no research line, so they make Squad 1 fight harder without moving its 36.59M (Cannon Enhancement II maxing added nothing visible). March size is the one research that raises the number. Order by days per +1%: hero-tree tank nodes (Phase 1), then these, then the Tank Mastery tree (5.6 to 10.7 days per +1%). Skip the missile and aircraft nodes.",
+     "subs": [
+      {
+       "id": "ah-weapons-upgrade",
+       "title": "Weapons Upgrade 0/5: all hero attack +2% a level (every squad)",
+       "cost": "About 9.7 days a level"
+      },
+      {
+       "id": "ah-armor-enhancement",
+       "title": "Armor Enhancement 0/5: all hero defense +2% a level",
+       "cost": "About 9.7 days a level"
+      },
+      {
+       "id": "ah-firepower-boost",
+       "title": "Firepower Boost 1/5: all hero damage +2% a level",
+       "cost": "About 11.7 days a level"
+      },
+      {
+       "id": "ah-endurance-upgrade",
+       "title": "Endurance Upgrade 0/5: all hero HP",
+       "cost": "Not costed yet"
+      },
+      {
+       "id": "ah-tank-mastery-tree",
+       "title": "Then Tank Mastery tree (15%): Tank Damage I 0/5 and Synergy Damage I first (1% a level), then HP/Defense/Attack I",
+       "cost": "5.6 to 10.7 days per +1%"
+      }
+     ]
+    },
+    {
+     "type": "research",
+     "id": "p3-troop-safety-research",
+     "status": "todo",
+     "title": "Troop safety: keep the 10.8M troop share from vanishing",
+     "cost": "Age of Oil research",
+     "detail": "Squad 1's troops are 10.78M of its 36.59M, and this season troops fell to 6,863 twice (27K Lv10 died 11/22). More hospital room and Emergency Center space mean fewer dead troops after a hit, which protects Squad 1's number more than any +1% node. One queue slot for these once the tank nodes are done.",
+     "subs": [
+      {
+       "id": "ts-infirmary-expansion",
+       "title": "Infirmary Expansion V 1/10 (hospital capacity)",
+       "cost": "Research"
+      },
+      {
+       "id": "ts-emergency-capacity",
+       "title": "Emergency Capacity I 2/10 (Emergency Center room; 2,295 now)",
+       "cost": "Research"
+      },
+      {
+       "id": "ts-rapid-field-dressing",
+       "title": "Rapid Field Dressing V 3/10 and Healing Cost II 1/10",
+       "cost": "Research"
       }
      ]
     },
@@ -411,6 +521,31 @@
    "window": "Season 4+",
    "estimate": "Williams EW S4 · Stetmann EW S5",
    "steps": [
+    {
+     "type": "research",
+     "id": "p4-research-later",
+     "status": "later",
+     "title": "Research after the tank and troop-safety work",
+     "cost": "Research",
+     "detail": "Total power and other squads, not Squad 1.",
+     "subs": [
+      {
+       "id": "rl-drill-ground-expansion",
+       "title": "Siege to Seize (41%): Final Stand II 4, Fierce Assault II 4, Vigilant Formation II 3 → all to 6, unlocking Drill Ground Expansion (more troop room)",
+       "cost": "Research"
+      },
+      {
+       "id": "rl-squad2-25",
+       "title": "Squad 2 tech 9% → 25% unlocks the Squad 3 tree (Tech Center 20 is done)",
+       "cost": "Research"
+      },
+      {
+       "id": "rl-units-special-forces",
+       "title": "Finish Units (91%) and Special Forces (87%): not re-read since October, record them next week",
+       "cost": "Research"
+      }
+     ]
+    },
     {
      "type": "weapon",
      "title": "Exclusive Weapons past the first ones",
@@ -637,7 +772,7 @@
   },
   {
    "icon": "research",
-   "text": "Base Expansion is done. The Age of Oil output nodes (food, iron, coin) now feed resources for HQ 32."
+   "text": "Research order: hero-tree tank nodes (Armor Hardening II, Track Fortification II), Research Enhancement V and Fast Builder V, then the all-hero nodes, then the Tank Mastery tree. Output research is filler. Research raises fight strength; only March Size raises Squad 1's power number."
   },
   {
    "icon": "troops",
@@ -684,7 +819,7 @@
     },
     {
      "icon": "research",
-     "text": "Cannon Enhancement II maxed, so the hero-tree tank nodes are done. Economy 50% → 62%; three output researches running (Food, Coin, Iron Output IV)."
+     "text": "Cannon Enhancement II maxed, but the hero-tree tank nodes aren't done: Armor Hardening II and Track Fortification II are still 2/5. All three queues are on Output IV (Food, Coin, Iron); the plan now switches each queue to tank research as it frees up. Economy 50% → 62%."
     },
     {
      "icon": "honor",
@@ -707,7 +842,7 @@
      "text": "Drone 7.06M, level 140, critical stage 0/5: second item 302 → 616 of 800. Combat Boost 272 → 284. Components: Turbo 95%, Radar 94%, Armor 84%, Missile 39%, Fuel 27%, Thermal 25%. 33.1K skill medals on hand."
     }
    ],
-   "next": "Put the 4d 14h of construction speedups and this week's store speedups on HQ 32, take one Overlord training to 120, and spend the skill badges on Furious Hunt.",
+   "next": "Put the 4d 14h of construction speedups and this week's store speedups on HQ 32, take one Overlord training to 120, and spend the skill badges on Furious Hunt, and as each research queue frees up, start Armor Hardening II, Research Enhancement V and Track Fortification II.",
    "stats": [
     {
      "label": "Total power",
