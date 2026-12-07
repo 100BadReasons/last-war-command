@@ -5,7 +5,8 @@
   "ScreenRecording_12-06-2026 19-43-53_1.MP4 (31 heroes: power, level, march, skills, gear, tiers, Exclusive Weapons; Squad 1 stat breakdowns)",
   "ScreenRecording_12-06-2026 19-51-52_1.MP4 (HQ 32 upgrade timer and speed-up dialog, inventory resources and speedups, Tank Center 31, Wall of Honor all tabs)",
   "ScreenRecording_12-06-2026 19-53-26_1.MP4 (inventory gear tab, Overlord overview/promote/skills/Bond trainings, squads 1-3 formation, defense lineup with all four squads)",
-  "ScreenRecording_12-06-2026 20-17-41_1.MP4 (follow-up: Wall, Barracks, Hospitals, Tech Center, Tank Center, Drill Ground troops, drone attributes/components/combat boost/chips, inventory, Emergency Center, Williams Wall of Honor close-up)"
+  "ScreenRecording_12-06-2026 20-17-41_1.MP4 (follow-up: Wall, Barracks, Hospitals, Tech Center, Tank Center, Drill Ground troops, drone attributes/components/combat boost/chips, inventory, Emergency Center, Williams Wall of Honor close-up)",
+  "Power Details screenshots after 20:17 (building power 10,576,013, unit 51,708,480)"
  ],
  "account": {
   "hq_level": 31,
@@ -94,7 +95,7 @@
    "training": "0m",
    "healing": "3d 16h 55m"
   },
-  "top_bar_20_17": "166,748,061 (710K below the 19:23 Power Details read; Power Details not re-opened, cause not recorded)"
+  "top_bar_20_17": "166,748,061 after the Season 3 end-of-season update (~20:00). Power Details screenshot: building power 11,284,413 -> 10,576,013 (buildings 7,756,200 -> 7,047,800, -708,400; survivor 3,528,213 unchanged), unit 51,710,127 -> 51,708,480 (-1,647, one Lv10). All other rows unchanged; rows sum exactly to 166,748,061."
  },
  "hero_columns": [
   "name",
@@ -1278,11 +1279,6 @@
  ],
  "missing": [
   [
-   "Power Details",
-   "Not re-opened after the 710K top-bar drop (167.46M at 19:23, 166.75M at 20:17)",
-   "Low"
-  ],
-  [
    "Buildings",
    "Second-fifth barracks and other Tech Centers not re-read",
    "Low"
@@ -1469,7 +1465,7 @@
   "per_hero": "Honor Bonus HP for every hero 82.0K (was 78.7K).",
   "shards": "UR universal 59, SSR universal 28. Next costs: Murphy 9, Williams 8, Stetmann 10, Scarlett 17 SSR, Mason 2 SSR, Monica 10 SSR, Tesla 3, DVA 6."
  },
- "power_change_note": "Total power 124.57M -> 167.46M (+42.89M): unit power 10.61M -> 51.71M (troops 6.9K -> 32.2K). Hero power 88.56M -> 89.82M (+1.27M): level +535K, decor & building stats +393K, gear +158K, WoH +52K, tier +56K, skill +40K, EW +33K. Drone 6.97M -> 7.06M, tech 5.86M -> 5.98M, buildings 11.10M -> 11.28M, Overlord 1.47M -> 1.60M. Squad 1 35.97M -> 36.59M (+619K): tanks 23.81M -> 24.21M (+396K, Williams MR radar +213K), Overlord +135K, troop share +89K (march 469 -> 472).",
+ "power_change_note": "Total power 124.57M -> 167.46M (+42.89M): unit power 10.61M -> 51.71M (troops 6.9K -> 32.2K). Hero power 88.56M -> 89.82M (+1.27M): level +535K, decor & building stats +393K, gear +158K, WoH +52K, tier +56K, skill +40K, EW +33K. Drone 6.97M -> 7.06M, tech 5.86M -> 5.98M, buildings 11.10M -> 11.28M, Overlord 1.47M -> 1.60M. Squad 1 35.97M -> 36.59M (+619K): tanks 23.81M -> 24.21M (+396K, Williams MR radar +213K), Overlord +135K, troop share +89K (march 469 -> 472). After the ~20:00 season update, building power fell 708,400 (likely Season 3 buildings removed; not confirmed), so total read 166,748,061 at 20:17.",
  "troop_notes": "12/6 Drill Ground (20:17): Lv10 29,039 (shown 29.0K; derived from the 32,240 total), Lv9 1,656, Lv8 1,545 = 32,240 of 44,014, none outside. Emergency Center empty (0/2,295). Unit power 10.61M -> 51.71M.",
  "drone": {
   "level": 140,

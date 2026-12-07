@@ -660,7 +660,7 @@
   {
    "date": "2026-12-06",
    "title": "HQ 32 under way, Squad 1 36.59M",
-   "sources": "Research / Power Details / decor video, heroes and tank stat breakdowns video, HQ 32 / inventory / Wall of Honor video, Overlord / squads / defense lineup video, site checklist and notes, follow-up video (buildings, Drill Ground, drone, Emergency Center, inventory)",
+   "sources": "Research / Power Details / decor video, heroes and tank stat breakdowns video, HQ 32 / inventory / Wall of Honor video, Overlord / squads / defense lineup video, site checklist and notes, follow-up video (buildings, Drill Ground, drone, Emergency Center, inventory), Power Details screenshots",
    "highlights": [
     {
      "icon": "hero",
@@ -676,7 +676,7 @@
     },
     {
      "icon": "power",
-     "text": "Hero power 88.56M → 89.82M (+1.27M); the 31 heroes add up exactly. Drone 7.06M, tech 5.98M, buildings 11.28M, Overlord 1.60M, decor 9.72M."
+     "text": "Hero power 88.56M → 89.82M (+1.27M); the 31 heroes add up exactly. Drone 7.06M, tech 5.98M, buildings 11.28M, Overlord 1.60M, decor 9.72M. After the ~20:00 season update, building power fell 708K (buildings 7.76M → 7.05M, survivor unchanged), so total reads 166.75M; likely Season 3 buildings removed."
     },
     {
      "icon": "weapon",
