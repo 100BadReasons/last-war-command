@@ -4,7 +4,8 @@
   "ScreenRecording_12-06-2026 19-23-23_1.MP4 (research overview and Tank Mastery tree, research queues, Power Details with all sub-rows, decoration gallery)",
   "ScreenRecording_12-06-2026 19-43-53_1.MP4 (31 heroes: power, level, march, skills, gear, tiers, Exclusive Weapons; Squad 1 stat breakdowns)",
   "ScreenRecording_12-06-2026 19-51-52_1.MP4 (HQ 32 upgrade timer and speed-up dialog, inventory resources and speedups, Tank Center 31, Wall of Honor all tabs)",
-  "ScreenRecording_12-06-2026 19-53-26_1.MP4 (inventory gear tab, Overlord overview/promote/skills/Bond trainings, squads 1-3 formation, defense lineup with all four squads)"
+  "ScreenRecording_12-06-2026 19-53-26_1.MP4 (inventory gear tab, Overlord overview/promote/skills/Bond trainings, squads 1-3 formation, defense lineup with all four squads)",
+  "ScreenRecording_12-06-2026 20-17-41_1.MP4 (follow-up: Wall, Barracks, Hospitals, Tech Center, Tank Center, Drill Ground troops, drone attributes/components/combat boost/chips, inventory, Emergency Center, Williams Wall of Honor close-up)"
  ],
  "account": {
   "hq_level": 31,
@@ -19,7 +20,7 @@
   "decor_power": 9717291,
   "drone_level": 140,
   "hero_exp_available": "1.4G (946.6M available + 461.0M in inventory)",
-  "skill_medals_available": "40.8K",
+  "skill_medals_available": "33.1K",
   "hero_power_detail": {
    "hero_level": 52099228,
    "decor_building_stats": 19733018,
@@ -92,7 +93,8 @@
    "research": "4d 0h 40m",
    "training": "0m",
    "healing": "3d 16h 55m"
-  }
+  },
+  "top_bar_20_17": "166,748,061 (710K below the 19:23 Power Details read; Power Details not re-opened, cause not recorded)"
  },
  "hero_columns": [
   "name",
@@ -1152,7 +1154,7 @@
  "troops": [
   [
    "Lv10",
-   5158,
+   29039,
    1647,
    5253.44,
    42.64,
@@ -1162,7 +1164,7 @@
   ],
   [
    "Lv9",
-   1046,
+   1656,
    1352,
    4581.13,
    37.15,
@@ -1172,7 +1174,7 @@
   ],
   [
    "Lv8",
-   659,
+   1545,
    1063,
    3920.79,
    31.82,
@@ -1193,12 +1195,12 @@
  ],
  "troop_summary": {
   "unit_count": 32240,
-  "capacity": "not recorded",
-  "empty_capacity": "not recorded",
-  "drill_ground_level": "not recorded",
+  "capacity": 44014,
+  "empty_capacity": 11774,
+  "drill_ground_level": 30,
   "training_in_progress": "not recorded",
   "hospital_wounded": "not recorded",
-  "emergency_center": "not recorded",
+  "emergency_center": "Lv 30: 0/2,295 critically wounded (cooldown 1d 23h)",
   "max_trainable_level": 10,
   "units_outside": 0
  },
@@ -1276,23 +1278,13 @@
  ],
  "missing": [
   [
-   "Drill Ground",
-   "Troop counts by tier and capacity not recorded (only 32,240 in-base from the defense lineup)",
-   "Medium"
-  ],
-  [
-   "Emergency Center / Hospital",
-   "Wounded counts not recorded",
-   "Low"
-  ],
-  [
-   "Drone",
-   "Drone screen not recorded (Power Details rows only)",
+   "Power Details",
+   "Not re-opened after the 710K top-bar drop (167.46M at 19:23, 166.75M at 20:17)",
    "Low"
   ],
   [
    "Buildings",
-   "Barracks, Tech Centers, Drill Ground, Hospital levels not re-read",
+   "Second-fifth barracks and other Tech Centers not re-read",
    "Low"
   ]
  ],
@@ -1422,13 +1414,8 @@
   "tech_center_2": "20-21",
   "tank_center": 31,
   "drill_ground": 30,
-  "barracks": [
-   31,
-   27,
-   26,
-   24
-  ],
-  "hospitals": 30,
+  "barracks": "31 (main; others not re-read)",
+  "hospitals": "30 and 23",
   "wall": 31,
   "oil_well": "26 (base 1,560 oil/hr; Lv 27 is 2d 4h)",
   "alliance_center": "not in list; Alliance Support Hub 23",
@@ -1440,12 +1427,12 @@
   "iron": "45.6M + 553.6M inventory = 599.3M",
   "gold": "36.9M + 69.3M inventory = 106.2M",
   "tech_center_3": 21,
-  "emergency_center": "not recorded",
+  "emergency_center": "30 (0/2,295, cooldown 1d 23h)",
   "squad_1": 29,
   "squad_2": 20,
   "squad_3": 22,
   "squad_4": 16,
-  "note": "12/6: Tank Center 31 and Wall 31 done; HQ 32 upgrading. Other buildings not re-read.",
+  "note": "12/6: Tank Center 31, Wall 31, Barracks 31, Tech Center 31 seen; HQ 32 upgrading (22d 19h 09m at 20:18). Drill Ground 30, Hospital 30.",
   "universal_speedups": "1d 13h 50m",
   "training_speedups": "1d 6h 22m",
   "healing_speedups": "not recorded",
@@ -1478,20 +1465,21 @@
   "Output nodes open: Food Output V 2/10, Iron Output 1/10, Coin Output V 1/10"
  ],
  "wall_of_honor_notes": {
-  "milestones": "Kimberly 58 -> 59, Stetmann 26 -> 37, Gump 100 -> 107, Tesla 8 -> 9, Scarlett now on the wall at 2 (5 stars). Williams reads 52 (53 last week; one of the two reads is off). Tank boosts unchanged: Murphy/Williams HP 50, Marshall defense 50, Kimberly attack 50, Mason attack 100.",
+  "milestones": "Kimberly 58 -> 59, Stetmann 26 -> 37, Gump 100 -> 107, Tesla 8 -> 9, Scarlett now on the wall at 2 (5 stars). Williams 52 confirmed with a close-up (the 11/29 '53' was a misread). Tank boosts unchanged: Murphy/Williams HP 50, Marshall defense 50, Kimberly attack 50, Mason attack 100.",
   "per_hero": "Honor Bonus HP for every hero 82.0K (was 78.7K).",
   "shards": "UR universal 59, SSR universal 28. Next costs: Murphy 9, Williams 8, Stetmann 10, Scarlett 17 SSR, Mason 2 SSR, Monica 10 SSR, Tesla 3, DVA 6."
  },
  "power_change_note": "Total power 124.57M -> 167.46M (+42.89M): unit power 10.61M -> 51.71M (troops 6.9K -> 32.2K). Hero power 88.56M -> 89.82M (+1.27M): level +535K, decor & building stats +393K, gear +158K, WoH +52K, tier +56K, skill +40K, EW +33K. Drone 6.97M -> 7.06M, tech 5.86M -> 5.98M, buildings 11.10M -> 11.28M, Overlord 1.47M -> 1.60M. Squad 1 35.97M -> 36.59M (+619K): tanks 23.81M -> 24.21M (+396K, Williams MR radar +213K), Overlord +135K, troop share +89K (march 469 -> 472).",
- "troop_notes": "12/6: Drill Ground not recorded. Defense lineup shows 32,240 units in base (6,863 on 11/29); unit power 10.61M -> 51.71M. Tier split not recorded, so the troops table still holds the 11/29 Drill Ground counts.",
+ "troop_notes": "12/6 Drill Ground (20:17): Lv10 29,039 (shown 29.0K; derived from the 32,240 total), Lv9 1,656, Lv8 1,545 = 32,240 of 44,014, none outside. Emergency Center empty (0/2,295). Unit power 10.61M -> 51.71M.",
  "drone": {
   "level": 140,
   "power": 7056851,
-  "critical_upgrade": "Stage 0/5 (new tier after level 140)",
-  "upgrade_cost": "48.0K parts (5.29M on hand) + 800 of a second item (302 on hand)",
+  "critical_upgrade": "Stage 0/5",
+  "upgrade_cost": "48.0K parts (5.81M on hand) + 800 of a second item (616 on hand, was 302)",
   "hero_overlord_bonus": {
-   "hp": 629026,
-   "attack": 11672
+   "hp": 636596,
+   "attack": 11792,
+   "defense": 2899
   },
   "hero_boost_in_hero_details": {
    "attack": 25504,
@@ -1502,46 +1490,50 @@
    [
     "Turbo Engine",
     8,
-    "92%",
+    "95%",
     "Boost Hero HP +8%"
    ],
    [
     "External Armor",
     8,
-    "80%",
-    "Boost Hero Defense +7%"
+    "84%",
+    "Boost Hero Defense +8%"
    ],
    [
     "Airborne Missile",
     8,
-    "37%",
+    "39%",
     "Boost Hero Attack +5.5%, skill damage +5.25%"
    ],
    [
     "Thermal Imager",
     8,
-    "23%",
-    "Crit rate 1.15%"
+    "25%",
+    "Crit rate"
    ],
    [
     "Fuel Cell",
     8,
-    "23%",
-    "Crit damage 3.3%"
+    "27%",
+    "Drone attack +17,628, crit damage 3.3%"
    ],
    [
     "Radar",
     8,
-    "91%",
-    "Drone HP +976,659"
+    "94%",
+    "Drone HP +987,734, reduce crit taken 1.6%"
    ]
   ],
   "component_level_cost": "4,374 research points per level",
-  "combat_boost": "Stage II Lv 272, 66,700/78,800, breakthrough at 300",
+  "combat_boost": "Stage II Lv 284 (was 272), 70,700/83,600 after an EXP item during the video; breakthrough at 300",
   "skill_chips": "Tank set on Squad 1 (chip screen squad power 31.48M): Lethal Firestorm 124,400 (was 111,900), Memory Ultra Fission 124,400, Absolute Quantum Field 111,900, Gravitational Resonance Armor 74,500",
-  "attributes": "HP +3,098,529, ATK +72,798, DEF +13,560",
+  "attributes": {
+   "hp": 410257,
+   "attack": 9768,
+   "defense": 1953
+  },
   "note": "Kendall 11/22: the drone counts for Squad 1. Level 135 -> 140 this week.",
-  "note_12_06": "Drone screen not recorded; Power Details: level 3,975,176, component 2,353,176, chip 728,500. Drone parts in inventory 616 (gear tab)."
+  "note_12_06": "Chips unchanged: Lethal Firestorm 124,400, Absolute Quantum Field 111,900, Memory Ultra Fission 124,400; chip screen squad power 36.59M."
  },
  "tank_stat_sources": {
   "all_heroes": {

@@ -206,7 +206,7 @@
     {
      "type": "skill",
      "title": "Skills that boost the whole squad",
-     "cost": "Skill medals",
+     "cost": "Skill medals (33.1K on hand)",
      "status": "todo",
      "detail": "This week: Kimberly Energy Assault II 29 → 30, Marshall Focus Fire 29 → 30 (cap now 32), Williams skill 3 26 → 29.",
      "id": "p2-skill-1-marshall-stetmann-williams",
@@ -454,16 +454,16 @@
      "status": "later",
      "id": "p4-drone-power",
      "cost": "Drone parts, component research, chips",
-     "detail": "Kendall's next big target once Squad 1 hits 40M. Drone power 6.97M → 7.06M this week (+87K): level 3.98M, components 2.35M, chips 0.73M. It doesn't count in Squad 1's power, but its hero HP/attack (Murphy +1.23M HP) is real fight value.",
+     "detail": "Kendall's next big target once Squad 1 hits 40M. Drone 7.06M: level 3.98M, components 2.35M, chips 0.73M. It doesn't count in Squad 1's power, but its hero HP/attack (Murphy +1.23M HP) is real fight value.",
      "subs": [
       {
        "id": "drone-critical-stages",
-       "title": "Drone critical upgrade stages past level 140",
+       "title": "Critical upgrade stage 0 → 1: 616 of 800 of the second item (parts 5.81M of 48K: plenty)",
        "cost": "Drone parts"
       },
       {
        "id": "drone-components",
-       "title": "Components: Airborne Missile, Thermal Imager and Fuel Cell are furthest behind",
+       "title": "Components (all Lv 8): Turbo 95% and Radar 94% finish first; Missile 39%, Fuel 27%, Thermal 25% are behind",
        "cost": "Research points"
       },
       {
@@ -660,7 +660,7 @@
   {
    "date": "2026-12-06",
    "title": "HQ 32 under way, Squad 1 36.59M",
-   "sources": "Research / Power Details / decor video, heroes and tank stat breakdowns video, HQ 32 / inventory / Wall of Honor video, Overlord / squads / defense lineup video, site checklist and notes",
+   "sources": "Research / Power Details / decor video, heroes and tank stat breakdowns video, HQ 32 / inventory / Wall of Honor video, Overlord / squads / defense lineup video, site checklist and notes, follow-up video (buildings, Drill Ground, drone, Emergency Center, inventory)",
    "highlights": [
     {
      "icon": "hero",
@@ -672,7 +672,7 @@
     },
     {
      "icon": "troops",
-     "text": "Troops rebuilt: 6,863 → 32,240 in base, unit power 10.6M → 51.7M. Total power 124.6M → 167.5M."
+     "text": "Troops rebuilt: 6,863 → 32,240 of 44,014 (29,039 Lv10, 1,656 Lv9, 1,545 Lv8); Emergency Center empty. Unit power 10.6M → 51.7M, total 124.6M → 167.5M."
     },
     {
      "icon": "power",
@@ -688,7 +688,7 @@
     },
     {
      "icon": "honor",
-     "text": "Wall of Honor: Stetmann 26 → 37, Kimberly 59, Gump 107, Tesla 9; Scarlett joined at 2 with 5 stars. Honor HP for every hero 82.0K. 59 UR and 28 SSR universal shards on hand."
+     "text": "Wall of Honor: Stetmann 26 → 37, Kimberly 59, Gump 107, Tesla 9; Scarlett joined at 2 with 5 stars. Honor HP for every hero 82.0K. 59 UR and 28 SSR universal shards on hand. Williams' 52 is confirmed; last week's 53 was a misread."
     },
     {
      "icon": "skill",
@@ -701,6 +701,10 @@
     {
      "icon": "decor",
      "text": "Decor 9.66M → 9.72M: Golden Mobile Squad 5, Golden Missile Vehicle 12/18 to level 4."
+    },
+    {
+     "icon": "drone",
+     "text": "Drone 7.06M, level 140, critical stage 0/5: second item 302 → 616 of 800. Combat Boost 272 → 284. Components: Turbo 95%, Radar 94%, Armor 84%, Missile 39%, Fuel 27%, Thermal 25%. 33.1K skill medals on hand."
     }
    ],
    "next": "Put the 4d 14h of construction speedups and this week's store speedups on HQ 32, take one Overlord training to 120, and spend the skill badges on Furious Hunt.",
