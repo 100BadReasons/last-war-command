@@ -3,7 +3,8 @@
  "source_videos": [
   "ScreenRecording_12-13-2026 17-11-55_1.MP4 (31 heroes: power, level, march, skills, gear, tiers, Exclusive Weapons; McGregor not opened)",
   "ScreenRecording_12-13-2026 17-16-55_1.MP4 (Drill Ground troops, Emergency Center, Hospital, Drill Ground and Tank Center timers, defense lineup with all four squads, Power Details with all sub-rows, decoration gallery)",
-  "ScreenRecording_12-13-2026 17-18-35_1.MP4 (research overview and Tank Mastery tree, queues, Wall of Honor, Squad 1 tank stat breakdowns, inventory resources/speedups/skill medals, Overlord, drone attributes/components/combat boost/chips)"
+  "ScreenRecording_12-13-2026 17-18-35_1.MP4 (research overview and Tank Mastery tree, queues, Wall of Honor, Squad 1 tank stat breakdowns, inventory resources/speedups/skill medals, Overlord, drone attributes/components/combat boost/chips)",
+  "ScreenRecording_12-13-2026 18-43-46_1.MP4 (follow-up: hero research tree, McGregor, HQ 32 -> 33 screen, inventory, drone, Tech Centers 2-3, Barracks 31 -> 32 screen)"
  ],
  "account": {
   "hq_level": 32,
@@ -76,7 +77,7 @@
   },
   "power_details_screenshot_total": 187534244,
   "research_speedups": "9h 25m",
-  "power_details_note": "Power Details rows add up exactly to 187,534,244 (top bar 187,534,244; 187,392,602 at 17:11 before the second video).",
+  "power_details_note": "Power Details rows add up exactly to 187,534,244 (top bar 187,534,244; 187,392,602 at 17:11 before the second video). Top bar 188,174,082 at 18:43 in the follow-up (+639,838 since 17:16; source not recorded, all heroes still 155).",
   "speedups": {
    "universal": "1d 13h 39m",
    "construction": "1d 22h 45m",
@@ -1214,8 +1215,8 @@
   "queue_1": "Tank Synergy - HP I 5/10, 2d 7h 5m left",
   "queue_2": "Tank Synergy - Attack I 5/10, 1d 21h 49m left",
   "age_of_oil_path": "Base Expansion MAX (HQ cap 35), Oil Output I-III MAX, More Oil Wells MAX, Parts Workshop MAX, 3rd Tech Center MAX. Open: Food Output V 2/10 (+5%, next 2d 9h), Iron Output 1/10 (+2.5%, next 1d 20h), Coin Output V 1/10 (next 1d 16h), Fast Builder V 6/10, Research Enhancement V 8/10, Training Cost I 2/10, Healing Cost II 1/10, Emergency Capacity I 2/10, Infirmary Expansion V 1/10, Rapid Field Dressing V 3/10",
-  "queue_3": "IDLE at 17:18 on 12/13",
-  "hero_tree": "Not re-read on 12/13 (hero tech 51% -> 52%). 12/6: Armor Hardening II 2/5, Track Fortification II 2/5; Kendall ticked both queue steps.",
+  "queue_3": "IDLE at 17:18 and still at 18:44 on 12/13",
+  "hero_tree": "12/13 18:43: Tank Mastery II MAX (10%), Cannon Enhancement II MAX (+10%), Armor Hardening II 3/5 (+6% -> +8%; next level 27d 21h base, 9d 19h 45m with buffs), Track Fortification II 3/5 (+6% -> +8%; 33d 11h base, 11d 18h 54m with buffs). Aircraft Mastery II 1/5.",
   "tank_mastery_tree": "Tank Synergy HP I 5/10 and Attack I 5/10 researching, Defense I 5/10; Tank Synergy - Damage I 2/5 (0.40% -> 0.60%; needs the three at 6; 23d base, 8d 3h with buffs); Tank - March Size I 2/5; next row 2/10, 3/10, 3/10. Tank damage boost on Squad 1 tanks 20.25% -> 23.50%.",
   "siege_to_seize_tree": "Final Stand II 4/10 (researching), Fierce Assault II 4/10, Vigilant Formation II 3/10; Drill Ground Expansion 0/10 needs all three at 6 (11/22)"
  },
@@ -1267,28 +1268,18 @@
  ],
  "missing": [
   [
-   "McGregor",
-   "Hero screen not opened; power derived from Hero Power minus the other 30",
-   "Low"
-  ],
-  [
-   "Hero tree",
-   "Armor Hardening II / Track Fortification II progress not re-read",
-   "Medium"
-  ],
-  [
-   "HQ",
-   "HQ 32 building screen not opened (HQ badge reads 32)",
-   "Low"
-  ],
-  [
    "Skill chips",
    "Chip levels not readable (skill chip power +12,500)",
    "Low"
   ],
   [
-   "Survivors/buildings",
-   "Barracks, Tech Centers 2-3, Wall not re-read",
+   "Buildings",
+   "Wall and the other barracks not re-read",
+   "Low"
+  ],
+  [
+   "Power",
+   "Source of the +640K between 17:16 and 18:43 not recorded",
    "Low"
   ]
  ],
@@ -1413,12 +1404,12 @@
   ]
  ],
  "buildings": {
-  "headquarters": "32 (done by 12/13; HQ badge 32)",
+  "headquarters": "32 (done by 12/13). HQ 33: needs Tech Center 32, Barracks 32, Tank/Missile/Aircraft Center 32, Base Expansion (done), gold 539.4M (264.9M on hand) plus other costs; 135d 5h base, 50d 2h with buffs. Gives hero cap 165, hero EXP 260.0M, hero HP +17,000 -> +18,000, attack +809.5 -> +857.1, power 517,900 -> 587,500",
   "tech_center_1": 31,
-  "tech_center_2": "20-21",
+  "tech_center_2": 21,
   "tank_center": "31 (upgrading to 32: 19d 15h 51m left at 17:16 on 12/13, about Jan 2)",
   "drill_ground": "30 (upgrading to 31: 4d 20h left, about Dec 18)",
-  "barracks": "31 (main; others not re-read)",
+  "barracks": "31 (main). 31 -> 32: food 756.9M (739.5M on hand), iron 756.9M (489.1M), gold 304.5M (264.9M); 92d 5h base, 34d 3h 37m with buffs; gives hero EXP 87.0M, training cap 575 -> 580, power 329,100 -> 377,400",
   "hospitals": "30 (and 23)",
   "wall": 31,
   "oil_well": "26 (base 1,560 oil/hr; Lv 27 is 2d 4h)",
@@ -1427,9 +1418,9 @@
   "construction_speedups": "1d 22h 45m",
   "research_speedups": "9h 25m",
   "oil": "723.0K on hand + 46.0K",
-  "food": "735.6M + 8.7M inventory = 744.3M",
-  "iron": "485.3M + 8.7M inventory = 494.0M",
-  "gold": "262.5M + 14.1M inventory = 276.7M",
+  "food": "739.5M on hand at 18:43 (+8.7M inventory)",
+  "iron": "489.1M on hand at 18:43 (+8.7M inventory)",
+  "gold": "264.9M on hand at 18:43 (+14.1M inventory)",
   "tech_center_3": 21,
   "emergency_center": "30 (145/2,295)",
   "squad_1": 29,
@@ -1625,7 +1616,7 @@
    }
   }
  },
- "hero_power_note": "31 hero powers sum exactly to Hero Power 91,003,640, with McGregor derived (2,812,254, +30,745, in line with the uniform ~+31K every hero got from level and decor stats). Monica 151 -> 155, Elsa 150 -> 151.",
+ "hero_power_note": "31 hero powers sum exactly to Hero Power 91,003,640, with McGregor derived at 17:16 (2,812,254, +30,745, in line with the uniform ~+31K every hero got). The 18:43 follow-up read McGregor at 2,813,541. Monica 151 -> 155, Elsa 150 -> 151.",
  "decor": {
   "total_power": 9845352,
   "ur_collected": "30/39",
