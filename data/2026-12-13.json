@@ -1,0 +1,1739 @@
+{
+ "snapshot_date": "2026-12-13",
+ "source_videos": [
+  "ScreenRecording_12-13-2026 17-11-55_1.MP4 (31 heroes: power, level, march, skills, gear, tiers, Exclusive Weapons; McGregor not opened)",
+  "ScreenRecording_12-13-2026 17-16-55_1.MP4 (Drill Ground troops, Emergency Center, Hospital, Drill Ground and Tank Center timers, defense lineup with all four squads, Power Details with all sub-rows, decoration gallery)",
+  "ScreenRecording_12-13-2026 17-18-35_1.MP4 (research overview and Tank Mastery tree, queues, Wall of Honor, Squad 1 tank stat breakdowns, inventory resources/speedups/skill medals, Overlord, drone attributes/components/combat boost/chips)"
+ ],
+ "account": {
+  "hq_level": 32,
+  "vip": 12,
+  "total_power": 187534244,
+  "hero_power": 91003640,
+  "unit_power": 70771271,
+  "building_power": 10700269,
+  "drone_power": 7124465,
+  "tech_power": 6077677,
+  "overlord_power": 1856922,
+  "decor_power": 9845352,
+  "drone_level": 140,
+  "hero_exp_available": "2.9G (hero screen; next level 155 -> 156 costs 275.0M)",
+  "skill_medals_available": "77.9K",
+  "hero_power_detail": {
+   "hero_level": 52655016,
+   "decor_building_stats": 20141761,
+   "gear": 5887347,
+   "skill": 4134100,
+   "tier": 4021087,
+   "exclusive_weapon": 2796454,
+   "wall_of_honor": 1367875
+  },
+  "drone_detail": {
+   "level": 4017132,
+   "component": 2366333,
+   "skill_chip": 741000
+  },
+  "building_detail": {
+   "buildings": 7167600,
+   "survivor": 3532669
+  },
+  "troops": 43329,
+  "overlord_detail": {
+   "name": "Diddy",
+   "power": 1856922,
+   "base_level": 1,
+   "bond_rating": "Rookie Partner (Trusted Friend needs all three trainings at 150). Squad extra bonus attack 2.5K, defense 502, HP 105.2K",
+   "training": {
+    "attack": 124,
+    "defense": 124,
+    "hp": 124
+   },
+   "hero_bonus_per_hero": {
+    "hp_survival_training": 190989
+   },
+   "squad_power_effect": "In Squad 1's march: its power plus its march troops count (about 2.4M when first added 11/22).",
+   "power_detail": {
+    "training_level": 1193866,
+    "stars": 347022,
+    "bond_rating": 180194,
+    "skill": 135840
+   },
+   "promotion_level": "Fighter, level 23",
+   "next_training_gate": "All three at 124; next gate at 125. Survival Training: hero HP +190,989 -> +197,368 per level; guidebooks 396,186",
+   "skills": {
+    "Riot Shot": "13/20",
+    "Overlord's Armor": "13/15",
+    "Brutal Roar": "10/15",
+    "Furious Hunt": "6/15 (was 5)"
+   }
+  },
+  "resources": {
+   "food": "744.3M (735.6M on hand + 8.7M inventory)",
+   "iron": "494.0M (485.3M + 8.7M)",
+   "gold": "276.7M (262.5M + 14.1M)",
+   "oil": "769.0K (723.0K + 46.0K)",
+   "gems": "22,060"
+  },
+  "power_details_screenshot_total": 187534244,
+  "research_speedups": "9h 25m",
+  "power_details_note": "Power Details rows add up exactly to 187,534,244 (top bar 187,534,244; 187,392,602 at 17:11 before the second video).",
+  "speedups": {
+   "universal": "1d 13h 39m",
+   "construction": "1d 22h 45m",
+   "research": "9h 25m",
+   "training": "2d 5h 36m",
+   "healing": "5d 11h 34m"
+  }
+ },
+ "hero_columns": [
+  "name",
+  "rarity",
+  "type",
+  "role",
+  "level",
+  "stars",
+  "power",
+  "attack",
+  "hp",
+  "defense",
+  "march_size",
+  "squad"
+ ],
+ "heroes": [
+  [
+   "Murphy",
+   "UR",
+   "Tank",
+   "Defense",
+   155,
+   "5",
+   5907408,
+   "78.4K",
+   "4.9M",
+   "20.5K",
+   472,
+   1
+  ],
+  [
+   "Kimberly",
+   "UR",
+   "Tank",
+   "Attack",
+   155,
+   "5",
+   5417644,
+   "119.8K",
+   "3.2M",
+   "17.9K",
+   472,
+   1
+  ],
+  [
+   "Williams",
+   "UR",
+   "Tank",
+   "Defense",
+   155,
+   "5",
+   4552176,
+   "75.7K",
+   "4.1M",
+   "17.6K",
+   472,
+   1
+  ],
+  [
+   "Marshall",
+   "UR",
+   "Tank",
+   "Support",
+   155,
+   "5",
+   4521088,
+   "95.1K",
+   "3.3M",
+   "17.3K",
+   472,
+   1
+  ],
+  [
+   "Stetmann",
+   "UR",
+   "Tank",
+   "Attack",
+   155,
+   "5",
+   4104913,
+   "104.1K",
+   "2.9M",
+   "15.7K",
+   472,
+   1
+  ],
+  [
+   "Tesla",
+   "UR",
+   "Missile",
+   "Attack",
+   155,
+   "5",
+   3427941,
+   "87.3K",
+   "2.6M",
+   "13.6K",
+   447,
+   3
+  ],
+  [
+   "Scarlett",
+   "UR",
+   "Tank",
+   "Defense",
+   155,
+   "5",
+   3175392,
+   "66.8K",
+   "3.3M",
+   "13.9K",
+   472,
+   4
+  ],
+  [
+   "DVA",
+   "UR",
+   "Aircraft",
+   "Attack",
+   155,
+   "5",
+   3162479,
+   "85.2K",
+   "2.6M",
+   "13.4K",
+   435,
+   2
+  ],
+  [
+   "Violet",
+   "UR",
+   "Tank",
+   "Defense",
+   155,
+   "4 (Tier 2)",
+   3155334,
+   "66.6K",
+   "3.3M",
+   "13.7K",
+   472,
+   4
+  ],
+  [
+   "Mason",
+   "UR",
+   "Tank",
+   "Attack",
+   155,
+   "5",
+   3100160,
+   "82.7K",
+   "2.6M",
+   "13.2K",
+   472,
+   4
+  ],
+  [
+   "Adam",
+   "UR",
+   "Missile",
+   "Defense",
+   155,
+   "4 (Tier 1)",
+   3051878,
+   "67.5K",
+   "3.0M",
+   "13.7K",
+   447,
+   3
+  ],
+  [
+   "Swift",
+   "UR",
+   "Missile",
+   "Attack",
+   155,
+   "4",
+   2988312,
+   "82.2K",
+   "2.5M",
+   "12.8K",
+   447,
+   3
+  ],
+  [
+   "Carlie",
+   "UR",
+   "Aircraft",
+   "Defense",
+   155,
+   "3 (Tier 2)",
+   2919088,
+   "60.3K",
+   "3.1M",
+   "12.9K",
+   435,
+   2
+  ],
+  [
+   "McGregor",
+   "UR",
+   "Missile",
+   "Defense",
+   155,
+   "3",
+   2812254,
+   "59.5K",
+   "2.9M",
+   "12.4K",
+   447,
+   3
+  ],
+  [
+   "Fiona",
+   "UR",
+   "Missile",
+   "Attack",
+   155,
+   "3",
+   2754290,
+   "76.4K",
+   "2.4M",
+   "12.0K",
+   447,
+   3
+  ],
+  [
+   "Monica",
+   "SSR",
+   "Tank",
+   "Support",
+   155,
+   "5",
+   2706420,
+   "66.0K",
+   "2.4M",
+   "11.6K",
+   472,
+   2
+  ],
+  [
+   "Lucius",
+   "UR",
+   "Aircraft",
+   "Defense",
+   155,
+   "2",
+   2695408,
+   "59.9K",
+   "2.8M",
+   "12.1K",
+   435,
+   null
+  ],
+  [
+   "Schuyler",
+   "UR",
+   "Aircraft",
+   "Attack",
+   155,
+   "2 (Tier 3)",
+   2635854,
+   "73.3K",
+   "2.3M",
+   "11.9K",
+   435,
+   2
+  ],
+  [
+   "Elsa",
+   "SSR",
+   "Missile",
+   "Defense",
+   151,
+   "4 (Tier 1)",
+   2594556,
+   "57.1K",
+   "2.5M",
+   "11.2K",
+   439,
+   null
+  ],
+  [
+   "Morrison",
+   "UR",
+   "Aircraft",
+   "Attack",
+   155,
+   "1",
+   2532151,
+   "68.8K",
+   "2.3M",
+   "11.6K",
+   435,
+   4
+  ],
+  [
+   "Venom",
+   "SSR",
+   "Missile",
+   "Attack",
+   106,
+   "4",
+   2264295,
+   "57.3K",
+   "2.1M",
+   "9.8K",
+   349,
+   4
+  ],
+  [
+   "Gump",
+   "SR",
+   "Tank",
+   "Defense",
+   65,
+   "5",
+   2142636,
+   "48.6K",
+   "2.1M",
+   "9.3K",
+   292,
+   null
+  ],
+  [
+   "Farhad",
+   "SSR",
+   "Tank",
+   "Attack",
+   63,
+   "3 (Tier 3)",
+   2065863,
+   "50.2K",
+   "2.0M",
+   "9.1K",
+   288,
+   null
+  ],
+  [
+   "Cage",
+   "SSR",
+   "Aircraft",
+   "Defense",
+   65,
+   "3 (Tier 2)",
+   2058921,
+   "47.7K",
+   "2.0M",
+   "9.1K",
+   255,
+   null
+  ],
+  [
+   "Maxwell",
+   "SSR",
+   "Aircraft",
+   "Attack",
+   72,
+   "3 (Tier 4)",
+   2057361,
+   "50.2K",
+   "2.0M",
+   "9.1K",
+   269,
+   2
+  ],
+  [
+   "Loki",
+   "SR",
+   "Tank",
+   "Defense",
+   55,
+   "4 (Tier 1)",
+   2046228,
+   "49.4K",
+   "2.0M",
+   "9.0K",
+   272,
+   null
+  ],
+  [
+   "Richard",
+   "SSR",
+   "Tank",
+   "Attack",
+   55,
+   "3 (Tier 3)",
+   2045856,
+   "49.5K",
+   "2.0M",
+   "9.0K",
+   272,
+   null
+  ],
+  [
+   "Sarah",
+   "SSR",
+   "Aircraft",
+   "Support",
+   60,
+   "3 (Tier 4)",
+   2035203,
+   "48.7K",
+   "2.0M",
+   "9.0K",
+   245,
+   null
+  ],
+  [
+   "Braz",
+   "SSR",
+   "Missile",
+   "Attack",
+   60,
+   "3 (Tier 2)",
+   2029038,
+   "49.1K",
+   "2.0M",
+   "9.0K",
+   257,
+   null
+  ],
+  [
+   "Kane",
+   "SR",
+   "Missile",
+   "Attack",
+   56,
+   "4 (Tier 1)",
+   2027964,
+   "49.1K",
+   "2.0M",
+   "8.9K",
+   249,
+   null
+  ],
+  [
+   "Ambolt",
+   "SR",
+   "Aircraft",
+   "Attack",
+   51,
+   "4 (Tier 1)",
+   2015529,
+   "48.5K",
+   "2.0M",
+   "8.9K",
+   227,
+   null
+  ]
+ ],
+ "skills_columns": [
+  "name",
+  "skill1",
+  "skill2",
+  "skill3",
+  "skill4",
+  "skill1_name",
+  "skill1_max"
+ ],
+ "skills": [
+  [
+   "Kimberly",
+   32,
+   35,
+   35,
+   "MAX",
+   "Energy Assault II",
+   36
+  ],
+  [
+   "Murphy",
+   34,
+   36,
+   27,
+   "MAX",
+   "Cannon Fire II",
+   36
+  ],
+  [
+   "Williams",
+   26,
+   "MAX",
+   29,
+   "MAX",
+   "Blast Shell",
+   30
+  ],
+  [
+   "Stetmann",
+   "MAX",
+   26,
+   29,
+   "MAX",
+   "Orb Lightning",
+   30
+  ],
+  [
+   "Marshall",
+   30,
+   31,
+   26,
+   "MAX",
+   "Command: Focus Fire",
+   32
+  ],
+  [
+   "Tesla",
+   11,
+   15,
+   13,
+   "MAX",
+   "Lightning Chain II",
+   30
+  ],
+  [
+   "DVA",
+   17,
+   17,
+   17,
+   "MAX",
+   "Vortex Missile",
+   30
+  ],
+  [
+   "Violet",
+   1,
+   10,
+   5,
+   "MAX",
+   "Frost Spray",
+   20
+  ],
+  [
+   "Mason",
+   21,
+   23,
+   26,
+   "MAX",
+   "Rampage Shot",
+   30
+  ],
+  [
+   "Adam",
+   5,
+   10,
+   10,
+   "MAX",
+   "MK43 Vehicle-Mounted MG",
+   20
+  ],
+  [
+   "Swift",
+   5,
+   10,
+   10,
+   "MAX",
+   "Targeted Strike",
+   20
+  ],
+  [
+   "Carlie",
+   5,
+   5,
+   5,
+   "Locked",
+   "Dual-string Rocket",
+   10
+  ],
+  [
+   "McGregor",
+   1,
+   1,
+   1,
+   "Locked",
+   "Forward Rush",
+   10
+  ],
+  [
+   "Fiona",
+   1,
+   1,
+   1,
+   "Locked",
+   "Double Trajectory",
+   10
+  ],
+  [
+   "Lucius",
+   1,
+   1,
+   1,
+   "Locked",
+   "Lightning Triple Strike",
+   1
+  ],
+  [
+   "Schuyler",
+   1,
+   1,
+   1,
+   "Locked",
+   "Power Barrage",
+   5
+  ],
+  [
+   "Morrison",
+   1,
+   1,
+   1,
+   "Locked",
+   "Full-Auto Machine Gun",
+   1
+  ],
+  [
+   "Scarlett",
+   1,
+   1,
+   1,
+   "MAX",
+   "not recorded (UR kit)",
+   null
+  ],
+  [
+   "Monica",
+   12,
+   12,
+   15,
+   "MAX",
+   "Dual Fire Cannon",
+   30
+  ],
+  [
+   "Elsa",
+   10,
+   15,
+   11,
+   "MAX",
+   "Icicle Strike",
+   20
+  ],
+  [
+   "Venom",
+   5,
+   5,
+   5,
+   "MAX",
+   "Energy Bullet",
+   20
+  ],
+  [
+   "Maxwell",
+   1,
+   1,
+   1,
+   "Locked",
+   "Missile Strike",
+   10
+  ],
+  [
+   "Farhad",
+   1,
+   1,
+   1,
+   "Locked",
+   "Missile Strike",
+   10
+  ],
+  [
+   "Cage",
+   1,
+   1,
+   1,
+   "Locked",
+   "Energy Bullet",
+   10
+  ],
+  [
+   "Richard",
+   1,
+   1,
+   1,
+   "Locked",
+   "Howitzer",
+   10
+  ],
+  [
+   "Sarah",
+   1,
+   1,
+   1,
+   "Locked",
+   "Gunfire Negotiation",
+   10
+  ],
+  [
+   "Braz",
+   1,
+   1,
+   1,
+   "Locked",
+   "Rocket Spread",
+   10
+  ],
+  [
+   "Gump",
+   5,
+   "MAX",
+   5,
+   "-",
+   "Flame Burst",
+   30
+  ],
+  [
+   "Loki",
+   1,
+   1,
+   "MAX",
+   "-",
+   "Shotgun",
+   20
+  ],
+  [
+   "Ambolt",
+   1,
+   1,
+   "MAX",
+   "-",
+   "Missile Strikes",
+   20
+  ],
+  [
+   "Kane",
+   1,
+   1,
+   "Locked",
+   "-",
+   "Blasting Grenade",
+   10
+  ]
+ ],
+ "gear_columns": [
+  "name",
+  "cannon",
+  "armor",
+  "data_chip",
+  "radar",
+  "notes"
+ ],
+ "gear": [
+  [
+   "Kimberly",
+   "40 (MR, 5*)",
+   "40",
+   "40 (MR, 5*)",
+   "40",
+   "Cannon and chip are MR (M6-A)"
+  ],
+  [
+   "Murphy",
+   "40",
+   "40 (MR, 5*)",
+   "40",
+   "40 (MR, 5*)",
+   "Armor and radar MR"
+  ],
+  [
+   "Williams",
+   "40",
+   "40 (2*)",
+   "40",
+   "40 (MR, 5*)",
+   "Radar promoted to M6-A Aegis (MR, 5*) this week; armor still 2*"
+  ],
+  [
+   "Stetmann",
+   "40 (2*)",
+   "40",
+   "40 (2*)",
+   "40",
+   "Chip 1* -> 2*"
+  ],
+  [
+   "Marshall",
+   "40 (1*)",
+   "40 (1*)",
+   "40 (1*)",
+   "40 (3*)",
+   "Radar 2* -> 3* this week; cannon, armor, chip 1*"
+  ],
+  [
+   "Tesla",
+   "10",
+   "0",
+   "10",
+   "0",
+   ""
+  ],
+  [
+   "DVA",
+   "10",
+   "4",
+   "10",
+   "0",
+   ""
+  ],
+  [
+   "Violet",
+   "10 (purple)",
+   "3 (purple)",
+   "3 (purple)",
+   "10 (purple)",
+   ""
+  ],
+  [
+   "Mason",
+   "empty",
+   "empty",
+   "empty",
+   "empty",
+   "Gear removed since 11/22"
+  ],
+  [
+   "Adam",
+   "0 (purple)",
+   "10",
+   "0 (purple)",
+   "10",
+   ""
+  ],
+  [
+   "Swift",
+   "10",
+   "1 (purple)",
+   "10",
+   "0 (purple)",
+   ""
+  ],
+  [
+   "Carlie",
+   "0 (purple)",
+   "10",
+   "0 (purple)",
+   "0",
+   ""
+  ],
+  [
+   "McGregor",
+   "0 (purple)",
+   "0",
+   "0 (purple)",
+   "0",
+   ""
+  ],
+  [
+   "Fiona",
+   "10",
+   "11 (purple)",
+   "10",
+   "0 (purple)",
+   ""
+  ],
+  [
+   "Lucius",
+   "empty",
+   "empty",
+   "empty",
+   "empty",
+   "Gear removed since 11/8"
+  ],
+  [
+   "Schuyler",
+   "0",
+   "0 (purple)",
+   "0 (purple)",
+   "0 (purple)",
+   ""
+  ],
+  [
+   "Morrison",
+   "0 (purple)",
+   "0 (blue)",
+   "0 (blue)",
+   "0 (blue)",
+   ""
+  ],
+  [
+   "Monica",
+   "13 (purple)",
+   "0 (purple)",
+   "29 (purple)",
+   "0 (purple)",
+   ""
+  ],
+  [
+   "Scarlett",
+   "empty",
+   "empty",
+   "empty",
+   "empty",
+   "Gear removed since 11/22"
+  ],
+  [
+   "Others (SSR/SR)",
+   "-",
+   "-",
+   "-",
+   "-",
+   "No gear equipped"
+  ]
+ ],
+ "exclusive_weapons_columns": [
+  "name",
+  "ew_level",
+  "hp_bonus",
+  "attack_bonus",
+  "defense_bonus",
+  "dmg_resist",
+  "notes"
+ ],
+ "exclusive_weapons": [
+  [
+   "Kimberly",
+   20,
+   223718,
+   6795,
+   2065,
+   "4.00%",
+   "Lv 20. Lv 21 READY: 125 universal (136 on hand) + 25/25 own shards; HP +17.2K, attack +523, skill cap 37"
+  ],
+  [
+   "Murphy",
+   20,
+   515287,
+   3722,
+   2401,
+   "4.00%",
+   "Lv 20. Next: 136/150 universal (14 short)"
+  ],
+  [
+   "Tesla",
+   2,
+   33551,
+   1066,
+   316,
+   "2.00%",
+   "Lv 2. Next: 20 universal (shares the 136 pool)"
+  ],
+  [
+   "Swift",
+   "Locked",
+   null,
+   null,
+   null,
+   null,
+   "Requires Swift at 5 stars"
+  ],
+  [
+   "DVA",
+   "Not activated",
+   null,
+   null,
+   null,
+   null,
+   "0/50 shards to activate (+31,527 HP, +810 atk, +269 def, 2%)"
+  ],
+  [
+   "Carlie",
+   "Locked",
+   null,
+   null,
+   null,
+   null,
+   "Requires Carlie at Tier 5 stars"
+  ],
+  [
+   "Adam",
+   "No EW tab",
+   null,
+   null,
+   null,
+   null,
+   "Tabs show Attributes, Skills, Tier only"
+  ],
+  [
+   "Marshall",
+   8,
+   92939,
+   2046,
+   740,
+   "2.50%",
+   "Lv 8. Lv 9 READY: 40 per level, 136 universal on hand; next level HP +10.3K, attack +228, skill cap 32 -> 33"
+  ]
+ ],
+ "squads_columns": [
+  "squad",
+  "power",
+  "hero1",
+  "hero2",
+  "hero3",
+  "hero4",
+  "hero5",
+  "type_mix"
+ ],
+ "squads": [
+  [
+   1,
+   "37.16M",
+   "Murphy",
+   "Williams",
+   "Kimberly",
+   "Stetmann",
+   "Marshall",
+   "5 Tank + Overlord"
+  ],
+  [
+   2,
+   "21.83M",
+   "DVA",
+   "Monica",
+   "Maxwell",
+   "Schuyler",
+   "Carlie",
+   "4 Aircraft + 1 Tank"
+  ],
+  [
+   3,
+   "23.79M",
+   "Tesla",
+   "Adam",
+   "McGregor",
+   "Fiona",
+   "Swift",
+   "5 Missile"
+  ],
+  [
+   4,
+   "22.86M",
+   "Violet",
+   "Mason",
+   "Scarlett",
+   "Morrison",
+   "Venom",
+   "3 Tank + 1 Aircraft + 1 Missile"
+  ]
+ ],
+ "troops_columns": [
+  "level",
+  "count_in_base",
+  "power_per_unit",
+  "unit_hp",
+  "unit_attack",
+  "unit_defense",
+  "load",
+  "morale"
+ ],
+ "troops": [
+  [
+   "Lv10",
+   42316,
+   1647,
+   5253.44,
+   42.64,
+   8.46,
+   2200,
+   750
+  ],
+  [
+   "Lv9",
+   0,
+   1352,
+   4581.13,
+   37.15,
+   7.4,
+   2000,
+   625
+  ],
+  [
+   "Lv8",
+   1013,
+   1063,
+   3920.79,
+   31.82,
+   6.35,
+   1800,
+   531.25
+  ],
+  [
+   "Lv7",
+   0,
+   779,
+   3270.92,
+   26.63,
+   5.29,
+   1600,
+   462.5
+  ]
+ ],
+ "troop_summary": {
+  "unit_count": 43329,
+  "capacity": 43693,
+  "empty_capacity": 364,
+  "drill_ground_level": "30 (upgrading to 31: 4d 20h left at 17:16 on 12/13)",
+  "training_in_progress": "not recorded",
+  "hospital_wounded": "not recorded",
+  "emergency_center": "Lv 30: 145/2,295 critically wounded (claimable)",
+  "max_trainable_level": 10,
+  "units_outside": 0
+ },
+ "research": {
+  "development": "92%",
+  "economy": "64%",
+  "hero": "52%",
+  "units": "91%",
+  "squad1": "Max",
+  "squad2": "9%",
+  "squad4": "4%",
+  "alliance_duel": "Max",
+  "intercity_truck": "9%",
+  "special_forces": "87%",
+  "siege_to_seize": "41%",
+  "defense_fortifications": "1%",
+  "tank_mastery": "16%",
+  "missile_mastery": "0%",
+  "aircraft_mastery": "0%",
+  "age_of_oil": "50%",
+  "squad3": "Locked (needs Tech Center Lv20 and Squad 2 tech at 25%)",
+  "queue_1": "Tank Synergy - HP I 5/10, 2d 7h 5m left",
+  "queue_2": "Tank Synergy - Attack I 5/10, 1d 21h 49m left",
+  "age_of_oil_path": "Base Expansion MAX (HQ cap 35), Oil Output I-III MAX, More Oil Wells MAX, Parts Workshop MAX, 3rd Tech Center MAX. Open: Food Output V 2/10 (+5%, next 2d 9h), Iron Output 1/10 (+2.5%, next 1d 20h), Coin Output V 1/10 (next 1d 16h), Fast Builder V 6/10, Research Enhancement V 8/10, Training Cost I 2/10, Healing Cost II 1/10, Emergency Capacity I 2/10, Infirmary Expansion V 1/10, Rapid Field Dressing V 3/10",
+  "queue_3": "IDLE at 17:18 on 12/13",
+  "hero_tree": "Not re-read on 12/13 (hero tech 51% -> 52%). 12/6: Armor Hardening II 2/5, Track Fortification II 2/5; Kendall ticked both queue steps.",
+  "tank_mastery_tree": "Tank Synergy HP I 5/10 and Attack I 5/10 researching, Defense I 5/10; Tank Synergy - Damage I 2/5 (0.40% -> 0.60%; needs the three at 6; 23d base, 8d 3h with buffs); Tank - March Size I 2/5; next row 2/10, 3/10, 3/10. Tank damage boost on Squad 1 tanks 20.25% -> 23.50%.",
+  "siege_to_seize_tree": "Final Stand II 4/10 (researching), Fierce Assault II 4/10, Vigilant Formation II 3/10; Drill Ground Expansion 0/10 needs all three at 6 (11/22)"
+ },
+ "wall_of_honor": [
+  [
+   "Gump",
+   107
+  ],
+  [
+   "Mason",
+   100
+  ],
+  [
+   "Kimberly",
+   74
+  ],
+  [
+   "Marshall",
+   56
+  ],
+  [
+   "Murphy",
+   53
+  ],
+  [
+   "Williams",
+   52
+  ],
+  [
+   "Stetmann",
+   50
+  ],
+  [
+   "Monica",
+   21
+  ],
+  [
+   "Tesla",
+   10
+  ],
+  [
+   "DVA",
+   5
+  ],
+  [
+   "Scarlett",
+   4
+  ]
+ ],
+ "missing": [
+  [
+   "McGregor",
+   "Hero screen not opened; power derived from Hero Power minus the other 30",
+   "Low"
+  ],
+  [
+   "Hero tree",
+   "Armor Hardening II / Track Fortification II progress not re-read",
+   "Medium"
+  ],
+  [
+   "HQ",
+   "HQ 32 building screen not opened (HQ badge reads 32)",
+   "Low"
+  ],
+  [
+   "Skill chips",
+   "Chip levels not readable (skill chip power +12,500)",
+   "Low"
+  ],
+  [
+   "Survivors/buildings",
+   "Barracks, Tech Centers 2-3, Wall not re-read",
+   "Low"
+  ]
+ ],
+ "tank_details_columns": [
+  "name",
+  "total_attack",
+  "total_hp",
+  "total_defense",
+  "tank_attack_boost",
+  "tank_hp_boost",
+  "tank_defense_boost",
+  "crit_rate",
+  "tank_damage_boost",
+  "physical_resist",
+  "energy_resist",
+  "reduce_crit_taken",
+  "dmg_vs_countered",
+  "gear_attack_pct",
+  "gear_hp_pct",
+  "season_bonus"
+ ],
+ "tank_details": [
+  [
+   "Kimberly",
+   119800,
+   3206053,
+   17901,
+   "84.75%",
+   null,
+   null,
+   "41.15%",
+   "23.50%",
+   "44.00%",
+   "44.00%",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Murphy",
+   78447,
+   4941296,
+   20503,
+   null,
+   "76.50%",
+   "80.25%",
+   null,
+   "23.50%",
+   "54.40%",
+   "54.40%",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Marshall",
+   95123,
+   3364855,
+   17389,
+   null,
+   "69.25%",
+   null,
+   null,
+   "23.50%",
+   "33.90%",
+   "43.90%",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Williams",
+   75725,
+   4173450,
+   17683,
+   "71.75%",
+   "72.00%",
+   null,
+   "23.15%",
+   "23.50%",
+   "40.80%",
+   "50.80%",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Stetmann",
+   104100,
+   2936645,
+   15700,
+   "76.75%",
+   "65.00%",
+   "68.75%",
+   null,
+   "23.50%",
+   "34.40%",
+   "34.40%",
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "events": [
+  [
+   "Season",
+   "Season 3 ended 12/6; new season land not open yet ('The land is not available yet. Stay tuned!')"
+  ],
+  [
+   "Season Boost",
+   "not re-read"
+  ]
+ ],
+ "buildings": {
+  "headquarters": "32 (done by 12/13; HQ badge 32)",
+  "tech_center_1": 31,
+  "tech_center_2": "20-21",
+  "tank_center": "31 (upgrading to 32: 19d 15h 51m left at 17:16 on 12/13, about Jan 2)",
+  "drill_ground": "30 (upgrading to 31: 4d 20h left, about Dec 18)",
+  "barracks": "31 (main; others not re-read)",
+  "hospitals": "30 (and 23)",
+  "wall": 31,
+  "oil_well": "26 (base 1,560 oil/hr; Lv 27 is 2d 4h)",
+  "alliance_center": "not in list; Alliance Support Hub 23",
+  "builders": "3 (Tank Center, Drill Ground busy)",
+  "construction_speedups": "1d 22h 45m",
+  "research_speedups": "9h 25m",
+  "oil": "723.0K on hand + 46.0K",
+  "food": "735.6M + 8.7M inventory = 744.3M",
+  "iron": "485.3M + 8.7M inventory = 494.0M",
+  "gold": "262.5M + 14.1M inventory = 276.7M",
+  "tech_center_3": 21,
+  "emergency_center": "30 (145/2,295)",
+  "squad_1": 29,
+  "squad_2": 20,
+  "squad_3": 22,
+  "squad_4": 16,
+  "note": "12/13: HQ 32 done; Tank Center 31 -> 32 and Drill Ground 30 -> 31 upgrading; 1st Tech Center 31, Hospital 30 seen.",
+  "universal_speedups": "1d 13h 39m",
+  "training_speedups": "2d 5h 36m",
+  "healing_speedups": "5d 11h 34m",
+  "farmland": "21 (99,910 food/hr, 4 Farmer survivors)",
+  "iron_mine": "21 (108,583 iron/hr, 4 Miners); Lv 22 costs 3.9M iron + 12.1M food, 10h 19m",
+  "gold_mine": "21 (56,246 gold/hr, 4 Gold Miners)",
+  "smelter": 23,
+  "training_base": 23,
+  "material_workshop": 20
+ },
+ "hq31_in_game": {
+  "requires": [
+   "Lv.1 Base Expansion (Age of Oil research)",
+   "Lv.30 any Tech Center",
+   "Lv.30 Barracks",
+   "Lv.30 Tank/Missile/Aircraft Center"
+  ],
+  "cost": {
+   "iron": "1.4G",
+   "food": "1.4G",
+   "gold": "459.8M",
+   "oil": "1.2M"
+  },
+  "time": "111d 18h base, 47d 1h with current buffs",
+  "gives": "Hero EXP 210.0M; hero level cap 150 -> 155",
+  "status": "Done: HQ 31 completed 11/19."
+ },
+ "age_of_oil_path": [
+  "All HQ path nodes done: Base Expansion activated (HQ cap 35)",
+  "Output nodes open: Food Output V 2/10, Iron Output 1/10, Coin Output V 1/10"
+ ],
+ "wall_of_honor_notes": {
+  "milestones": "Kimberly 59 -> 74, Stetmann 37 -> 50 (milestone: +0.5% tank defense), Scarlett 2 -> 4, Tesla 9 -> 10. Murphy 53, Williams 52, Marshall 56, Mason 100, Gump 107, Monica 21, DVA 5 unchanged.",
+  "per_hero": "Honor Bonus HP for every hero 88.2K (was 82.0K).",
+  "shards": "UR universal 97 (was 59). Next costs: Murphy 9, Stetmann 8, Tesla 7, DVA 6."
+ },
+ "power_change_note": "Total power 167.46M -> 187.53M (+20.08M): unit power 51.71M -> 70.77M (troops 32.2K -> 43.3K). Hero power 89.82M -> 91.00M (+1.18M): level +556K, decor & building stats +409K, WoH +96K, gear +74K, tier +40K, skill +6K, EW 0. Drone 7.06M -> 7.12M, tech 5.98M -> 6.08M, buildings 11.28M -> 10.70M (Season 3 buildings removed 12/6, -708K; +124K since), Overlord 1.60M -> 1.86M. Squad 1 36.59M -> 37.16M (+564K): tanks 24.21M -> 24.50M (+298K), Overlord +254K, troop share +12.5K.",
+ "troop_notes": "12/13 Drill Ground: 43,329 of 43,693 (shown 42.3K Lv10 and 1,013 of a lower level). Unit power 70,771,271 fits exactly 42,316 Lv10 + 1,013 Lv8 (0 Lv9). Emergency Center 145/2,295. Capacity fell 44,014 -> 43,693 (season buildings removed?). Unit power 51.71M -> 70.77M.",
+ "drone": {
+  "level": 140,
+  "power": 7124465,
+  "critical_upgrade": "Stage 1/5 (was 0/5)",
+  "upgrade_cost": "48.0K parts (6.89M on hand) + 800 of a second item (91 on hand)",
+  "hero_overlord_bonus": {
+   "hp": 641642,
+   "attack": 11912
+  },
+  "hero_boost_in_hero_details": {
+   "attack": 25504,
+   "hp": 1217747,
+   "defense": 5427
+  },
+  "components": [
+   [
+    "Turbo Engine",
+    8,
+    "97%",
+    "Boost Hero HP +8%"
+   ],
+   [
+    "External Armor",
+    8,
+    "87%",
+    "Boost Hero Defense +8%"
+   ],
+   [
+    "Airborne Missile",
+    8,
+    "41%",
+    "Hero & Overlord ATK +11,912, skill damage +5.5%, hero attack +6%"
+   ],
+   [
+    "Thermal Imager",
+    8,
+    "26%",
+    "Drone defense +3,508, crit rate 1.15%"
+   ],
+   [
+    "Fuel Cell",
+    8,
+    "28%",
+    "Drone attack, crit damage"
+   ],
+   [
+    "Radar",
+    8,
+    "98%",
+    "Drone HP +1,002,502, reduce crit taken 1.6%"
+   ]
+  ],
+  "component_level_cost": "4,374 research points per level",
+  "combat_boost": "Stage II Lv 289 (was 284), 23,700/85,600; breakthrough at 300",
+  "skill_chips": "Tank set on Squad 1 (chip screen squad power 31.48M): Lethal Firestorm 124,400 (was 111,900), Memory Ultra Fission 124,400, Absolute Quantum Field 111,900, Gravitational Resonance Armor 74,500",
+  "attributes": {
+   "hp": 420798,
+   "attack": 10019,
+   "defense": 2003
+  },
+  "note": "Kendall 11/22: the drone counts for Squad 1. Level 135 -> 140 this week.",
+  "note_12_13": "Chip screen squad power 37.15M; chip levels not read (skill chip power 728,500 -> 741,000)."
+ },
+ "tank_stat_sources": {
+  "all_heroes": {
+   "building": {
+    "attack": 11921,
+    "hp": 322074
+   },
+   "drone": {
+    "attack": 25504,
+    "hp": 1217747,
+    "defense": 5427
+   },
+   "overlord_training": {
+    "attack": 6491,
+    "hp": 280463,
+    "defense": 1337
+   },
+   "honor": {
+    "hp": 78700
+   }
+  },
+  "Murphy": {
+   "attack": {
+    "level": 18447,
+    "gear": 5737,
+    "tier": 4808,
+    "exclusive_weapon": 3722
+   },
+   "hp": {
+    "level": 1328132,
+    "gear": 771036,
+    "tier": 346196,
+    "exclusive_weapon": 515287
+   }
+  },
+  "Kimberly": {
+   "attack": {
+    "level": 36591,
+    "gear": 20916,
+    "tier": 9539,
+    "exclusive_weapon": 6795
+   },
+   "hp": {
+    "level": 527057,
+    "gear": 343003,
+    "tier": 137385,
+    "exclusive_weapon": 223718
+   }
+  },
+  "Marshall": {
+   "attack": {
+    "level": 29959,
+    "gear": 9371,
+    "tier": 7810,
+    "exclusive_weapon": 1364
+   },
+   "hp": {
+    "level": 653361,
+    "gear": 403344,
+    "tier": 170308,
+    "exclusive_weapon": 61959
+   }
+  },
+  "Williams": {
+   "attack": {
+    "level": 18424,
+    "gear": 6769,
+    "tier": 4803
+   },
+   "hp": {
+    "level": 1286664,
+    "gear": 440536,
+    "tier": 335387
+   }
+  },
+  "Stetmann": {
+   "attack": {
+    "level": 36895,
+    "gear": 11580,
+    "tier": 9618
+   },
+   "hp": {
+    "level": 498460,
+    "gear": 307109,
+    "tier": 129931
+   }
+  }
+ },
+ "hero_power_note": "31 hero powers sum exactly to Hero Power 91,003,640, with McGregor derived (2,812,254, +30,745, in line with the uniform ~+31K every hero got from level and decor stats). Monica 151 -> 155, Elsa 150 -> 151.",
+ "decor": {
+  "total_power": 9845352,
+  "ur_collected": "30/39",
+  "ssr_collected": "9/19",
+  "sr_collected": "4/4",
+  "bonus": {
+   "atk": 10554,
+   "hp": 263048,
+   "march_size": 4,
+   "construction_speed": "10%",
+   "monster_damage": "1.5%",
+   "secret_mobile_squad_dispatch": 3,
+   "mystery_supply_boxes": 10,
+   "def": 1243
+  },
+  "ur_levels": {
+   "Gold Tank": 4,
+   "Golden Missile Vehicle": 3,
+   "Gold Bomber": 4,
+   "Bell Tower": 4,
+   "Eiffelle Tower": 3,
+   "Ferris Wheel": 4,
+   "Neon Sign": 4,
+   "Pumpkin Panic": 1,
+   "Christmas Tree": 1,
+   "Win in 2024": 2,
+   "Year of the Dragon": 1,
+   "Torch Relay": 2,
+   "Joyful Bunny": 2,
+   "Golden Mobile Squad": 5,
+   "Warrior's Monument": 3,
+   "Turkey Swashbuckler": 2,
+   "Rock the End": 2,
+   "Cheese Manor": 2,
+   "Rosy Cabriolet": 1,
+   "Jack-o-Carriage": 1,
+   "Military Monument": 4,
+   "Eternal Pyramid": 2,
+   "Golden Marshal Statue": 1,
+   "Tower of Victory": 2,
+   "God of Judgment": 2,
+   "Throne of Blood": 2,
+   "Fabulous Phonograph": 2,
+   "Lovely Bears": 2,
+   "Libertas": 2,
+   "Cornucopia": 2
+  },
+  "not_owned_ur": [
+   "Libertas",
+   "Happy Turkey",
+   "Cornucopia",
+   "Win in 2026",
+   "Easter Egg-sassin"
+  ],
+  "next_levels": {
+   "Lovely Bears": "2 -> 3: HP +20,000 -> +33,000, skill damage +1%, 0/6",
+   "Ferris Wheel": "4 -> 5: 0/54, ATK +833, DEF +83 now",
+   "Fabulous Phonograph": "2 -> 3: ATK +600 -> +1,000, skill damage 1%, 0/6",
+   "Eternal Pyramid": "2 -> 3: construction speed +10% -> +15% (Season Boost), 0/6 copies",
+   "Golden Missile Vehicle": "3 -> 4: 11/18, ATK +937 now",
+   "Bell Tower": "4 -> 5: HP +26,416, ATK +628 now",
+   "Gold Tank": "4 -> 5: 1/54, HP +52,833 now",
+   "Cheese Manor": "2 -> 3: HP +20,000 -> +33,000, crit damage 1.5%, 0/6",
+   "Turkey Swashbuckler": "2 -> 3: ATK +600 -> +1,000, skill damage 1%, 0/6",
+   "Tower of Victory": "2 -> 3: ATK +600 -> +1,000, crit damage 1.5%, 0/6",
+   "Throne of Blood": "2 -> 3: HP +10,000 -> +20,000, ATK +238 -> +376, DEF +47 -> +95, 0/6",
+   "It's Legend (SSR)": "5 -> 6: 36/162, HP +17,066 now",
+   "Silver Rocket (SSR)": "5 -> 6: 34/162",
+   "Silver Jet (SSR)": "5 -> 6: 16/162",
+   "Gold Bomber": "4 -> 5: 0/54, DEF +250 now",
+   "Eiffelle Tower": "3 -> 4: 7/18, HP +24,250 now",
+   "Neon Sign": "3 -> 4: 11/18, HP +7,312, ATK +173, DEF +139 now (each copy adds a little)",
+   "Military Monument": "4 -> 5: 14/54",
+   "Libertas": "2 -> 3: HP +10,000, ATK +238, DEF +47 now, 0/6",
+   "Cornucopia": "2 -> 3: ATK +600 -> +1,000, skill damage 1%, 0/6"
+  },
+  "chests_used": "12/13: Neon Sign 3 -> 4 (decor power +128K). Earlier: Libertas and Cornucopia new (Lv 2).",
+  "not_owned_ur_seen_11_16": [
+   "Happy Turkey",
+   "Win in 2025",
+   "Melody of Love"
+  ],
+  "progress_note": "Golden Missile Vehicle 12/18 to Lv 4, Neon Sign 17/18, Military Monument 17/54, God of Judgment Lv 2 (2/6). Universal Decor Component 47."
+ },
+ "squad_note": "Squad 1 = tanks 24,503,229 + Overlord 1,856,922 + troops 10,795,701 (exact squads in squads_exact).",
+ "hq32_in_game": {
+  "requires": [
+   "Lv.31 any Tech Center",
+   "Lv.31 Barracks",
+   "Lv.31 any Tank, Missile Vehicle or Aircraft Center",
+   "Lv.31 Wall",
+   "Lv.1 Base Expansion (done)"
+  ],
+  "cost": {
+   "food": "1.4G",
+   "iron": "1.4G",
+   "gold": "487.2M",
+   "oil": "2.0M"
+  },
+  "time": "122d 22h 36m base, 49d 4h 14m with current buffs",
+  "gives": "Hero level cap 155 -> 160, hero EXP 230M, hero HP +16,000 -> +17,000, attack +761.9 -> +809.5; power 452,000 -> 517,900",
+  "status": "Done by 12/13 (HQ badge 32, earlier than the ~Dec 25-29 estimate). Hero level cap now 160; heroes still at 155."
+ },
+ "squads_exact": {
+  "1": 37155852,
+  "2": 21832835,
+  "3": 23785510,
+  "4": 22856852,
+  "note": "Defense lineup 17:16 on 12/13. In-base units 43,329. Wall 10,000/10,000. Chip screen squad power 37.15M."
+ }
+}

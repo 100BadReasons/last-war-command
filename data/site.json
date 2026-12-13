@@ -1,9 +1,9 @@
 {
  "title": "Last War Command",
- "commander": "HQ 31 · VIP 12 · Tank main",
+ "commander": "HQ 32 · VIP 12 · Tank main",
  "goal": {
   "name": "Squad 1 to 40M",
-  "rule": "HQ upgrades allowed: HQ 31 reached Nov 19, HQ 32 upgrading since early December",
+  "rule": "HQ upgrades allowed: HQ 31 reached Nov 19, HQ 32 done by Dec 13",
   "set": "2026-10-13",
   "baseline": 29560000,
   "target": 40000000,
@@ -28,7 +28,7 @@
   "rebaselined": "2026-10-18",
   "hq_target": {
    "level": 32,
-   "by": "Upgrading: about Dec 29 without speedups, Dec 21-25 with them (Season 4 about Dec 31)"
+   "by": "Done by Dec 13, ahead of Season 4. Next: HQ 33 (Tank Center 32 lands about Jan 2)"
   }
  },
  "plan": [
@@ -36,120 +36,128 @@
    "phase": 1,
    "name": "Ready now",
    "window": "Now",
-   "estimate": "Overlord and fight value; small squad power",
+   "estimate": "Hero levels, weapons and research: about +0.3M to +0.5M Squad 1",
    "steps": [
     {
-     "type": "research",
-     "id": "p1-research-queues",
+     "type": "hero",
+     "id": "p1-tank-levels-160",
      "status": "todo",
-     "title": "Research: refill each queue with tank nodes as it frees up",
-     "cost": "Research speedups (4d 0h on hand, about 2d a week from stores)",
-     "detail": "All three queues are on Output IV this week. Armor Hardening II and Track Fortification II are still 2/5: the hero-tree tank nodes are not done, and they're the cheapest tank research in the game (0.6 and 1.0 days per +1% on 10/13). Don't cancel a running Output IV level; switch each queue as it finishes. Research speedups go here, on Wednesday (Alliance Duel research day). Universals stay on HQ.",
+     "title": "Level the five tanks 155 → 160",
+     "hero": "Kimberly",
+     "cost": "2.9G hero EXP on hand; 155 → 156 costs 275.0M each",
+     "detail": "HQ 32 raised the level cap to 160 and nobody has used it yet. Levels 150 → 155 added about 23K Squad 1 power per tank per level (march +2 and hero stats), so 10 tank levels is about +0.2M to +0.3M. Do the tanks only; other heroes don't count for Squad 1.",
      "subs": [
       {
-       "id": "rq-q2-armor-hardening",
-       "title": "Queue 2 (Food Output IV, free about 4:40 AM Dec 7): Armor Hardening II 2 → 5 (tank hero defense +2% a level)",
-       "cost": "About 1.2 days a level"
+       "id": "lv160-round-1",
+       "title": "All five tanks 155 → 156 (about 1.4G EXP)",
+       "cost": "5 × 275M"
       },
       {
-       "id": "rq-q1-research-enhancement",
-       "title": "Queue 1 (Coin Output IV, free about 11:20 PM Dec 7): Research Enhancement V 8 → 10, so every research after it runs faster",
-       "cost": "Age of Oil"
+       "id": "lv160-round-2",
+       "title": "All five tanks 156 → 157 with the rest",
+       "cost": "Rest of the 2.9G"
       },
       {
-       "id": "rq-q3-track-fortification",
-       "title": "Queue 3 (Iron Output IV, free about Dec 11): Track Fortification II 2 → 5 (tank hero HP +2% a level)",
-       "cost": "About 2 days a level"
+       "id": "lv160-rest",
+       "title": "157 → 160 as EXP comes in (events, Hero EXP chests)",
+       "cost": "Hero EXP"
+      }
+     ]
+    },
+    {
+     "type": "research",
+     "id": "p1-queue-3-idle",
+     "status": "todo",
+     "title": "Start research queue 3 (idle at 17:18)",
+     "cost": "Research (9h 25m research speedups on hand)",
+     "detail": "Queues 1 and 2 run Tank Synergy HP I and Attack I (5/10). For queue 3: if Armor Hardening II or Track Fortification II in the hero tree isn't 5/5 yet, finish it first (cheapest tank % in the game). Otherwise Tank Synergy – Defense I 5 → 6: all three Synergy nodes at 6 unlock Damage I level 3, which unlocks Tank – March Size I level 3, +2 march on every tank (about +40K Squad 1 a level)."
+    },
+    {
+     "type": "weapon",
+     "id": "p1-ew-universal-136",
+     "status": "todo",
+     "title": "Spend the 136 universal weapon shards",
+     "hero": "Marshall",
+     "cost": "136 universal EW shards",
+     "detail": "The universal pool jumped 38 → 136. Marshall costs 40 a level and each level raises his skill cap; Kimberly's 21 is ready too (125 universal + 25 of her own, HP +17.2K, attack +523, skill cap 37). Free: Marshall 8 → 11 (120 shards). Paid: Kimberly 21 next if you buy shards.",
+     "subs": [
+      {
+       "id": "ew-marshall-9-11",
+       "title": "Marshall 8 → 11 (40 each; next level HP +10.3K, attack +228, skill cap 33)",
+       "hero": "Marshall",
+       "cost": "120 universal"
       },
       {
-       "id": "rq-then-all-hero",
-       "title": "After those: the all-hero nodes in Phase 3, not more Output levels",
-       "cost": "See Phase 3"
+       "id": "ew-kimberly-21",
+       "title": "Or Kimberly 20 → 21 now (125 universal + 25 own)",
+       "hero": "Kimberly",
+       "cost": "125 universal + 25 own"
+      }
+     ]
+    },
+    {
+     "type": "skill",
+     "id": "p1-skill-medals-78k",
+     "status": "todo",
+     "title": "Spend 77.9K skill medals on Marshall",
+     "hero": "Marshall",
+     "cost": "72,000 of 77,914 medals",
+     "detail": "Medals went 33.1K → 77.9K. Marshall's squad skills are the best use: Command Strategy 31 → 32 (squad attack, max), Focus Fire 30 → 31, Rapid Start 26 → 27. Each skill level is about 5K power.",
+     "subs": [
+      {
+       "id": "sk-marshall-command-32",
+       "title": "Command Strategy 31 → 32 (squad attack)",
+       "hero": "Marshall",
+       "cost": "28,000"
+      },
+      {
+       "id": "sk-marshall-focus-31",
+       "title": "Focus Fire 30 → 31",
+       "hero": "Marshall",
+       "cost": "26,000"
+      },
+      {
+       "id": "sk-marshall-rapid-27",
+       "title": "Rapid Start 26 → 27",
+       "hero": "Marshall",
+       "cost": "18,000"
       }
      ]
     },
     {
      "type": "drone",
-     "title": "Overlord: one training 119 → 120",
-     "status": "todo",
-     "id": "p1-overlord-training-120",
-     "cost": "60 of 84 certificates; guidebooks 388K on hand",
-     "detail": "All three trainings sit at 119 behind the 120 gate. One gate is affordable now: Survival first (hero HP +183K for every hero today).",
-     "hero": "Diddy"
-    },
-    {
-     "type": "drone",
-     "title": "Overlord: Furious Hunt 5 → as far as badges go",
+     "title": "Overlord: Furious Hunt 6 → as far as badges go",
      "status": "todo",
      "id": "p1-overlord-furious-hunt",
-     "cost": "18,526 skill badges (3,000 for the next level)",
-     "detail": "Brutal Roar is 10/10. Overlord skill power counted 118K in Power Details; it adds fight value, not Squad 1 power directly.",
+     "cost": "Skill badges (not re-read)",
+     "detail": "Furious Hunt 5 → 6 this week. Overlord skill power 118K → 136K. Adds fight value, not much Squad 1 power.",
      "hero": "Diddy"
     }
    ]
   },
   {
    "phase": 2,
-   "name": "HQ 32 upgrading",
-   "window": "About Dec 29 with no speedups; sooner with them",
-   "estimate": "Hero level cap 155 → 160",
+   "name": "HQ 32 done",
+   "window": "Now to about Jan 2 (Tank Center 32)",
+   "estimate": "Hero level cap 160; HQ 33 buildings next",
    "steps": [
-    {
-     "type": "build",
-     "title": "Finish HQ 32",
-     "status": "todo",
-     "id": "p2-hq32-finish",
-     "cost": "Construction speedups: 4d 14h on hand",
-     "detail": "HQ 32 showed 22d 19h 36m left at 19:50 on 12/6, so it lands about Dec 29 on its own. The 4d 14h on hand bring it to about Dec 25; this week's store speedups can pull it to around Dec 21-23, before Season 4.",
-     "subs": [
-      {
-       "id": "hq32-speedups-on-hand",
-       "title": "Use the 4d 14h of construction speedups on HQ 32 (nothing else is building for Squad 1)",
-       "cost": "4d 14h"
-      },
-      {
-       "id": "hq32-store-speedups",
-       "title": "Buy construction speedups in the weekly stores first and put them on HQ 32",
-       "cost": "Store currency"
-      }
-     ]
-    },
     {
      "type": "build",
      "title": "Resources for the HQ 33 buildings",
      "status": "todo",
      "id": "p2-rss-hq33",
-     "cost": "Have: 559M food, 599M iron, 106M gold, 1.0M oil (incl. inventory)",
-     "detail": "After HQ 32: Tech Center, Barracks, Tank Center, Hospital and Drill Ground to 32 (see HQ 33 to 35). Inventory covers most of it; output research is filler, not a queue priority.",
+     "cost": "Have: 744M food, 494M iron, 277M gold, 0.77M oil (incl. inventory); HQ 33 path needs about 8.1M oil",
+     "detail": "HQ 32 is done. HQ 33 needs Tech Center, Barracks, Tank Center, Hospital and Drill Ground at 32. Tank Center 31 → 32 is running (19d 15h, about Jan 2) and Drill Ground 30 → 31 (4d 20h, about Dec 18). Oil is the item to watch (0.77M of about 8.1M).",
      "subs": [
       {
        "id": "rss-aoo-output-iv",
-       "title": "Output research running: Food Output IV 3/5, Coin Output IV 3/5, Iron Output IV 4/5. Let these levels finish, then switch the queues to tank research",
-       "cost": "Research"
+       "title": "Output IV levels finished; queues moved to tank research",
+       "cost": "Research",
+       "status": "done"
       },
       {
        "id": "rss-economy-tech",
-       "title": "Economy tech (62%): output and 'more mines' nodes",
-       "cost": "Research"
-      }
-     ]
-    },
-    {
-     "type": "research",
-     "id": "p2-fast-builder-v",
-     "status": "todo",
-     "title": "Fast Builder V 6 → 10 before HQ 33 starts",
-     "cost": "Age of Oil research",
-     "detail": "Construction speed +2.5% a level, +10% in all. HQ 32 is 122d base and 49d with buffs, so +10% takes about 2 days off each HQ build from 33 on, plus a little off every building in front of it. It has to finish before the build starts to count. Runs in whichever queue Research Enhancement V frees.",
-     "subs": [
-      {
-       "id": "fb-levels",
-       "title": "Fast Builder V 6/10 → 10/10",
-       "cost": "Research"
-      },
-      {
-       "id": "fb-output-filler",
-       "title": "Output levels (Food/Coin/Iron Output IV and V) only as filler when a queue has nothing better",
+       "title": "Economy tech (64%): output and 'more mines' nodes",
        "cost": "Research"
       }
      ]
@@ -168,7 +176,7 @@
      "cost": "UR gear prints, then 10 MR (on hand)",
      "status": "todo",
      "id": "p2-gear-stars-marshall-williams-stetmann",
-     "detail": "Stars 1-4 take UR prints (5, 10, 15, 20); star 5 takes 10 MR prints and turns the piece MR. Williams' radar went MR this week (+213K hero power). Still holding 10 MR prints.",
+     "detail": "Stars 1-4 take UR prints (5, 10, 15, 20); star 5 takes 10 MR prints and turns the piece MR. Marshall's radar went 2★ → 3★ this week. Still holding 10 MR prints.",
      "subs": [
       {
        "id": "p2-gear-stars-marshall",
@@ -176,6 +184,12 @@
        "hero": "Marshall",
        "cost": "Blueprints",
        "status": "done"
+      },
+      {
+       "id": "gear-marshall-radar-4",
+       "title": "Marshall: radar 3★ → 4★, then cannon, armor and chip past 1★",
+       "hero": "Marshall",
+       "cost": "20 UR prints for radar 4★"
       },
       {
        "id": "p2-gear-stars-williams",
@@ -194,9 +208,9 @@
     {
      "type": "honor",
      "title": "Wall of Honor: aim shards at the 50-level milestones",
-     "cost": "UR universal shards (59) + SSR universal (28)",
+     "cost": "UR universal shards (97)",
      "status": "todo",
-     "detail": "Kimberly 58 → 59, Stetmann 26 → 37, Gump 100 → 107. Tanks still get +1.00% HP, +0.50% defense and +1.50% attack from the wall. Honor HP for every hero 82.0K.",
+     "detail": "Kimberly 59 → 74, Stetmann 37 → 50 (milestone: +0.5% tank defense), Scarlett 2 → 4, Tesla 9 → 10. Honor HP for every hero 82.0K → 88.2K.",
      "id": "p3-woh-milestones",
      "subs": [
       {
@@ -241,9 +255,16 @@
       },
       {
        "id": "woh-stetmann-50",
-       "title": "Stetmann 37 → 50 (+0.5% tank defense): 13 levels at 10 shards",
+       "title": "Stetmann 37 → 50 (+0.5% tank defense): done 12/13",
        "hero": "Stetmann",
-       "cost": "About 130 UR universal (59 on hand)"
+       "cost": "About 130 UR universal (59 on hand)",
+       "status": "done"
+      },
+      {
+       "id": "woh-kimberly-100",
+       "title": "Next milestone: Kimberly 74 → 100 (+0.5% tank attack); Murphy 9 and Stetmann 8 a level are the cheap HP fillers",
+       "hero": "Kimberly",
+       "cost": "97 UR universal on hand"
       },
       {
        "id": "woh-mason-150",
@@ -256,9 +277,9 @@
     {
      "type": "skill",
      "title": "Skills that boost the whole squad",
-     "cost": "Skill medals (33.1K on hand)",
+     "cost": "Skill medals (77.9K on hand)",
      "status": "todo",
-     "detail": "This week: Kimberly Energy Assault II 29 → 30, Marshall Focus Fire 29 → 30 (cap now 32), Williams skill 3 26 → 29.",
+     "detail": "This week: Kimberly Energy Assault II 30 → 32. Marshall first this week (see Ready now).",
      "id": "p2-skill-1-marshall-stetmann-williams",
      "subs": [
       {
@@ -305,7 +326,7 @@
       },
       {
        "id": "p2-skill-1-catch-up",
-       "title": "Skill 1: Murphy (34 of 36), Marshall (30 of 32), Kimberly (30 of 36), Williams (26 of 30)",
+       "title": "Skill 1: Murphy (34 of 36), Kimberly (32 of 36), Marshall (30 of 32), Williams (26 of 30)",
        "cost": "22,000-26,000 medals each"
       }
      ]
@@ -315,7 +336,7 @@
      "title": "Decorations that add hero stats",
      "cost": "Decor components",
      "status": "todo",
-     "detail": "Decor power 9.66M → 9.72M: Golden Mobile Squad 5. Every hero now gets +259,710 HP and +10,427 attack from decor. 47 Universal Decor Components on hand.",
+     "detail": "Decor power 9.72M → 9.85M: Neon Sign 3 → 4. Every hero now gets +263,048 HP and +10,554 attack from decor.",
      "id": "p3-decor-hero-stats",
      "subs": [
       {
@@ -369,7 +390,7 @@
       },
       {
        "id": "decor-gold-tank",
-       "title": "Golden Mobile Squad reached 5. Next: Golden Missile Vehicle 3 → 4 (12/18), Neon Sign 3 → 4 (17/18)",
+       "title": "Neon Sign reached 4. Next: Golden Missile Vehicle 3 → 4",
        "cost": "Copies"
       },
       {
@@ -406,7 +427,7 @@
       },
       {
        "id": "p3-march-tank-march-size-i",
-       "title": "Tank – March Size I toward 5/5 (+2 per level; tank march 457 → 469 this week with levels)",
+       "title": "Tank – March Size I 2/5 → 3: needs Tank Synergy – Damage I 3, which needs HP, Attack and Defense I at 6 (now 5/5/5)",
        "cost": "Research"
       },
       {
@@ -463,7 +484,7 @@
      "status": "todo",
      "title": "Troop safety: keep the 10.8M troop share from vanishing",
      "cost": "Age of Oil research",
-     "detail": "Squad 1's troops are 10.78M of its 36.59M, and this season troops fell to 6,863 twice (27K Lv10 died 11/22). More hospital room and Emergency Center space mean fewer dead troops after a hit, which protects Squad 1's number more than any +1% node. One queue slot for these once the tank nodes are done.",
+     "detail": "Squad 1's troops are 10.80M of its 37.16M. Troops are back to 43,329 of 43,693, so a hit now costs a lot. More hospital room and Emergency Center space mean fewer dead troops after a hit. One queue slot for these after the Tank Synergy levels.",
      "subs": [
       {
        "id": "ts-infirmary-expansion",
@@ -488,7 +509,7 @@
      "cost": "Certificates every 5th level (84 on hand, 60 each)",
      "status": "todo",
      "id": "p3-overlord-loop",
-     "detail": "Rookie Partner X. All three trainings at 119 (were 114/109/114); the next tier needs 150 each. Overlord power 1.47M → 1.60M; Private 2, level 17.",
+     "detail": "Rookie Partner. All three trainings at 124 (were 119); the next tier needs 150 each. Overlord power 1.60M → 1.86M; Fighter, level 23.",
      "subs": [
       {
        "id": "overlord-badges-weekly",
@@ -558,11 +579,11 @@
        "id": "p3-kimberly-ew-20-30",
        "title": "Exclusive Weapon 20 → 30",
        "hero": "Kimberly",
-       "cost": "150 per level (13 own on hand)"
+       "cost": "125 universal + 25 own per level (25 own on hand)"
       },
       {
        "id": "p3-marshall-ew-to-20",
-       "title": "Exclusive Weapon 8 → 20 (38/40 universal toward 9)",
+       "title": "Exclusive Weapon 8 → 20 (40 universal a level; 136 on hand)",
        "hero": "Marshall",
        "cost": "40+ per level"
       }
@@ -589,16 +610,16 @@
      "status": "later",
      "id": "p4-drone-power",
      "cost": "Drone parts, component research, chips",
-     "detail": "Kendall's next big target once Squad 1 hits 40M. Drone 7.06M: level 3.98M, components 2.35M, chips 0.73M. It doesn't count in Squad 1's power, but its hero HP/attack (Murphy +1.23M HP) is real fight value.",
+     "detail": "Kendall's next big target once Squad 1 hits 40M. Drone 7.12M: level 4.02M, components 2.37M, chips 0.74M.",
      "subs": [
       {
        "id": "drone-critical-stages",
-       "title": "Critical upgrade stage 0 → 1: 616 of 800 of the second item (parts 5.81M of 48K: plenty)",
+       "title": "Critical upgrade stage 1 → 2: 91 of 800 of the second item (parts 6.89M of 48K: plenty)",
        "cost": "Drone parts"
       },
       {
        "id": "drone-components",
-       "title": "Components (all Lv 8): Turbo 95% and Radar 94% finish first; Missile 39%, Fuel 27%, Thermal 25% are behind",
+       "title": "Components (all Lv 8): Radar 98% and Turbo 97% finish first; Armor 87%; Missile 41%, Fuel 28%, Thermal 26% are behind",
        "cost": "Research points"
       },
       {
@@ -613,8 +634,8 @@
   {
    "phase": 5,
    "name": "HQ 33 to 35",
-   "window": "After Season 4 starts",
-   "estimate": "Hero level cap 155 → 175",
+   "window": "After Tank Center 32 (about Jan 2)",
+   "estimate": "Hero level cap 160 → 175",
    "steps": [
     {
      "type": "build",
@@ -635,17 +656,18 @@
       },
       {
        "id": "hq33-tank-center-32",
-       "title": "Tank Center to 32 (now 31)",
-       "cost": "0.90M oil"
+       "title": "Tank Center to 32 (running: about Jan 2)",
+       "cost": "0.90M oil",
+       "status": "done"
       },
       {
        "id": "hq33-hospital-32",
-       "title": "Hospital to 32 (now 29)",
+       "title": "Hospital to 32 (now 30)",
        "cost": "0.70M oil"
       },
       {
        "id": "hq33-drill-ground-32",
-       "title": "Drill Ground to 32 (now 30)",
+       "title": "Drill Ground to 32 (30 → 31 running, about Dec 18)",
        "cost": "0.70M oil"
       },
       {
@@ -740,11 +762,11 @@
  "rules": [
   {
    "icon": "build",
-   "text": "HQ 31 reached Nov 19, six weeks early. Next: HQ 32 (Tech Center, Barracks, a Tank/Missile/Aircraft Center and Wall to 31). Each HQ level raises the hero level cap by 5."
+   "text": "HQ 32 reached by Dec 13, ahead of Season 4. Next: HQ 33 (Tech Center, Barracks, Tank Center, Hospital and Drill Ground to 32). Each HQ level raises the hero level cap by 5."
   },
   {
    "icon": "build",
-   "text": "Construction speedups go to the HQ 32 buildings: Barracks, Wall, Tech Center, Tank Center, then HQ. Universals on troops only after a big loss."
+   "text": "Construction speedups go to the HQ 33 buildings: Tank Center, Drill Ground, Hospital, Barracks, Tech Center, then HQ. Universals on troops only after a big loss."
   },
   {
    "icon": "power",
@@ -792,6 +814,68 @@
   }
  ],
  "recaps": [
+  {
+   "date": "2026-12-13",
+   "title": "HQ 32 done, Squad 1 37.16M",
+   "sources": "Heroes video (all heroes but McGregor), buildings / Drill Ground / defense lineup / Power Details / decor video, research / Wall of Honor / tank stat breakdowns / inventory / Overlord / drone video, site checklist and notes",
+   "highlights": [
+    {
+     "icon": "hero",
+     "text": "Squad 1 36.59M → 37,155,852 (+564K). 40M is 2.84M away (73% of the way from the 29.56M baseline). Tanks +298K, Overlord +254K, troop share +12.5K. Squads 2-4: 21,832,835, 23,785,510, 22,856,852."
+    },
+    {
+     "icon": "build",
+     "text": "HQ 32 is done, two weeks ahead of the Dec 29 estimate. Tank Center 31 → 32 is running (19d 15h, about Jan 2) and Drill Ground 30 → 31 (4d 20h, about Dec 18). Hero level cap is now 160."
+    },
+    {
+     "icon": "troops",
+     "text": "Troops 32,240 → 43,329 of 43,693 (42,316 Lv10, 1,013 Lv8); 145 in the Emergency Center. Unit power 51.7M → 70.8M, total 167.5M → 187.5M."
+    },
+    {
+     "icon": "power",
+     "text": "Hero power 89.82M → 91.00M (+1.18M): level +556K, decor and building stats +409K, Wall of Honor +96K, gear +74K. Drone 7.12M, tech 6.08M, buildings 10.70M, Overlord 1.86M, decor 9.85M. All 31 heroes add up exactly (McGregor derived)."
+    },
+    {
+     "icon": "honor",
+     "text": "Wall of Honor: Kimberly 59 → 74, Stetmann 37 → 50 (+0.5% tank defense milestone), Scarlett 2 → 4, Tesla 10. Honor HP for every hero 82.0K → 88.2K. 97 UR universal shards on hand."
+    },
+    {
+     "icon": "drone",
+     "text": "Overlord trainings 119 → 124, Furious Hunt 5 → 6: Overlord 1.60M → 1.86M. Drone critical stage 0 → 1 of 5, Combat Boost 284 → 289."
+    },
+    {
+     "icon": "gear",
+     "text": "Marshall's radar 2★ → 3★. Kimberly Energy Assault II 30 → 32. Decor: Neon Sign 3 → 4 (+128K)."
+    },
+    {
+     "icon": "research",
+     "text": "Tank Mastery tree now running: Tank Synergy HP I and Attack I (5/10). Tank damage boost 20.25% → 23.50%. Queue 3 was idle. Age of Oil 50%, Economy 64%."
+    },
+    {
+     "icon": "weapon",
+     "text": "Universal weapon shards 38 → 136 and skill medals 33.1K → 77.9K: Kimberly's weapon 21 and Marshall's 9-11 are both affordable now."
+    }
+   ],
+   "next": "Level the five tanks 155 → 156 → 157 with the 2.9G hero EXP, start queue 3 on Tank Synergy Defense I, put 120 weapon shards into Marshall 8 → 11 (or 125 into Kimberly 21), and spend the medals on Marshall's Command Strategy 32, Focus Fire 31 and Rapid Start 27.",
+   "stats": [
+    {
+     "label": "Total power",
+     "value": "187.5M"
+    },
+    {
+     "label": "Squad 1",
+     "value": "37.16M"
+    },
+    {
+     "label": "Tank heroes",
+     "value": "24.50M"
+    },
+    {
+     "label": "Hero power",
+     "value": "91.0M"
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "title": "HQ 32 under way, Squad 1 36.59M",
@@ -1393,6 +1477,106 @@
  ],
  "sync_url": "https://script.google.com/macros/s/AKfycbzrvFoEtvCS2hRavL6MjntacrMdNjW6YYp__8qPOZCyVsQj1UzOyfqhYp_tD0t4P3dL/exec",
  "archive": [
+  {
+   "date": "2026-12-13",
+   "steps": [
+    {
+     "type": "research",
+     "id": "p1-research-queues",
+     "status": "done",
+     "title": "Research: refill each queue with tank nodes as it frees up",
+     "cost": "Research speedups (4d 0h on hand, about 2d a week from stores)",
+     "detail": "All three queues are on Output IV this week. Armor Hardening II and Track Fortification II are still 2/5: the hero-tree tank nodes are not done, and they're the cheapest tank research in the game (0.6 and 1.0 days per +1% on 10/13). Don't cancel a running Output IV level; switch each queue as it finishes. Research speedups go here, on Wednesday (Alliance Duel research day). Universals stay on HQ.",
+     "subs": [
+      {
+       "id": "rq-q2-armor-hardening",
+       "title": "Queue 2 (Food Output IV, free about 4:40 AM Dec 7): Armor Hardening II 2 → 5 (tank hero defense +2% a level)",
+       "cost": "About 1.2 days a level",
+       "status": "done"
+      },
+      {
+       "id": "rq-q1-research-enhancement",
+       "title": "Queue 1 (Coin Output IV, free about 11:20 PM Dec 7): Research Enhancement V 8 → 10, so every research after it runs faster",
+       "cost": "Age of Oil",
+       "status": "done"
+      },
+      {
+       "id": "rq-q3-track-fortification",
+       "title": "Queue 3 (Iron Output IV, free about Dec 11): Track Fortification II 2 → 5 (tank hero HP +2% a level)",
+       "cost": "About 2 days a level",
+       "status": "done"
+      },
+      {
+       "id": "rq-then-all-hero",
+       "title": "After those: the all-hero nodes in Phase 3, not more Output levels",
+       "cost": "See Phase 3",
+       "status": "done"
+      }
+     ],
+     "phase": 1,
+     "phase_name": "Ready now"
+    },
+    {
+     "type": "build",
+     "title": "Finish HQ 32",
+     "status": "done",
+     "id": "p2-hq32-finish",
+     "cost": "Construction speedups: 4d 14h on hand",
+     "detail": "HQ 32 showed 22d 19h 36m left at 19:50 on 12/6, so it lands about Dec 29 on its own. The 4d 14h on hand bring it to about Dec 25; this week's store speedups can pull it to around Dec 21-23, before Season 4.",
+     "subs": [
+      {
+       "id": "hq32-speedups-on-hand",
+       "title": "Use the 4d 14h of construction speedups on HQ 32 (nothing else is building for Squad 1)",
+       "cost": "4d 14h",
+       "status": "done"
+      },
+      {
+       "id": "hq32-store-speedups",
+       "title": "Buy construction speedups in the weekly stores first and put them on HQ 32",
+       "cost": "Store currency",
+       "status": "done"
+      }
+     ],
+     "phase": 2,
+     "phase_name": "HQ 32 upgrading"
+    },
+    {
+     "type": "research",
+     "id": "p2-fast-builder-v",
+     "status": "done",
+     "title": "Fast Builder V 6 → 10 before HQ 33 starts",
+     "cost": "Age of Oil research",
+     "detail": "Construction speed +2.5% a level, +10% in all. HQ 32 is 122d base and 49d with buffs, so +10% takes about 2 days off each HQ build from 33 on, plus a little off every building in front of it. It has to finish before the build starts to count. Runs in whichever queue Research Enhancement V frees.",
+     "subs": [
+      {
+       "id": "fb-levels",
+       "title": "Fast Builder V 6/10 → 10/10",
+       "cost": "Research",
+       "status": "done"
+      },
+      {
+       "id": "fb-output-filler",
+       "title": "Output levels (Food/Coin/Iron Output IV and V) only as filler when a queue has nothing better",
+       "cost": "Research",
+       "status": "done"
+      }
+     ],
+     "phase": 2,
+     "phase_name": "HQ 32 upgrading"
+    },
+    {
+     "type": "drone",
+     "title": "Overlord: one training 119 → 120",
+     "status": "done",
+     "id": "p1-overlord-training-120",
+     "cost": "60 of 84 certificates; guidebooks 388K on hand",
+     "detail": "Done: all three trainings went 119 → 124 this week (Overlord 1.60M → 1.86M).",
+     "hero": "Diddy",
+     "phase": 1,
+     "phase_name": "Ready now"
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "steps": [
