@@ -79,9 +79,9 @@
      "type": "troops",
      "id": "p1-troops-refill",
      "status": "todo",
-     "title": "Refill and promote troops: 10,473 Lv10 lost",
+     "title": "Refill and promote troops after Meteor Iron War",
      "cost": "Training and promotion (training speedups 0m)",
-     "detail": "Lv10 troops fell 42,316 → 31,843; 2,815 Lv9 and 5,528 Lv8 were trained back (40,186 of 43,913). Unit power 70.77M → 62.13M, so total power fell 5.8M. Squad 1 didn't drop: its marches only need 485 per tank. Promote the Lv8/Lv9 troops to Lv10 and fill the 3,727 empty slots. Free: event and store training speedups. Paid: training speedup packs."
+     "detail": "Meteor Iron War used up 10,473 Lv10 troops: Lv10 fell 42,316 → 31,843; 2,815 Lv9 and 5,528 Lv8 were trained back (40,186 of 43,913). Unit power 70.77M → 62.13M, so total power fell 5.8M. Squad 1 didn't drop: its marches only need 485 per tank. Promote the Lv8/Lv9 troops to Lv10 and fill the 3,727 empty slots. Free: event and store training speedups. Paid: training speedup packs."
     },
     {
      "type": "weapon",
@@ -525,7 +525,7 @@
      "status": "todo",
      "title": "Troop safety: hospital and Emergency Center room",
      "cost": "Age of Oil research",
-     "detail": "10,473 Lv10 troops were lost this week (unit power -8.64M). More hospital room and Emergency Center space mean fewer dead troops next time. The Emergency Center building 30 → 31 is running (about Jan 9).",
+     "detail": "10,473 Lv10 troops went into Meteor Iron War this week (unit power -8.64M). More hospital room and Emergency Center space mean fewer dead troops next time. The Emergency Center building 30 → 31 is running (about Jan 9).",
      "subs": [
       {
        "id": "ts-infirmary-expansion",
@@ -830,7 +830,7 @@
     },
     {
      "icon": "troops",
-     "text": "Lv10 troops 42,316 → 31,843 (-10,473); 2,815 Lv9 and 5,528 Lv8 trained back (40,186 of 43,913). Unit power 70.77M → 62.13M, so total power fell 187.5M → 181.7M. Squad 1 was not hurt."
+     "text": "Lv10 troops 42,316 → 31,843 (-10,473); 2,815 Lv9 and 5,528 Lv8 trained back (40,186 of 43,913). Unit power 70.77M → 62.13M, so total power fell 187.5M → 181.7M. They went into the Meteor Iron War event. Squad 1 was not hurt."
     },
     {
      "icon": "build",
@@ -854,7 +854,7 @@
     },
     {
      "icon": "decor",
-     "text": "Decor 9.85M → 10.09M (+246K): hero ATK +10,921, HP +267,785. UR levels unchanged on the index."
+     "text": "Decor 9.85M → 10.09M (+246K) from newly bought decor: hero ATK +10,921, HP +267,785."
     }
    ],
    "next": "Start the Barracks 31 → 32 when the Drill Ground finishes tonight, put queue 3 on Armor Hardening II 4 → 5, Marshall weapon 8 → 9 with 40 of the 44 shards, medals on Focus Fire 31 and Rapid Start 27, and promote the Lv8/Lv9 troops back to Lv10.",

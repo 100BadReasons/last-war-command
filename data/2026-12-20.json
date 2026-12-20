@@ -1274,11 +1274,6 @@
  ],
  "missing": [
   [
-   "Troops",
-   "What took 10,473 Lv10 troops (unit power -8.64M) not recorded; hospital not opened",
-   "High"
-  ],
-  [
    "Wall of Honor",
    "Tesla and DVA honor levels, shard counts",
    "Low"
@@ -1466,7 +1461,7 @@
   "shards": "Not read this week."
  },
  "power_change_note": "Total power 187.53M -> 181.72M (-5.82M): unit power 70.77M -> 62.13M (-8.64M, 10,473 Lv10 troops gone). Hero power 91.00M -> 93.39M (+2.39M): level +915K, decor & building stats +1.02M, gear +185K, WoH +146K, tier +69K, EW +41K, skill +10K. Drone 7.12M -> 7.21M, tech 6.08M -> 6.16M, buildings 10.70M -> 10.86M, Overlord 1.86M -> 1.96M.",
- "troop_notes": "12/20 Drill Ground: 40,186 of 43,913 (shown 31.8K Lv10, 2,815 Lv9, 5,528 Lv8). Unit power 62,127,565 fits exactly 31,843 Lv10 + 2,815 Lv9 + 5,528 Lv8. Lv10 fell 42,316 -> 31,843 (-10,473); 7,330 Lv8/Lv9 were trained back. Unit power 70.77M -> 62.13M. Emergency Center emptied and on cooldown. Cause not recorded.",
+ "troop_notes": "12/20 Drill Ground: 40,186 of 43,913 (shown 31.8K Lv10, 2,815 Lv9, 5,528 Lv8). Unit power 62,127,565 fits exactly 31,843 Lv10 + 2,815 Lv9 + 5,528 Lv8. Lv10 fell 42,316 -> 31,843 (-10,473); 7,330 Lv8/Lv9 were trained back. Unit power 70.77M -> 62.13M. Emergency Center emptied and on cooldown. Cause (Kendall): troops spent in the Meteor Iron War event.",
  "drone": {
   "level": 140,
   "power": 7208663,
@@ -1703,7 +1698,7 @@
    "Melody of Love"
   ],
   "progress_note": "Golden Missile Vehicle 12/18 to Lv 4, Neon Sign 17/18, Military Monument 17/54, God of Judgment Lv 2 (2/6). Universal Decor Component 47.",
-  "note_12_20": "Decor 9,845,352 -> 10,091,585 (+246K). UR levels unchanged on the index (Gold Tank 4, Golden Missile Vehicle 3 with 15/18 copies, Gold Bomber 4, Bell Tower 4, Ferris Wheel 4, Neon Sign 4); the gain came from elsewhere (not identified)."
+  "note_12_20": "Decor 9,845,352 -> 10,091,585 (+246K) from newly bought decor (Kendall). UR levels on the index unchanged."
  },
  "squad_note": "Squad 1 = tanks 25,443,984 + Overlord 1,961,195 + troops 11,020,996 (march 472 -> 485 from the five level-ups).",
  "hq32_in_game": {
