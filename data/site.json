@@ -73,7 +73,7 @@
      "status": "todo",
      "title": "Research queue 3 is idle again: Armor Hardening II 4 → 5",
      "cost": "16d 23h with buffs (3d 4h research speedups on hand)",
-     "detail": "Both hero-tree tank nodes reached 4/5 this week, but queue 3 was idle again at 17:22. Armor Hardening II 4 → 5 (tank defense +8% → +10%) is 16d 23h; Track Fortification II 4 → 5 (tank HP +8% → +10%) is 20d 9h. Put whichever is shorter in the free queue as soon as a queue opens."
+     "detail": "Both hero-tree tank nodes reached 4/5 this week, but queue 3 was still idle at 17:50. Queues 1 and 2 are on Tank Synergy Damage I 2 → 3 (2d 8h) and Synergy Attack I 6 → 7 (4d 3h). Armor Hardening II 4 → 5 (tank defense +8% → +10%) is 16d 23h; Track Fortification II 4 → 5 (tank HP +8% → +10%) is 20d 9h. Put the shorter one in queue 3 now."
     },
     {
      "type": "troops",
@@ -169,7 +169,7 @@
       },
       {
        "id": "hq33-barracks-32",
-       "title": "Barracks 31 → 32: not started. Start it when the Drill Ground finishes (34d 4h with buffs)",
+       "title": "Barracks 31 → 32: not started (idle at 17:50). Start it when the Drill Ground finishes (34d 4h with buffs)",
        "cost": "0.58M oil"
       },
       {
@@ -180,7 +180,7 @@
       },
       {
        "id": "hq33-hospital-32",
-       "title": "Hospital 30 → 32: not started (the Emergency Center 30 → 31 has a builder until about Jan 9)",
+       "title": "Hospital 30 → 32: not started (idle at 17:50)",
        "cost": "0.70M oil"
       },
       {
@@ -468,7 +468,7 @@
       },
       {
        "id": "p3-march-tank-march-size-i",
-       "title": "Tank – March Size I 2/5 → 3: needs Tank Synergy – Damage I 3 (now 2/5; HP, Attack and Defense I are all 6 now)",
+       "title": "Tank – March Size I 2/5 → 3: Tank Synergy – Damage I 2 → 3 is running (2d 8h left on 12/20)",
        "cost": "Research"
       },
       {
@@ -818,7 +818,7 @@
   {
    "date": "2026-12-20",
    "title": "Tanks at 160, Squad 1 38.43M",
-   "sources": "Heroes video (all 31 heroes), Power Details / tank stat breakdowns / defense lineup / Wall of Honor / inventory / Drill Ground / buildings / HQ 33 video, research / drone / Overlord video, site checklist and notes",
+   "sources": "Heroes video (all 31 heroes), Power Details / tank stat breakdowns / defense lineup / Wall of Honor / inventory / Drill Ground / buildings / HQ 33 video, research / drone / Overlord video, site checklist and notes, follow-up video (decor gallery, research queues, Tesla, Barracks, Hospital)",
    "highlights": [
     {
      "icon": "hero",
@@ -834,7 +834,7 @@
     },
     {
      "icon": "build",
-     "text": "Tank Center 32 and Tech Center 32 are done. Drill Ground 31 → 32 lands about 1:30 on Dec 21. HQ 33 still needs Barracks 32 and Hospital 32, then 50d 2h. Emergency Center 30 → 31 is running (19d 11h). Season 4 hasn't opened."
+     "text": "Tank Center 32 and Tech Center 32 are done. Drill Ground 31 → 32 lands about 1:30 on Dec 21. HQ 33 still needs Barracks 32 and Hospital 32; neither was upgrading at 17:50 (Barracks 31, Hospital 30). Then 50d 2h. Emergency Center 30 → 31 is running (19d 11h). Season 4 hasn't opened."
     },
     {
      "icon": "honor",
@@ -846,11 +846,15 @@
     },
     {
      "icon": "research",
-     "text": "Hero tree: Armor Hardening II and Track Fortification II 3/5 → 4/5. Tank Synergy HP, Attack and Defense I all at 6, so Synergy Damage I 2 → 3 is open. Queue 3 was idle again."
+     "text": "Hero tree: Armor Hardening II and Track Fortification II 3/5 → 4/5. Queues: Tank Synergy Damage I 2 → 3 (2d 8h, opens March Size I 3) and Synergy Attack I 6 → 7 (4d 3h). Queue 3 was idle again at 17:50."
     },
     {
      "icon": "drone",
      "text": "Overlord trainings 124 → 139/139/144, level 23 → 25, Brutal Roar 10 → 12: Overlord 1.86M → 1.96M. Drone 7.12M → 7.21M: Radar and Turbo Engine components 8 → 9, Combat Boost 289 → 294."
+    },
+    {
+     "icon": "decor",
+     "text": "Decor 9.85M → 10.09M (+246K): hero ATK +10,921, HP +267,785. UR levels unchanged on the index."
     }
    ],
    "next": "Start the Barracks 31 → 32 when the Drill Ground finishes tonight, put queue 3 on Armor Hardening II 4 → 5, Marshall weapon 8 → 9 with 40 of the 44 shards, medals on Focus Fire 31 and Rapid Start 27, and promote the Lv8/Lv9 troops back to Lv10.",

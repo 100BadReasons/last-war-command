@@ -3,7 +3,8 @@
  "source_videos": [
   "ScreenRecording_12-20-2026 17-10-50_1.MP4 (all 31 heroes: power, level, march, skills, gear, tiers, Exclusive Weapons)",
   "ScreenRecording_12-20-2026 17-15-50_1.MP4 (Power Details, tank Hero Details breakdowns, defense lineup with all four squads, Wall of Honor, inventory resources and speedups, Drill Ground troops, Emergency Center, buildings, HQ 33 screen)",
-  "ScreenRecording_12-20-2026 17-21-48_1.MP4 (research: Tech overview, Tank Mastery tree, hero tree; drone attributes, components, chips; Overlord training, skills and Bond Rating)"
+  "ScreenRecording_12-20-2026 17-21-48_1.MP4 (research: Tech overview, Tank Mastery tree, hero tree; drone attributes, components, chips; Overlord training, skills and Bond Rating)",
+  "ScreenRecording_12-20-2026 17-50-01_1.MP4 (follow-up: decor gallery, Emergency Center, Drill Ground, research queues, Tesla, Barracks, Hospital, Wall)"
  ],
  "account": {
   "hq_level": 32,
@@ -15,7 +16,7 @@
   "drone_power": 7208663,
   "tech_power": 6163877,
   "overlord_power": 1961195,
-  "decor_power": "not re-read (9,845,352 on 12/13)",
+  "decor_power": 10091585,
   "drone_level": 140,
   "hero_exp_available": "928.7M (hero screen; 155 -> 156 costs 275.0M, Mason 156 -> 157 290.0M; the five tanks are at the 160 cap)",
   "skill_medals_available": "57.9K (57,896)",
@@ -181,13 +182,13 @@
    "UR",
    "Missile",
    "Attack",
-   155,
+   156,
    "5",
    3488817,
-   "87.3K",
+   "88.8K",
    "2.6M",
-   "13.6K",
-   447,
+   "13.9K",
+   449,
    3
   ],
   [
@@ -1217,10 +1218,10 @@
   "aircraft_mastery": "0%",
   "age_of_oil": "50%",
   "squad3": "Locked (needs Tech Center Lv20 and Squad 2 tech at 25%)",
-  "queue_1": "Running, 2d 8h 27m left (node not opened)",
-  "queue_2": "Running, 4d 3h 53m left (node not opened)",
+  "queue_1": "Tank Synergy - Damage I 2 -> 3 (0.40% -> 0.60%), 2d 7h 58m left at 17:50",
+  "queue_2": "Tank Synergy - Attack I 6 -> 7 (+0.90% -> +1.05%), 4d 3h 24m left at 17:50",
   "age_of_oil_path": "Base Expansion MAX (HQ cap 35), Oil Output I-III MAX, More Oil Wells MAX, Parts Workshop MAX, 3rd Tech Center MAX. Open: Food Output V 2/10 (+5%, next 2d 9h), Iron Output 1/10 (+2.5%, next 1d 20h), Coin Output V 1/10 (next 1d 16h), Fast Builder V 6/10, Research Enhancement V 8/10, Training Cost I 2/10, Healing Cost II 1/10, Emergency Capacity I 2/10, Infirmary Expansion V 1/10, Rapid Field Dressing V 3/10",
-  "queue_3": "IDLE at 17:22 on 12/20",
+  "queue_3": "IDLE at 17:22 and still at 17:50 on 12/20",
   "hero_tree": "12/20: Armor Hardening II 4/5 (+8% -> +10% tank defense; next 16d 23h 22m with buffs, 48d 5h base, gold 247.3M), Track Fortification II 4/5 (+8% -> +10% tank HP; 20d 8h 51m with buffs, gold 321.5M), Cannon Enhancement II MAX (+10%), Tank Mastery I MAX (10%).",
   "tank_mastery_tree": "Tank Synergy HP I, Attack I, Defense I all 6/10 (HP and Attack 5 -> 6). Tank Synergy - Damage I 2/5 (0.40% -> 0.60%) now unlocked; Tank - March Size I 2/5; next row 3/10, 2/10, 3/10.",
   "siege_to_seize_tree": "Final Stand II 4/10 (researching), Fierce Assault II 4/10, Vigilant Formation II 3/10; Drill Ground Expansion 0/10 needs all three at 6 (11/22)"
@@ -1273,33 +1274,13 @@
  ],
  "missing": [
   [
-   "Decor",
-   "Decor screen not recorded (decor power carried as not re-read)",
-   "Low"
-  ],
-  [
    "Troops",
    "What took 10,473 Lv10 troops (unit power -8.64M) not recorded; hospital not opened",
    "High"
   ],
   [
-   "Research",
-   "Which nodes queues 1 and 2 are on; queue 3 idle",
-   "Low"
-  ],
-  [
    "Wall of Honor",
    "Tesla and DVA honor levels, shard counts",
-   "Low"
-  ],
-  [
-   "Buildings",
-   "Barracks, Hospital and Wall levels not re-read",
-   "Low"
-  ],
-  [
-   "Heroes",
-   "Tesla attribute screen not opened (power read from the skill tab; attack/HP/defense carried from 12/13)",
    "Low"
   ]
  ],
@@ -1429,8 +1410,8 @@
   "tech_center_2": 21,
   "tank_center": 32,
   "drill_ground": "31 -> 32 running (8h 7m left at 17:15 on 12/20); a second Drill Ground at 30",
-  "barracks": "31 (main). 31 -> 32: food 756.9M (739.5M on hand), iron 756.9M (489.1M), gold 304.5M (264.9M); 92d 5h base, 34d 3h 37m with buffs; gives hero EXP 87.0M, training cap 575 -> 580, power 329,100 -> 377,400",
-  "hospitals": "30 (and 23)",
+  "barracks": "31 (not upgrading at 17:50 on 12/20). 31 -> 32: 34d 4h with buffs, 756.9M food, 756.9M iron, 304.5M gold",
+  "hospitals": "30 (not upgrading)",
   "wall": 31,
   "oil_well": "26 (base 1,560 oil/hr; Lv 27 is 2d 4h)",
   "alliance_center": "not in list; Alliance Support Hub 23",
@@ -1447,7 +1428,7 @@
   "squad_2": 20,
   "squad_3": 22,
   "squad_4": 16,
-  "note": "12/20: Tank Center 32 and 1st Tech Center 32 done; Drill Ground 31 -> 32 and Emergency Center 30 -> 31 upgrading. Barracks and Hospital not re-read.",
+  "note": "12/20: Tank Center 32 and 1st Tech Center 32 done; Drill Ground 31 -> 32 (7h 34m left at 17:50) and Emergency Center 30 -> 31 (19d 10h) upgrading; Barracks 31 and Hospital 30 idle.",
   "universal_speedups": "2d 1h 9m",
   "training_speedups": "0m",
   "healing_speedups": "4d 21h 33m",
@@ -1638,21 +1619,21 @@
    }
   }
  },
- "hero_power_note": "31 hero powers sum exactly to Hero Power 93,393,760. Five tanks 155 -> 160; Mason 155 -> 156. Every hero gained about +48K to +60K from shared stats (honor HP 88.2K -> 97.7K, drone, building, Overlord training).",
+ "hero_power_note": "31 hero powers sum exactly to Hero Power 93,393,760. Five tanks 155 -> 160; Mason 155 -> 156. Every hero gained about +48K to +60K from shared stats (honor HP 88.2K -> 97.7K, drone, building, Overlord training). Tesla is 156 too (follow-up video).",
  "decor": {
-  "total_power": 9845352,
+  "total_power": 10091585,
   "ur_collected": "30/39",
   "ssr_collected": "9/19",
   "sr_collected": "4/4",
   "bonus": {
-   "atk": 10554,
-   "hp": 263048,
+   "atk": 10921,
+   "hp": 267785,
    "march_size": 4,
    "construction_speed": "10%",
    "monster_damage": "1.5%",
    "secret_mobile_squad_dispatch": 3,
    "mystery_supply_boxes": 10,
-   "def": 1243
+   "def": 1269
   },
   "ur_levels": {
    "Gold Tank": 4,
@@ -1721,7 +1702,8 @@
    "Win in 2025",
    "Melody of Love"
   ],
-  "progress_note": "Golden Missile Vehicle 12/18 to Lv 4, Neon Sign 17/18, Military Monument 17/54, God of Judgment Lv 2 (2/6). Universal Decor Component 47."
+  "progress_note": "Golden Missile Vehicle 12/18 to Lv 4, Neon Sign 17/18, Military Monument 17/54, God of Judgment Lv 2 (2/6). Universal Decor Component 47.",
+  "note_12_20": "Decor 9,845,352 -> 10,091,585 (+246K). UR levels unchanged on the index (Gold Tank 4, Golden Missile Vehicle 3 with 15/18 copies, Gold Bomber 4, Bell Tower 4, Ferris Wheel 4, Neon Sign 4); the gain came from elsewhere (not identified)."
  },
  "squad_note": "Squad 1 = tanks 25,443,984 + Overlord 1,961,195 + troops 11,020,996 (march 472 -> 485 from the five level-ups).",
  "hq32_in_game": {
