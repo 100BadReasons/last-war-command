@@ -157,7 +157,7 @@
     {
      "type": "build",
      "title": "HQ 33",
-     "cost": "8.10M oil total",
+     "cost": "4.28M oil still to spend",
      "status": "todo",
      "id": "hq-33",
      "subs": [
@@ -169,8 +169,8 @@
       },
       {
        "id": "hq33-barracks-32",
-       "title": "Barracks 31 → 32: not started (idle at 17:50). Start it when the Drill Ground finishes (34d 4h with buffs)",
-       "cost": "0.58M oil"
+       "title": "Barracks 31 → 32: not started, and two builders are free (Dec 22). About 31 days at +195% speed; 304.5M gold, 756.9M food and iron",
+       "cost": "0.50M oil"
       },
       {
        "id": "hq33-tank-center-32",
@@ -180,8 +180,8 @@
       },
       {
        "id": "hq33-hospital-32",
-       "title": "Hospital to 32: 30 → 31 is running (about Jan 9), then 31 → 32",
-       "cost": "0.70M oil"
+       "title": "Hospital to 32: 30 → 31 is running (about Jan 9), then 31 → 32 (about 31 days)",
+       "cost": "0.38M oil"
       },
       {
        "id": "hq33-drill-ground-32",
@@ -191,11 +191,11 @@
       },
       {
        "id": "hq33-headquarters",
-       "title": "Headquarters to 33 (50d 2h with buffs, 539.4M gold; cap 165)",
-       "cost": "3.92M oil"
+       "title": "Headquarters to 33 (about 46 days at +195% speed, 539.4M gold; cap 165)",
+       "cost": "3.41M oil"
       }
      ],
-     "detail": "In-game HQ 33 needs Barracks, Hospital and Drill Ground at 32 (Tech Center 32 and Tank Center 32 are done). HQ 33 itself is 50d 2h with buffs and 539.4M gold, 1.6G food, 1.6G iron, 3.4M oil; cap 165."
+     "detail": "In-game HQ 33 needs Barracks, Hospital and Drill Ground at 32 (Tech Center 32 and Tank Center 32 are done). HQ 33 itself is 539.4M gold, 1.6G food, 1.6G iron, 3.4M oil; cap 165. It showed 50d 2h on Dec 20; at the +195% construction speed seen on Dec 22 it should be about 46 days. Oil: three wells (Lv 31, 28, 27) make about 161K a day, so the full 4.28M is about 3 weeks away and is not what holds HQ 33 back."
     }
    ]
   },
@@ -818,7 +818,7 @@
   {
    "date": "2026-12-20",
    "title": "Tanks at 160, Squad 1 38.43M",
-   "sources": "Heroes video (all 31 heroes), Power Details / tank stat breakdowns / defense lineup / Wall of Honor / inventory / Drill Ground / buildings / HQ 33 video, research / drone / Overlord video, site checklist and notes, follow-up video (decor gallery, research queues, Tesla, Barracks, Hospital)",
+   "sources": "Heroes video (all 31 heroes), Power Details / tank stat breakdowns / defense lineup / Wall of Honor / inventory / Drill Ground / buildings / HQ 33 video, research / drone / Overlord video, site checklist and notes, follow-up video (decor gallery, research queues, Tesla, Barracks, Hospital), Dec 22 follow-up video (economy buffs, oil wells)",
    "highlights": [
     {
      "icon": "hero",
@@ -835,6 +835,10 @@
     {
      "icon": "build",
      "text": "Tank Center 32 and Tech Center 32 are done. Drill Ground 31 → 32 lands about 1:30 on Dec 21. Hospital 30 → 31 is running (19d 10h, about Jan 9). HQ 33 still needs Hospital 32 and Barracks 32 (Barracks not started), then 50d 2h. Season 4 hasn't opened."
+    },
+    {
+     "icon": "build",
+     "text": "Dec 22 follow-up: three Oil Wells (Lv 31, 28, 27) make about 161K oil a day, so the 4.28M oil left on the HQ 33 path is about 3 weeks away. Building costs are 13% lower (oil included) and construction speed is +195%. Two builders and one research queue were idle."
     },
     {
      "icon": "honor",

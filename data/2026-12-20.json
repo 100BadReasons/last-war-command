@@ -4,7 +4,8 @@
   "ScreenRecording_12-20-2026 17-10-50_1.MP4 (all 31 heroes: power, level, march, skills, gear, tiers, Exclusive Weapons)",
   "ScreenRecording_12-20-2026 17-15-50_1.MP4 (Power Details, tank Hero Details breakdowns, defense lineup with all four squads, Wall of Honor, inventory resources and speedups, Drill Ground troops, Emergency Center, buildings, HQ 33 screen)",
   "ScreenRecording_12-20-2026 17-21-48_1.MP4 (research: Tech overview, Tank Mastery tree, hero tree; drone attributes, components, chips; Overlord training, skills and Bond Rating)",
-  "ScreenRecording_12-20-2026 17-50-01_1.MP4 (follow-up: decor gallery, Emergency Center, Drill Ground, research queues, Tesla, Barracks, Hospital, Wall)"
+  "ScreenRecording_12-20-2026 17-50-01_1.MP4 (follow-up: decor gallery, Emergency Center, Drill Ground, research queues, Tesla, Barracks, Hospital, Wall)",
+  "ScreenRecording_12-22-2026 23-46-16_1.MP4 (follow-up 12/22: HQ Buffs > Economy tab, three Oil Wells)"
  ],
  "account": {
   "hq_level": 32,
@@ -1408,9 +1409,9 @@
   "barracks": "31 (not upgrading at 17:50 on 12/20). 31 -> 32: 34d 4h with buffs, 756.9M food, 756.9M iron, 304.5M gold",
   "hospitals": "30 -> 31 running (19d 10h left at 17:50 on 12/20, about Jan 9)",
   "wall": 31,
-  "oil_well": "26 (base 1,560 oil/hr; Lv 27 is 2d 4h)",
+  "oil_well": "3 wells: Lv 31, 28 and 27 (12/22) = 5,160 base oil/hr, x1.30 research = 6,708/hr, about 161K a day if collected on time",
   "alliance_center": "not in list; Alliance Support Hub 23",
-  "builders": "Drill Ground and Hospital busy",
+  "builders": "12/22 23:46: 1 of 3 busy (Hospital), 2 idle. Research 2 of 3 busy. (12/20: 2 of 3 busy)",
   "construction_speedups": "2d 6h 50m",
   "research_speedups": "3d 4h 25m",
   "oil": "466.8K on hand + 556.0K",
@@ -1423,7 +1424,7 @@
   "squad_2": 20,
   "squad_3": 22,
   "squad_4": 16,
-  "note": "12/20: Tank Center 32 and 1st Tech Center 32 done; Drill Ground 31 -> 32 (7h 34m left at 17:50) and Hospital 30 -> 31 (19d 10h) upgrading; Barracks 31 not upgrading. Corrected 12/22: the 19d build was first recorded as the Emergency Center.",
+  "note": "12/20: Tank Center 32 and 1st Tech Center 32 done; Drill Ground 31 -> 32 (7h 34m left at 17:50) and Hospital 30 -> 31 (19d 10h) upgrading; Barracks 31 not upgrading. Corrected 12/22: the 19d build was first recorded as the Emergency Center. 12/22 on hand: food 585.6M, iron 238.2M, gold 98.9M, oil 659.6K, 34,344 diamonds; total power 182,723,372 (inventory resources not shown).",
   "universal_speedups": "2d 1h 9m",
   "training_speedups": "0m",
   "healing_speedups": "4d 21h 33m",
@@ -1432,7 +1433,20 @@
   "gold_mine": "21 (56,246 gold/hr, 4 Gold Miners)",
   "smelter": 23,
   "training_base": 23,
-  "material_workshop": 20
+  "material_workshop": 20,
+  "economy_buffs_12_22": {
+   "building_cost": "-13.00% (tech -5, alliance tech -5, profession -3); applies to oil too",
+   "construction_speed": "+195.00% (tech 42.5, VIP 50, building 10, alliance 22.5, city 20, profession 50, officials 0). 12/20 build times worked out to about +170%",
+   "research_speed": "+117.50% (tech 72.5, VIP 20, alliance 25, officials 0)",
+   "research_cost": "-9.50% (alliance -4.5, profession -5)",
+   "output": "food +121.5%, iron +177.0%, coin +101.5%, oil +30.0% (all tech)",
+   "free_speedup": "construction 6h 41m 12s, research 4h 54m 32s",
+   "helps": "+28 received, 29m 6s extra per help",
+   "gathering_speed": "food, iron and coin +51% each",
+   "training": "speed +48%, cost -2.5%, units per batch +25.5%, Drill Ground capacity +12%",
+   "hospital": "capacity +25%, healing speed +193%, healing cost -17%",
+   "gear_crafting": "speed +95.5%, coin cost -3%"
+  }
  },
  "hq31_in_game": {
   "requires": [
