@@ -180,7 +180,7 @@
       },
       {
        "id": "hq33-hospital-32",
-       "title": "Hospital 30 → 32: not started (idle at 17:50)",
+       "title": "Hospital to 32: 30 → 31 is running (about Jan 9), then 31 → 32",
        "cost": "0.70M oil"
       },
       {
@@ -525,7 +525,7 @@
      "status": "todo",
      "title": "Troop safety: hospital and Emergency Center room",
      "cost": "Age of Oil research",
-     "detail": "10,473 Lv10 troops went into Meteor Iron War this week (unit power -8.64M). More hospital room and Emergency Center space mean fewer dead troops next time. The Emergency Center building 30 → 31 is running (about Jan 9).",
+     "detail": "10,473 Lv10 troops went into Meteor Iron War this week (unit power -8.64M). More hospital room and Emergency Center space mean fewer dead troops next time. The Hospital building 30 → 31 is running (about Jan 9).",
      "subs": [
       {
        "id": "ts-infirmary-expansion",
@@ -834,7 +834,7 @@
     },
     {
      "icon": "build",
-     "text": "Tank Center 32 and Tech Center 32 are done. Drill Ground 31 → 32 lands about 1:30 on Dec 21. HQ 33 still needs Barracks 32 and Hospital 32; neither was upgrading at 17:50 (Barracks 31, Hospital 30). Then 50d 2h. Emergency Center 30 → 31 is running (19d 11h). Season 4 hasn't opened."
+     "text": "Tank Center 32 and Tech Center 32 are done. Drill Ground 31 → 32 lands about 1:30 on Dec 21. Hospital 30 → 31 is running (19d 10h, about Jan 9). HQ 33 still needs Hospital 32 and Barracks 32 (Barracks not started), then 50d 2h. Season 4 hasn't opened."
     },
     {
      "icon": "honor",
