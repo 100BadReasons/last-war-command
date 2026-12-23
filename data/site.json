@@ -68,6 +68,25 @@
      ]
     },
     {
+     "type": "build",
+     "title": "Idle builders: Gold Mine and Iron Mine 21 → 22",
+     "status": "todo",
+     "id": "p1-mines-22",
+     "cost": "Iron Mine: 3.9M iron, 12.1M food, 10h 19m each",
+     "detail": "Two builders were free on Dec 22. One goes on a Gold Mine, one on an Iron Mine, then the rest of the mines in turn. Each mine at Lv 21 makes 56,246 gold or 108,583 iron an hour. Gold and iron are what Barracks 32 is short of. When the Barracks is ready to start, it takes the next free builder.",
+     "subs": [
+      {
+       "id": "mines-gold-22",
+       "title": "Gold Mines 21 → 22 (cost not recorded yet)"
+      },
+      {
+       "id": "mines-iron-22",
+       "title": "Iron Mines 21 → 22",
+       "cost": "3.9M iron + 12.1M food each"
+      }
+     ]
+    },
+    {
      "type": "research",
      "id": "p1-queue-3-armor-hardening-5",
      "status": "todo",
